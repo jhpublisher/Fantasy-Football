@@ -1872,6 +1872,17 @@
 "loser": "BAL",
 "tie": false
 },
+"401873086": {
+"week": 12,
+"date": "2026-11-30T01:20Z",
+"home": "CLE",
+"away": "LV",
+"homeScore": 13,
+"awayScore": 16,
+"winner": "LV",
+"loser": "CLE",
+"tie": false
+},
 "401873087": {
 "week": 12,
 "date": "2026-11-29T18:00Z",
