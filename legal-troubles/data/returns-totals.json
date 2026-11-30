@@ -1,5 +1,5 @@
 {
-"asOf": "2026-11-29T18:54Z",
+"asOf": "2026-11-30T00:19Z",
 "week": 12,
 "weeks": [
 1,
@@ -2427,24 +2427,6 @@
 9
 ]
 },
-"4430870": {
-"name": "KeAndre Lambert-Smith",
-"team": "LAC",
-"w": {
-"10": 0,
-"9": 5.5,
-"8": 0,
-"6": 3.7,
-"1": 0
-},
-"played": [
-1,
-6,
-8,
-9,
-10
-]
-},
 "4699354": {
 "name": "Harrison Wallace III",
 "team": "ARI",
@@ -2995,6 +2977,12 @@
 11
 ]
 },
+"4244856": {
+"name": "Austin Trammell",
+"team": "JAX",
+"w": {},
+"played": []
+},
 "5155179": {
 "name": "Jacob De Jesus",
 "team": "KC",
@@ -3341,6 +3329,24 @@
 9,
 10,
 11
+]
+},
+"4430870": {
+"name": "KeAndre Lambert-Smith",
+"team": "LAC",
+"w": {
+"10": 0,
+"9": 5.5,
+"8": 0,
+"6": 3.7,
+"1": 0
+},
+"played": [
+1,
+6,
+8,
+9,
+10
 ]
 },
 "4612826": {
@@ -3763,18 +3769,6 @@
 10
 ]
 },
-"4429105": {
-"name": "Arian Smith",
-"team": "NYJ",
-"w": {
-"2": 0,
-"1": 0
-},
-"played": [
-1,
-2
-]
-},
 "4688813": {
 "name": "Josh Downs",
 "team": "KC",
@@ -3872,6 +3866,20 @@
 4,
 5,
 6,
+8,
+10,
+11
+]
+},
+"4431353": {
+"name": "Xavier Restrepo",
+"team": "TEN",
+"w": {
+"11": 1.0,
+"10": 4.6,
+"8": 0
+},
+"played": [
 8,
 10,
 11
@@ -4011,12 +4019,14 @@
 "4565769": "Sean Fresch: ESPN fantasy pool does not list this player (no points to show)",
 "4698113": "Max Melton: ESPN fantasy pool does not list this player (no points to show)",
 "4027919": "Khalil Dorsey: ESPN fantasy pool does not list this player (no points to show)",
+"4921249": "Colton Hood: ESPN fantasy pool does not list this player (no points to show)",
 "4429193": "Kris Abrams-Draine: ESPN fantasy pool does not list this player (no points to show)",
 "4241720": "Marcus Jones: ESPN fantasy pool does not list this player (no points to show)",
 "3057524": "Siran Neal: ESPN fantasy pool does not list this player (no points to show)",
 "5153072": "Kapena Gushiken: ESPN fantasy pool does not list this player (no points to show)",
 "4682618": "Cooper DeJean: ESPN fantasy pool does not list this player (no points to show)",
 "4726127": "Tacario Davis: ESPN fantasy pool does not list this player (no points to show)",
+"4685530": "Malaki Starks: ESPN fantasy pool does not list this player (no points to show)",
 "4401823": "Dee Alford: ESPN fantasy pool does not list this player (no points to show)",
 "4870706": "Caleb Downs: ESPN fantasy pool does not list this player (no points to show)",
 "4382401": "Riley Moss: ESPN fantasy pool does not list this player (no points to show)",

@@ -1849,6 +1849,83 @@
 "winner": "PIT",
 "loser": "DEN",
 "tie": false
+},
+"401873084": {
+"week": 12,
+"date": "2026-11-29T18:00Z",
+"home": "MIN",
+"away": "ATL",
+"homeScore": 28,
+"awayScore": 14,
+"winner": "MIN",
+"loser": "ATL",
+"tie": false
+},
+"401873085": {
+"week": 12,
+"date": "2026-11-29T18:00Z",
+"home": "HOU",
+"away": "BAL",
+"homeScore": 26,
+"awayScore": 23,
+"winner": "HOU",
+"loser": "BAL",
+"tie": false
+},
+"401873087": {
+"week": 12,
+"date": "2026-11-29T18:00Z",
+"home": "CIN",
+"away": "NO",
+"homeScore": 19,
+"awayScore": 9,
+"winner": "CIN",
+"loser": "NO",
+"tie": false
+},
+"401873088": {
+"week": 12,
+"date": "2026-11-29T18:00Z",
+"home": "IND",
+"away": "NYG",
+"homeScore": 30,
+"awayScore": 34,
+"winner": "NYG",
+"loser": "IND",
+"tie": false
+},
+"401873089": {
+"week": 12,
+"date": "2026-11-29T18:00Z",
+"home": "MIA",
+"away": "NYJ",
+"homeScore": 12,
+"awayScore": 23,
+"winner": "NYJ",
+"loser": "MIA",
+"tie": false
+},
+"401873090": {
+"week": 12,
+"date": "2026-11-29T18:00Z",
+"home": "JAX",
+"away": "TEN",
+"homeScore": 37,
+"awayScore": 20,
+"winner": "JAX",
+"loser": "TEN",
+"tie": false
+},
+"401873093": {
+"week": 12,
+"date": "2026-11-29T21:05Z",
+"home": "LAC",
+"away": "NE",
+"homeScore": 10,
+"awayScore": 35,
+"winner": "NE",
+"loser": "LAC",
+"tie": false
 }
 }
 }
