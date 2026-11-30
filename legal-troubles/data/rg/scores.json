@@ -1916,6 +1916,28 @@
 "loser": "TEN",
 "tie": false
 },
+"401873091": {
+"week": 12,
+"date": "2026-11-29T21:25Z",
+"home": "SF",
+"away": "SEA",
+"homeScore": 20,
+"awayScore": 17,
+"winner": "SF",
+"loser": "SEA",
+"tie": false
+},
+"401873092": {
+"week": 12,
+"date": "2026-11-29T21:25Z",
+"home": "ARI",
+"away": "WSH",
+"homeScore": 17,
+"awayScore": 27,
+"winner": "WSH",
+"loser": "ARI",
+"tie": false
+},
 "401873093": {
 "week": 12,
 "date": "2026-11-29T21:05Z",
