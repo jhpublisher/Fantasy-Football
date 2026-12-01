@@ -1,0 +1,10 @@
+{
+ "week": 12,
+ "files": {
+  "roster.json": "7e7b43b3e3fbd1754ca0e95897d14802c0e51884af874332264d5761f9241a28",
+  "boxscore.json": "b0a52fb7b78f3a6d259c85b374996660587fa4ab794c8d11231d8fbb025ab125",
+  "matchups_all.json": "0995915a0a543338fef6dab95c481bdea9fa19b784211c4af559310a70bd5c90",
+  "pool.json": "032f18f9e988014aaa0eb5f1f9851f5a78a5d8f0d190241432c0059b06d32bc2",
+  "players_week.json": "3fef9df0d61fc0d51d448fb9e32751b16415293162d433dffd6cf8f1f50c08f4"
+ }
+}
