@@ -1970,6 +1970,17 @@
 "winner": "CAR",
 "loser": "TB",
 "tie": false
+},
+"401873096": {
+"week": 13,
+"date": "2026-12-04T01:15Z",
+"home": "LAR",
+"away": "KC",
+"homeScore": 10,
+"awayScore": 17,
+"winner": "KC",
+"loser": "LAR",
+"tie": false
 }
 }
 }
