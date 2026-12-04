@@ -31,6 +31,14 @@ for gid,tr in GAMES.items():
             x=p.get('text','')
             if p.get('id') in seen: continue
             seen.add(p.get('id'))
+            # ESPN sometimes replaces a kickoff's text with the scoring summary when the returner fumbles and the kicking team
+            # scores ("J.Magee 24 Yd Fumble Return (...)", WSH@ARI 2026 wk12). The play is still typed Kickoff and ESPN's box
+            # counts the return, so count it as returned. The box-score cross-check below still has to match.
+            lost_td=p.get('type',{}).get('text')=='Kickoff' and re.search(r'\b\d+ Yd Fumble Return\b',x) and not re.search(r'\bkicks\b',x)
+            if lost_td:
+                kt=ab.get(p.get('start',{}).get('team',{}).get('id'))
+                if kt not in cnt: bad.append((gid,'kickoff with unknown kicking team',x[:120]));continue
+                cnt[kt]['returned']+=1;continue
             if not re.search(r'\bkicks (\d+ yards|onside|-?\d+)',x) or re.search(r'punts',x): continue
             if 'No Play' in x: continue
             kt=ab.get(p.get('start',{}).get('team',{}).get('id'))
