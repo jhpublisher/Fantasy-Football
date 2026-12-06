@@ -1,5 +1,5 @@
 {
-"asOf": "2026-12-06T17:54Z",
+"asOf": "2026-12-06T18:54Z",
 "week": 13,
 "weeks": [
 1,
@@ -3378,6 +3378,32 @@
 12
 ]
 },
+"4241424": {
+"name": "Tylan Wallace",
+"team": "CLE",
+"w": {
+"12": 5.7,
+"10": 1.9,
+"9": 1.1,
+"8": 0.8,
+"7": 0,
+"6": 1.7,
+"3": 0,
+"2": 0,
+"1": 0
+},
+"played": [
+1,
+2,
+3,
+6,
+7,
+8,
+9,
+10,
+12
+]
+},
 "4430737": {
 "name": "Kyren Williams",
 "team": "LAR",
@@ -3780,18 +3806,6 @@
 12
 ]
 },
-"5085024": {
-"name": "CJ Williams",
-"team": "JAX",
-"w": {
-"12": 1.6,
-"1": 0
-},
-"played": [
-1,
-12
-]
-},
 "4685415": {
 "name": "Travis Hunter",
 "team": "JAX",
@@ -4052,12 +4066,6 @@
 12
 ]
 },
-"4243389": {
-"name": "Calvin Austin III",
-"team": "NYG",
-"w": {},
-"played": []
-},
 "3915411": {
 "name": "Ty Johnson",
 "team": "BUF",
@@ -4248,6 +4256,16 @@
 10
 ]
 },
+"3916566": {
+"name": "K.J. Osborn",
+"team": "TEN",
+"w": {
+"7": 0
+},
+"played": [
+7
+]
+},
 "4567156": {
 "name": "Treylon Burks",
 "team": "WSH",
@@ -4286,6 +4304,7 @@
 "4027919": "Khalil Dorsey: ESPN fantasy pool does not list this player (no points to show)",
 "3895841": "Mike Hughes: ESPN fantasy pool does not list this player (no points to show)",
 "4921249": "Colton Hood: ESPN fantasy pool does not list this player (no points to show)",
+"4577494": "Alijah Huzzie: ESPN fantasy pool does not list this player (no points to show)",
 "4429193": "Kris Abrams-Draine: ESPN fantasy pool does not list this player (no points to show)",
 "4241720": "Marcus Jones: ESPN fantasy pool does not list this player (no points to show)",
 "3057524": "Siran Neal: ESPN fantasy pool does not list this player (no points to show)",
