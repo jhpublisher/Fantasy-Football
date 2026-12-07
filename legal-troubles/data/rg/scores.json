@@ -2102,6 +2102,17 @@
 "winner": "MIN",
 "loser": "CAR",
 "tie": false
+},
+"401873107": {
+"week": 13,
+"date": "2026-12-07T01:20Z",
+"home": "PIT",
+"away": "HOU",
+"homeScore": 13,
+"awayScore": 10,
+"winner": "PIT",
+"loser": "HOU",
+"tie": false
 }
 }
 }
