@@ -2080,6 +2080,28 @@
 "winner": "ARI",
 "loser": "PHI",
 "tie": false
+},
+"401873105": {
+"week": 13,
+"date": "2026-12-06T21:25Z",
+"home": "NE",
+"away": "BUF",
+"homeScore": 26,
+"awayScore": 24,
+"winner": "NE",
+"loser": "BUF",
+"tie": false
+},
+"401873106": {
+"week": 13,
+"date": "2026-12-06T21:25Z",
+"home": "MIN",
+"away": "CAR",
+"homeScore": 30,
+"awayScore": 17,
+"winner": "MIN",
+"loser": "CAR",
+"tie": false
 }
 }
 }
