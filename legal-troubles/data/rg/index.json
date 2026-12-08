@@ -144,6 +144,18 @@
      "player values": 160
     }
    }
+  },
+  "13": {
+   "file": "weeks/2026-w13.json",
+   "sha256": "03ce17bc7a6b7a20b587911f1126fb6f48a2de3aab56e3411a0b734a2b7f1ccb",
+   "addedAt": "2026-12-08T10:56Z",
+   "verify": {
+    "ok": true,
+    "checked": {
+     "team-game values": 196,
+     "player values": 124
+    }
+   }
   }
  }
 }

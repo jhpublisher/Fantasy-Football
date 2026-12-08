@@ -1,11 +1,33 @@
 {
  "ok": true,
  "failures": [],
- "warnings": [],
- "info": [],
- "checkedAt": "2026-12-08T00:04+00:00",
+ "warnings": [
+  "our lineup has 6 starters, league uses 8"
+ ],
+ "info": [
+  "tag for Skyy Moore expired (week 13); page must not show it as current",
+  "tag for Dylan Laube expired (week 13); page must not show it as current",
+  "tag for Kenneth Walker III expired (week 13); page must not show it as current",
+  "tag for Josh Downs expired (week 13); page must not show it as current",
+  "tag for Zavion Thomas expired (week 13); page must not show it as current",
+  "tag for Josh Allen expired (week 13); page must not show it as current",
+  "tag for Jonathon Brooks expired (week 13); page must not show it as current",
+  "tag for Tucker Kraft expired (week 13); page must not show it as current",
+  "tag for Josh Jacobs expired (week 13); page must not show it as current",
+  "tag for Rams D/ST expired (week 13); page must not show it as current",
+  "tag for Jaylen Wright expired (week 13); page must not show it as current",
+  "tag for Zach Charbonnet expired (week 13); page must not show it as current",
+  "tag for Brandon Aubrey expired (week 13); page must not show it as current",
+  "tag for Jadarian Price expired (week 13); page must not show it as current",
+  "rumor Kenneth Walker III expired (week 13)",
+  "rumor Josh Jacobs expired (week 13)",
+  "rumor Jonathon Brooks expired (week 13)",
+  "rumor A.J. Brown expired (week 13)",
+  "curated tags: 14 expired: Josh Allen, Kenneth Walker III, Zavion Thomas, Tucker Kraft, Rams D/ST, Brandon Aubrey, Jadarian Price, Zach Charbonnet, Skyy Moore, Josh Downs, Dylan Laube, Jonathon Brooks, Josh Jacobs, Jaylen Wright"
+ ],
+ "checkedAt": "2026-12-08T10:57+00:00",
  "staleData": false,
  "staleSections": [],
  "maxAgeHours": 6.0,
- "bundleBuiltAt": "2026-12-08T00:04+00:00"
+ "bundleBuiltAt": "2026-12-08T10:57+00:00"
 }
