@@ -2,37 +2,37 @@
  "espn_depth": {
   "ok": true,
   "asOf": "2026-12-07T20:12+00:00",
-  "ageHours": 2.7,
-  "skipped": "not due (3h old)"
+  "ageHours": 3.9,
+  "skipped": "not due (4h old)"
  },
  "rosters": {
   "ok": true,
   "asOf": "2026-12-07T20:12+00:00",
-  "ageHours": 2.7,
-  "skipped": "not due (3h old)"
+  "ageHours": 3.9,
+  "skipped": "not due (4h old)"
  },
  "team_sites": {
   "ok": true,
   "asOf": "2026-12-05T22:51+00:00",
-  "ageHours": 48.0,
-  "skipped": "not due (48h old)"
+  "ageHours": 49.2,
+  "skipped": "not due (49h old)"
  },
  "schedule": {
   "ok": true,
   "asOf": "2026-12-02T01:42+00:00",
-  "ageHours": 141.2,
-  "skipped": "not due (141h old)"
+  "ageHours": 142.4,
+  "skipped": "not due (142h old)"
  },
  "ownership": {
   "ok": true,
-  "asOf": "2026-12-07T22:53+00:00",
+  "asOf": "2026-12-08T00:04+00:00",
   "ageHours": 0.0
  },
  "injury_report": {
   "ok": false,
   "asOf": "2026-12-07T20:12+00:00",
-  "ageHours": 2.7,
+  "ageHours": 3.9,
   "error": "injuries.py exit 1: _rows\": 348, \"inactive\": 0, \"unmatched\": [\"DAL TJ Bass (Out)\", \"DAL LT Overton (Out)\"], \"fails\": [\"DAL TJ Bass Out but not matched to an ESPN id\", \"DAL LT Overton Out but not matched to an ESPN id\"]}\n",
-  "failedAt": "2026-12-07T22:53+00:00"
+  "failedAt": "2026-12-08T00:04+00:00"
  }
 }
