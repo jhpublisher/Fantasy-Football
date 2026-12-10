@@ -388,7 +388,9 @@ def run_week(store, week, V, slot=None, do_actuals=False):
                     PROBLEMS.append('w%d %s@%s forecast: %s' % (week, g['away'], g['home'], e))
         # betting lines: a saved copy per forecast slot (never overwritten) and the latest line until kickoff
         if g['line'] and g['kickoff'] > now_utc():
-            rec['lineLatest'] = dict(g['line'], asOf=iso(now_utc()))
+            old = {k: v for k, v in (rec.get('lineLatest') or {}).items() if k != 'asOf'}
+            if old != g['line']:   # keep the time the line was first seen at this number (no churn when unchanged)
+                rec['lineLatest'] = dict(g['line'], asOf=iso(now_utc()))
             if slot and slot not in rec.setdefault('lines', {}):
                 rec['lines'][slot] = dict(g['line'], takenAt=iso(now_utc()))
         if do_actuals and g['completed']:
