@@ -394,6 +394,8 @@ ul.list{margin:0;padding:0;list-style:none;display:grid;gap:6px}
 .wx-st{font-size:.9rem;color:var(--muted)}
 .wx-st span{white-space:nowrap}
 .wx-ven{font-size:.85rem;color:var(--muted)}
+.wx-odds{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.88rem;background:var(--sunk);border-radius:8px;padding:8px 10px}
+.wx-odds span{white-space:nowrap}.wx-odds b{font-weight:700}.wx-odds .wx-src{color:var(--muted);font-size:.78rem;flex-basis:100%}
 .wx-note{font-size:.9rem;border-left:3px solid var(--line);padding-left:8px}
 .wx-n-moderate{border-color:var(--warn)}.wx-n-high{border-color:var(--bad)}
 .wx-snap{font-size:.8rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px}
@@ -420,7 +422,7 @@ ul.list{margin:0;padding:0;list-style:none;display:grid;gap:6px}
       <button class="tab" role="tab" id="tab-waivers" aria-selected="false" data-v="waivers" title="Waivers and free agents in one place. Use the two buttons at the top to switch.">Waivers &amp; FA's</button>
       <button class="tab" role="tab" id="tab-lookup" aria-selected="false" data-v="lookup" title="Look up any players, yours, other teams' or free agents, and compare their rest-of-season matchups.">Matchup lookup</button>
       <button class="tab" role="tab" id="tab-schedule" aria-selected="false" data-v="schedule">NFL schedule</button>
-      <button class="tab" role="tab" id="tab-weather" aria-selected="false" data-v="weather" title="Game weather: forecasts before kickoff and the measured conditions after each game, with the players in each game.">Weather</button>
+      <button class="tab" role="tab" id="tab-weather" aria-selected="false" data-v="weather" title="Game weather (forecast before kickoff, measured after) and betting lines: spread, favorite, total and expected points, with the players in each game.">Weather &amp; Odds</button>
       <button class="tab" role="tab" id="tab-beta" aria-selected="false" data-v="beta" title="Practice picks for the return game. Not for lineup decisions.">Beta</button>
     </nav>
     <div class="dates" id="dates"></div>
@@ -1634,7 +1636,7 @@ document.addEventListener('click',e=>{const v=e.target.closest('[data-txv]');if(
   if(e.target.closest('[data-txmore]')){TX.n+=60;return render()}});
 document.addEventListener('change',e=>{const s=e.target.closest('select[data-tx]');if(!s)return;TX[s.dataset.tx]=s.value;TX.n=60;render()});
 
-/* ---------- Weather tab (Joe, Dec 9) ----------
+/* ---------- Weather & Odds tab (Joe, Dec 9) ----------
    Reads weather/db.json, a file of this artifact written by the weather saves (claude/tools/weather/weather_db.py).
    Per game: forecasts saved Tue/Fri/Sat/Sun mornings (NWS) and the conditions measured during the game (nearest airport station). */
 const WX={d:null,err:null,week:null,sel:null,onlyP:false,hideD:false,ctl:null};
@@ -1681,6 +1683,18 @@ function wxChip(p,T){const R=WX.d.rosters,cls=p.slot==='IR'?'ir':p.slot==='Bench
 function wxShown(g){if(g.actual&&!g.actual.error&&g.actual.tempF!=null)return {kind:'actual',w:g.actual};
   const ks=Object.keys(g.forecasts||{}).filter(k=>!g.forecasts[k].error).sort((a,b)=>g.forecasts[a].takenAt<g.forecasts[b].takenAt?1:-1);
   return ks.length?{kind:'forecast',w:g.forecasts[ks[0]]}:{kind:'none',w:{}}}
+// betting line: closing line after the game, else the latest line saved before kickoff
+function wxLineOf(g){const done=!!g.final;const sl=Object.values(g.lines||{}).sort((a,b)=>a.takenAt<b.takenAt?1:-1)[0];
+  const l=done?(g.closing||g.lineLatest||sl):(g.lineLatest||sl);return l||null}
+function wxOdds(g){const l=wxLineOf(g),f=g.final,n=x=>(+x).toFixed(1).replace(/\.0$/,'');
+  const fin=f?`<span><b>Final:</b> ${esc(g.away)} ${esc(f.away)}, ${esc(g.home)} ${esc(f.home)}</span>`:'';
+  if(!l)return `<div class="wx-odds" title="Point spread, over/under and expected points from the betting line">${fin}<span>No betting line posted yet</span></div>`;
+  const sp=+l.spread||0,tot=l.total!=null?+l.total:null,fav=sp?l.fav:null;
+  const pts=t=>tot==null?null:(!fav?tot/2:t===fav?(tot+sp)/2:(tot-sp)/2);
+  const fv=fav?`<span><b>${esc(fav)} −${esc(n(sp))}</b> favored</span>`:`<span><b>Pick'em</b></span>`;
+  const ex=tot!=null?`<span>Total ${esc(n(tot))}</span><span>Expected: ${esc(g.away)} ${esc(pts(g.away).toFixed(1))}, ${esc(g.home)} ${esc(pts(g.home).toFixed(1))}</span>`:'<span>No total posted</span>';
+  const src=f&&g.closing&&l===g.closing?'Closing line (nflverse)':`${l.source||'Line'}, ${fmtShort(l.asOf||l.takenAt)}`;
+  return `<div class="wx-odds" title="Point spread and over/under from the betting line. Expected points = (total ± spread) ÷ 2.">${fv}${ex}${fin}<span class="wx-src">${esc(src)}</span></div>`}
 const wxRoofed=g=>g.roof==='dome'||(g.roof==='retractable'&&g.roofStatus==='closed');
 // next scheduled forecast save: Tue/Fri/Sat/Sun about 7:46 AM ET, before kickoff
 function wxNext(ko){const now=new Date();for(let i=0;i<8;i++){const p=etParts(new Date(now.getTime()+i*864e5)),t=etInstant(p.y,p.m,p.d,7,46),wd=new Date(Date.UTC(p.y,p.m-1,p.d)).getUTCDay();
@@ -1707,6 +1721,7 @@ function wxCard(g,isCur,T){const s=wxShown(g),w=s.w||{},roofed=wxRoofed(g),ko=ne
   return `<article class="wx-card"><div class="wx-ch"><div class="wx-mu">${esc(g.away)} @ ${esc(g.home)}</div><span class="wx-pill wx-l-${esc(imp.level)}" title="Rule of thumb from wind, rain, snow and cold. Not a scoring model.">${WX_LVL[imp.level]||esc(imp.level)}</span></div>
   <div class="wx-wx">${wxIcon(roofed?'dome':w.cond,night,roofed)}<div><div class="wx-lab">${esc(label)}</div><div class="wx-st">${esc(head)}</div></div><div class="wx-big">${w.tempF!=null?esc(w.tempF)+'°':''}</div></div>
   ${roofed?`<div class="wx-st">${w.tempF!=null?`Outside: ${esc(w.tempF)}°, wind ${esc(w.windMph)} mph`:'Outside weather not saved'}</div>`:`<div class="wx-st">${[wind,wet].filter(Boolean).join(' · ')}</div>`}
+  ${wxOdds(g)}
   <div class="wx-ven">${esc(g.venue)} · ${esc(g.city)} · ${esc(roofTxt)}</div>
   <div class="wx-note wx-n-${esc(imp.level)}">${(imp.notes||[]).map(esc).join('. ')}</div>${snaps}${pl}</article>`}
 function wxBye(T){const R=WX.d.rosters,b=(WX.d.bye||{})[String(WX.week)]||[],ps=[];
@@ -1719,9 +1734,9 @@ function weatherView(){
   const vis=games.filter(g=>!(WX.hideD&&wxRoofed(g))&&!(WX.onlyP&&isCur&&!wxPlayers(g.away).length&&!wxPlayers(g.home).length));
   const slots={};for(const g of vis)(slots[g.kickoff]||=[]).push(g);
   const board=Object.keys(slots).sort().map(k=>`<section class="wx-slot"><h3 title="Games that kick off at this time (Eastern)">${esc(new Date(k).toLocaleDateString('en-US',{timeZone:TZ,weekday:'long',month:'short',day:'numeric'}))} <small>${esc(wxTime(k))} ET · ${slots[k].length} game${slots[k].length>1?'s':''}</small></h3><div class="wx-grid">${slots[k].map(g=>wxCard(g,isCur,T)).join('')}</div></section>`).join('')||'<p class="wx-none">No games match these filters.</p>';
-  const fcT=games.flatMap(g=>Object.values(g.forecasts||{}).filter(f=>!f.error).map(f=>f.takenAt)).sort().pop(),nAct=games.filter(g=>g.actual&&!g.actual.error).length,anyFc=games.some(g=>Object.keys(g.forecasts||{}).length);
-  const fresh=isCur?`<div><b>Week ${esc(wk)}: forecast</b> from the National Weather Service, last saved ${esc(fcT?fmtShort(fcT):'not yet')}. Forecasts save Tue, Fri, Sat and Sun mornings; the measured conditions save the morning after each game.</div><div>Players: ESPN rosters as of ${esc(fmtShort(R.pulledAt))}.</div>${wxBye(T)}`
-    :`<div><b>Week ${esc(wk)}: actual conditions</b> for ${nAct} of ${games.length} games, measured at the nearest airport weather station during the game (kickoff to about 3¼ hours later).</div><div>${anyFc?'Forecasts saved before the games are kept in the database.':'No forecasts were saved before this week.'} Players are listed on the current week only.</div>`;
+  const fcT=games.flatMap(g=>Object.values(g.forecasts||{}).filter(f=>!f.error).map(f=>f.takenAt)).sort().pop(),nAct=games.filter(g=>g.actual&&!g.actual.error).length,anyFc=games.some(g=>Object.keys(g.forecasts||{}).length),lnT=games.map(g=>g.lineLatest?.asOf).filter(Boolean).sort().pop();
+  const fresh=isCur?`<div><b>Week ${esc(wk)}: forecast</b> from the National Weather Service, last saved ${esc(fcT?fmtShort(fcT):'not yet')}. Forecasts save Tue, Fri, Sat and Sun mornings; the measured conditions save the morning after each game.</div><div>Betting lines: DraftKings via ESPN, updated with each save${lnT?`, last ${esc(fmtShort(lnT))}`:''}. Expected points = (total ± spread) ÷ 2.</div><div>Players: ESPN rosters as of ${esc(fmtShort(R.pulledAt))}.</div>${wxBye(T)}`
+    :`<div><b>Week ${esc(wk)}: actual conditions</b> for ${nAct} of ${games.length} games, measured at the nearest airport weather station during the game (kickoff to about 3¼ hours later).</div><div>${anyFc?'Forecasts saved before the games are kept in the database.':'No forecasts were saved before this week.'} Players are listed on the current week only. Lines are closing lines (nflverse); scores are finals.</div>`;
   const weeks=Array.from({length:18},(_,i)=>i+1).map(w=>`<button type="button" class="wx-wk" data-wxw="${w}" aria-pressed="${+w===+wk}" ${D.weeks[w]?'':'disabled title="Not played yet"'}>Wk ${w}</button>`).join('');
   const order=[...R.teams].sort((a,b)=>a.id===R.our?-1:b.id===R.our?1:a.n.localeCompare(b.n));
   const teams=order.map(t=>`<label class="wx-tm${WX.sel.has(t.id)?' on':''}"><input type="checkbox" data-wxt="${t.id}" ${t.id===R.our?'disabled ':''}${WX.sel.has(t.id)?'checked':''}><i style="background:${T.col[t.id]}"></i>${esc(T.nm[t.id])}${t.id===R.opp?' · opponent':''}</label>`).join('');

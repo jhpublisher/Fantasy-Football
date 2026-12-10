@@ -85,7 +85,8 @@ def main():
             for w, d in db['weeks'].items():
                 json.dump(d, open(os.path.join(st, '%d-w%02d.json' % (SEASON, int(w))), 'w'))
             def saved(d):   # every saved forecast (game, slot, time) and every game with measured weather
-                return ({(gid, k, f.get('takenAt')) for gid, g in d['games'].items() for k, f in g['forecasts'].items()},
+                return ({(gid, k, f.get('takenAt')) for gid, g in d['games'].items() for k, f in g['forecasts'].items()}
+                        | {(gid, 'line:' + k, f.get('takenAt')) for gid, g in d['games'].items() for k, f in (g.get('lines') or {}).items()},
                         {gid for gid, g in d['games'].items() if g.get('actual') and not g['actual'].get('error')})
             before = {w: (saved(d), json.dumps({gid: g.get('actual') for gid, g in d['games'].items() if g.get('actual') and not g['actual'].get('error')}, sort_keys=True))
                       for w, d in db['weeks'].items()}

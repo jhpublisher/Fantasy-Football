@@ -70,13 +70,45 @@ def espn_week(week):
         c = e['competitions'][0]
         teams = {x['homeAway']: x['team']['abbreviation'] for x in c['competitors']}
         w = e.get('weather') or {}
+        scores = {x['homeAway']: x.get('score') for x in c['competitors']}
         out.append(dict(id=e['id'], kickoff=parse_t(e['date']), away=teams.get('away'), home=teams.get('home'),
+                        line=espn_line(c, teams), score=scores,
                         completed=bool(e['status']['type']['completed']), state=e['status']['type'].get('state'),
                         venueId=str(c['venue']['id']), venueName=c['venue'].get('fullName'),
                         espnRecorded=({'text': w.get('displayValue'), 'tempF': w.get('temperature')} if w else None)))
     if not out:
         raise RuntimeError('ESPN scoreboard returned 0 games for week %d' % week)
     return out
+
+
+def espn_line(c, teams):
+    """Betting line ESPN shows for the game (DraftKings): favorite, points, total. None when ESPN has none."""
+    o = (c.get('odds') or [{}])[0]
+    det = (o.get('details') or '').strip()
+    if not det:
+        return None
+    fav = None
+    if (o.get('homeTeamOdds') or {}).get('favorite'): fav = teams.get('home')
+    elif (o.get('awayTeamOdds') or {}).get('favorite'): fav = teams.get('away')
+    elif det.split()[0] in teams.values(): fav = det.split()[0]
+    sp = o.get('spread')
+    try: sp = abs(float(sp)) if sp is not None else abs(float(det.split()[-1]))
+    except ValueError: sp = 0.0   # 'EVEN' / pick'em
+    tot = o.get('overUnder')
+    return dict(source='%s via ESPN' % ((o.get('provider') or {}).get('name') or 'ESPN'), fav=fav if sp else None,
+                spread=sp, total=float(tot) if tot is not None else None, details=det)
+
+
+NV_TEAM = {'LA': 'LAR', 'WAS': 'WSH'}   # nflverse -> ESPN abbreviations
+
+
+def nflverse_line(r):
+    """Closing line from nflverse (spread_line > 0 = home team favored)."""
+    sp, tot = num(r.get('spread_line')), num(r.get('total_line'))
+    if sp is None:
+        return None
+    fav = NV_TEAM.get(r['home_team'], r['home_team']) if sp > 0 else NV_TEAM.get(r['away_team'], r['away_team']) if sp < 0 else None
+    return dict(source='closing line (nflverse)', fav=fav, spread=abs(sp), total=tot)
 
 
 _NFLV = None
@@ -354,6 +386,18 @@ def run_week(store, week, V, slot=None, do_actuals=False):
                     rec['forecasts'][slot] = dict(error=str(e), takenAt=iso(now_utc()))
                 except Exception as e:
                     PROBLEMS.append('w%d %s@%s forecast: %s' % (week, g['away'], g['home'], e))
+        # betting lines: a saved copy per forecast slot (never overwritten) and the latest line until kickoff
+        if g['line'] and g['kickoff'] > now_utc():
+            rec['lineLatest'] = dict(g['line'], asOf=iso(now_utc()))
+            if slot and slot not in rec.setdefault('lines', {}):
+                rec['lines'][slot] = dict(g['line'], takenAt=iso(now_utc()))
+        if do_actuals and g['completed']:
+            sc = g['score'] or {}
+            if sc.get('away') not in (None, '') and sc.get('home') not in (None, ''):
+                rec['final'] = dict(away=int(float(sc['away'])), home=int(float(sc['home'])))
+            r = nv.get(g['id'])
+            if r and 'closing' not in rec and nflverse_line(r):
+                rec['closing'] = nflverse_line(r)
         if do_actuals and g['completed'] and now_utc() > g['kickoff'] + WINDOW and not ok_actual(rec.get('actual')):
             try:
                 rec['actual'] = actual(g, v)
