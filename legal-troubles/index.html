@@ -328,6 +328,32 @@ ul.list{margin:0;padding:0;list-style:none;display:grid;gap:6px}
 .sch .grp{align-items:flex-start}
 .sch .byeweek{grid-template-columns:1fr}
 }
+/* Matchup lookup tab (Dec 9) */
+.lk-bar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px;align-items:center}
+.lk-srch{position:relative;flex:1 1 300px;display:flex}
+.lk-srch input[type=search]{flex:1 1 auto;padding:10px 12px;font-size:16px}
+.lk-menu{position:absolute;z-index:30;left:0;right:0;top:calc(100% + 4px);background:var(--surface);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 28px #0006;overflow:hidden}
+.lk-opt{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;cursor:pointer}
+.lk-opt.on,.lk-opt:hover{background:var(--sunk)}
+.lk-btn{min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--sunk);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.lk-btn.ghost{background:none}.lk-btn.sm{min-height:30px;padding:0 10px;font-size:.8rem}
+.lk-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:center;margin:6px 0 8px}
+.lk-sc{max-width:1120px}
+.lk-t th,.lk-t td{background:var(--surface)}
+.lk-t td.m-easy{background:color-mix(in srgb,var(--good) 26%,var(--surface))}.lk-t td.m-hard{background:color-mix(in srgb,var(--bad) 20%,var(--surface))}
+.lk-t th:nth-child(-n+4),.lk-t td.lk-f0,.lk-t td.lk-f1,.lk-t td.lk-f2,.lk-t td.lk-f3{position:sticky;z-index:2}
+.lk-t th:nth-child(1),.lk-f0{left:0;min-width:240px;max-width:240px;white-space:normal}
+.lk-t th:nth-child(2),.lk-f1{left:240px;min-width:160px;max-width:160px}
+.lk-t th:nth-child(3),.lk-f2{left:400px;min-width:66px}
+.lk-t th:nth-child(4),.lk-f3{left:466px;min-width:96px;box-shadow:6px 0 8px -6px #0008}
+.lk-t th:nth-child(n+5),.lk-w{min-width:110px;text-align:center}
+.lk-f1 .chip{max-width:150px;overflow:hidden;text-overflow:ellipsis;vertical-align:middle}
+.lk-po{display:block;font-size:.62rem;color:var(--good)}
+.lk-x{width:26px;height:26px;margin-right:6px;border-radius:6px;border:1px solid var(--line);background:none;color:var(--muted);cursor:pointer;vertical-align:middle}
+.lk-inj{font-family:var(--mono);font-size:.7rem;color:var(--warn);font-weight:700}
+.chip.lk-fa{color:var(--brass)}.chip.lk-wv{color:var(--info)}
+.lk-pl{opacity:.55}
+@media(max-width:700px){.lk-t th:nth-child(n+2),.lk-f1,.lk-f2,.lk-f3{position:static;box-shadow:none}.lk-t th:nth-child(1),.lk-f0{min-width:170px;max-width:170px}}
 </style>
 
 <header class="top">
@@ -340,6 +366,7 @@ ul.list{margin:0;padding:0;list-style:none;display:grid;gap:6px}
       <button class="tab" role="tab" id="tab-returns" aria-selected="false" data-v="returns">Returners</button>
       <button class="tab" role="tab" id="tab-news" aria-selected="false" data-v="news">News</button>
       <button class="tab" role="tab" id="tab-waivers" aria-selected="false" data-v="waivers" title="Waivers and free agents in one place. Use the two buttons at the top to switch.">Waivers &amp; FA's</button>
+      <button class="tab" role="tab" id="tab-lookup" aria-selected="false" data-v="lookup" title="Look up any players, yours, other teams' or free agents, and compare their rest-of-season matchups.">Matchup lookup</button>
       <button class="tab" role="tab" id="tab-schedule" aria-selected="false" data-v="schedule">NFL schedule</button>
       <button class="tab" role="tab" id="tab-beta" aria-selected="false" data-v="beta" title="Practice picks for the return game. Not for lineup decisions.">Beta</button>
     </nav>
@@ -430,7 +457,7 @@ function allProblems(){const seen=new Set(),out=[];const add=(l,p)=>{if(!p)retur
   Object.entries(S.extras?.staleFeatures||{}).forEach(([k,o])=>add(SECNAME['extras.'+k]||k,secProblem(o)));
   (S.validation?.staleSections||[]).forEach(k=>add(SECNAME[k]||k,{err:false,txt:'stale (validator)'}));
   return out}
-const DBNAME={'rosters/current':'Team rosters','transactions/current':'Waiver report','meta/current':'ESPN numbers','odds':'Playoff odds','scores':'Scores','players':'Players','plans':'Your plan picks','waivers/current':'Waiver order','news':'News','extras/current':'This week, grids and free agents','validation/current':'Data checks','returns/current':'Returns','returns/punting':'Punt coverage (punts made)','returns/totals':'Total fantasy points per game (ESPN)','practice/current':'Practice reports','schedule/current':'NFL schedule','memos':'Memo','beta':'Beta practice picks','blueberry':'Blueberry tables','betaruns':'Top-15 runs','connect':'Database connection'};
+const DBNAME={'lookup/current':'Matchup lookup','rosters/current':'Team rosters','transactions/current':'Waiver report','meta/current':'ESPN numbers','odds':'Playoff odds','scores':'Scores','players':'Players','plans':'Your plan picks','waivers/current':'Waiver order','news':'News','extras/current':'This week, grids and free agents','validation/current':'Data checks','returns/current':'Returns','returns/punting':'Punt coverage (punts made)','returns/totals':'Total fantasy points per game (ESPN)','practice/current':'Practice reports','schedule/current':'NFL schedule','memos':'Memo','beta':'Beta practice picks','blueberry':'Blueberry tables','betaruns':'Top-15 runs','connect':'Database connection'};
 const SECNAME={meta:'ESPN numbers',players:'Players',scores:'Scores',odds:'Playoff odds',waivers:'Waiver order',nfl:'NFL schedule',curated:'Staff notes',extras:'Extras',
   'extras.matchup':'This week','extras.race':'Seed race','extras.roster':'Bye and playoff grids','extras.freeAgents':'Free agents','extras.dates':'Key dates','extras.prev':'Change vs last week',
   news:'News','news.ours':'Our news','news.league':'League news','news.desk':'Rumors and trending',practice:'Practice reports',memos:'Memo',returns:'Returns'};
@@ -462,9 +489,10 @@ function freshSrc(){const o=latestOdds();return {
  pun:['Punt coverage','punts made by each team',S.punting?.builtAt||S.punting?.updatedAt],
  news:['News and rumors','news desk sweep',S.news?.desk?.updatedAt||S.news?.ours?.updatedAt],
  prac:['Practice reports','Wed-Fri practice participation',S.practice?.updatedAt],
+ lk:['Matchup lookup data','every player\'s fantasy team, the NFL schedule and ESPN opponent ranks',S.lookup?.asOf],
  sch:['NFL schedule','kickoff times, byes and opponents',S.sched?.asOf||S.sched?.updatedAt],
  rsch:['NFL schedule (opponents)','each player\'s opponent every week',S.returns?.updatedAt]}}
-const FRESH_VIEW={overview:['num','odds','xtra','news','prac'],returns:['dep','num','ros'],roster:['num','xtra','rsch','prac'],market:['fa','wo'],waivers:['tx','ros'],league:['num','odds','xtra','ros'],schedule:['num'],news:['news','prac']};
+const FRESH_VIEW={overview:['num','odds','xtra','news','prac'],returns:['dep','num','ros'],roster:['num','xtra','rsch','prac'],market:['fa','wo'],waivers:['tx','ros'],league:['num','odds','xtra','ros'],schedule:['num'],news:['news','prac'],lookup:['lk']};
 const FRESH_H=48;
 function freshBanner(v){const F=freshSrc(),ks=FRESH_VIEW[v]||[];if(!ks.length)return '';
   const age=h=>h<1?Math.max(1,Math.round(h*60))+' min':h<48?(Math.round(h)===1?'1 hour':Math.round(h)+' hours'):Math.round(h/24)+' days';
@@ -1553,7 +1581,7 @@ document.addEventListener('click',e=>{const v=e.target.closest('[data-txv]');if(
   if(e.target.closest('[data-txmore]')){TX.n+=60;return render()}});
 document.addEventListener('change',e=>{const s=e.target.closest('select[data-tx]');if(!s)return;TX[s.dataset.tx]=s.value;TX.n=60;render()});
 
-function render(){M=S.extras||null;try{normalize()}catch(e){console.warn('normalize failed',e)}mergePlans();datesStrip();const v={overview,returns:returnsView,league,roster,market,news:newsView,schedule:scheduleView,waivers:wafView,beta:betaView}[S.view];let body;try{body=v()}catch(e){console.warn('view failed',S.view,e);body=`<div class="empty">This tab couldn't be drawn from the current data (${esc(e.message||e)}). Some fields are missing or in an unexpected shape; the other tabs still work. Details are in the browser console.</div>`}let bn='';try{bn=banners()}catch(e){bn=`<div class="banner amber"><b>Data status unavailable:</b> ${esc(e.message||e)}</div>`}let fb='';try{fb=freshBanner(S.view==='waivers'&&WF.v==='fa'?'market':S.view)}catch(e){console.warn('fresh failed',e)}$('#view').innerHTML=bn+fb+body;
+function render(){M=S.extras||null;try{normalize()}catch(e){console.warn('normalize failed',e)}mergePlans();datesStrip();const v={overview,returns:returnsView,league,roster,market,news:newsView,schedule:scheduleView,waivers:wafView,lookup:lookupView,beta:betaView}[S.view];let body;try{body=v()}catch(e){console.warn('view failed',S.view,e);body=`<div class="empty">This tab couldn't be drawn from the current data (${esc(e.message||e)}). Some fields are missing or in an unexpected shape; the other tabs still work. Details are in the browser console.</div>`}let bn='';try{bn=banners()}catch(e){bn=`<div class="banner amber"><b>Data status unavailable:</b> ${esc(e.message||e)}</div>`}let fb='';try{fb=freshBanner(S.view==='waivers'&&WF.v==='fa'?'market':S.view)}catch(e){console.warn('fresh failed',e)}$('#view').innerHTML=bn+fb+body;
   document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===S.view));
   if(S.meta){const dt=dataTime();$('#stamp').textContent=`Week ${LGD().week??S.meta.week} · data updated ${dt?fmtShort(dt):'time unknown'}${dt&&(Date.now()-dt)/36e5>STALE_H?' (stale)':''}`}}
 function setView(v){S.view=v;try{localStorage.setItem('lt-bi-view',v)}catch(e){}render()}
@@ -1599,7 +1627,7 @@ document.addEventListener('change',async e=>{const sel=e.target.closest('select[
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#drawer').hidden)closeDrawer();
   if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-rgtw]')){e.preventDefault();const [tt,ww]=e.target.dataset.rgtw.split(':');return openRgTeamWk(tt,ww)}
   if(e.key==='Enter'&&e.target.matches('tr.row')){const t=e.target;t.dataset.rgplayer?openRgPlayer(t.dataset.rgplayer):t.dataset.rgteam?openRgTeam(t.dataset.rgteam):t.dataset.player?openPlayer(t.dataset.player):openTeam(t.dataset.team)}});
-try{const v=localStorage.getItem('lt-bi-view');if(v==='market'){S.view='waivers';WF.v='fa'}else if(v&&['overview','returns','league','roster','market','news','schedule','waivers','beta'].includes(v))S.view=v}catch(e){}
+try{const v=localStorage.getItem('lt-bi-view');if(v==='market'){S.view='waivers';WF.v='fa'}else if(v&&['overview','returns','league','roster','market','news','schedule','waivers','lookup','beta'].includes(v))S.view=v}catch(e){}
 
 render();
 
@@ -1608,6 +1636,13 @@ render();
    First match wins, so panel/tab-specific rules come before the general ones. Applied to every th, h2 and h3 after each render
    (MutationObserver), so drawers and re-sorted tables get them too. Only a title attribute is added; no header text or style changes. */
 const HT=[
+/* Matchup lookup tab (Dec 9) */
+[/^player$/,null,/^lookup$/,'Players you added. Click × to remove one. Default order is the order you added them.'],
+[/^team$/,null,/^lookup$/,'Who has him: Mine, another fantasy team in our league, Free agent (add now) or Waivers (claim needed).'],
+[/^easy$/,null,/^lookup$/,'Weeks from now to the end of the fantasy season where his opponent ranks 23rd–32nd against his position (an easy matchup).'],
+[/^playoff easy$/,null,/^lookup$/,'Easy matchups (23rd–32nd) in the fantasy playoff weeks only.'],
+[/^wk \d+/,null,/^lookup$/,'Opponent that week (@ = away) and ESPN opponent rank vs his position: 1st = toughest, 32nd = easiest. Green 23rd–32nd, red 1st–10th. Hover a cell for points allowed.'],
+[/^matchup lookup$/,null,null,'Search any player, yours, other teams\' or free agents, add several and compare their remaining matchups. The list is not saved; Clear starts over.'],
 /* Column headers: league tables */
 [/^#$/,/waiver order/,null,'Waiver priority this week. 1 picks first. The order resets every week to inverse standings (worst record picks first), so with the best record we pick last.'],
 [/^seed$/,null,null,'Current playoff seed. Teams are ranked by record, then head-to-head for a two-team tie, then total points for. The top 7 make the playoffs and seed 1 gets the bye. A dashed line marks the cutoff.'],
@@ -1778,6 +1813,61 @@ function htApply(){
     e.title=tip;if(b)b.title=tip;
   })}
 try{new MutationObserver(()=>{cancelAnimationFrame(HT_T);HT_T=requestAnimationFrame(htApply)}).observe(document.body,{childList:true,subtree:true});htApply()}catch(e){}
+/* ---------- Matchup lookup tab (Joe, Dec 9) ----------
+   Any player (any fantasy team or free agent), several at once: rest-of-season opponent + ESPN OPRK vs his position.
+   Data: db doc lookup/current (claude/tools/build_lookup.py). Season and weeks come from the data, so nothing here needs a yearly edit.
+   The list is not saved; Clear empties it. Weeks show 5 at a time and scroll right. */
+const LK={ids:[],q:'',hits:[],hi:0,open:false,idx:null,src:null};
+SORT_DEF.lk={k:'add',d:1};SORT.lk={k:'add',d:1};
+function lkTake(d){if(d&&Array.isArray(d.players)&&(!S.lookup||(+d.asOf||0)>=(+S.lookup.asOf||0)))S.lookup=d}
+/* Data source: db doc lookup/current when present; else the artifact's own lookup.json file (whichever is newer wins). */
+try{fetch('lookup.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(d){lkTake(d);if(S.view==='lookup')render()}}).catch(()=>{})}catch(e){}
+function lkIndex(){const L=S.lookup;if(!L||!Array.isArray(L.players))return null;if(LK.src===L)return LK.idx;
+  const key=s=>String(s).normalize('NFD').replace(/[̀-ͯ.'’-]/g,'').toLowerCase();
+  const by=new Map();L.players.forEach(r=>{const a=String(r).split('|');if(a.length<8)return;const p={i:+a[0],n:a[1],p:a[2],t:a[3],o:+a[4],s:a[5]==='F'?'FREEAGENT':a[5]==='W'?'WAIVERS':'',j:a[6],w:+a[7]||0};by.set(p.i,{...p,key:key(p.n)})});LK.src=L;LK.idx={by,all:[...by.values()],key};return LK.idx}
+function lkOwner(p){const L=S.lookup;if(p.o&&+p.o===+L.myTeam)return ['Mine','s-ACTIVE'];if(p.o)return [L.teams?.[p.o]||('Team '+p.o),'t-roster'];
+  return p.s==='WAIVERS'?['Waivers','lk-wv']:['Free agent','lk-fa']}
+function lkCell(p,w){const L=S.lookup;if(!p.t)return {t:'No NFL team'};const sc=L.sched?.[p.t];if(!sc||!(String(w) in sc))return {t:'Not in schedule'};
+  const g=sc[String(w)];if(g===null)return {t:'Bye',bye:1};const o=L.oprk?.[p.p]?.[g.o];
+  return {opp:(g.a?'@':'')+g.o,r:o?o.r:null,avg:o?o.a:null,played:g.k<Date.now()}}
+function lkEasy(p,ws){return ws.filter(w=>(lkCell(p,w).r||0)>=23).length}
+function lkWeeks(){const L=S.lookup,a=[];for(let w=L.currentWeek;w<=L.lastWeek;w++)a.push(w);return a}
+function lookupView(){const L=S.lookup,I=lkIndex();
+  if(!L||!I)return `<section class="panel"><div class="ph"><h2>Matchup lookup</h2></div><div class="empty">Player data for the lookup has not been loaded into the database yet. Open Claude and tell Linda to refresh.</div></section>`;
+  const W=lkWeeks(),PO=W.filter(w=>w>=L.playoffStart),ord2=ordS;
+  const list=LK.ids.map(id=>I.by.get(id)).filter(Boolean),pos=new Map(list.map((p,i)=>[p,i]));
+  const rows=sortRows(list,'lk',(p,k)=>k==='add'?pos.get(p):k==='player'?p.n.toLowerCase():k==='owner'?lkOwner(p)[0].toLowerCase():k==='easy'?lkEasy(p,W):k==='poe'?lkEasy(p,PO):k.startsWith('w')?lkCell(p,+k.slice(1)).r??null:null,(a,b)=>pos.get(a)-pos.get(b));
+  const asof=L.asOf?new Date(L.asOf).toLocaleString([],{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'time not recorded';
+  const inj=j=>j&&j!=='ACTIVE'&&j!=='NORMAL'?` <span class="lk-inj" title="ESPN injury status">${esc({INJURY_RESERVE:'IR',QUESTIONABLE:'Q',DOUBTFUL:'D',SUSPENSION:'SUSP'}[j]||j)}</span>`:'';
+  const cell=(p,w)=>{const c=lkCell(p,w);if(!c.opp)return `<td class="c lk-w">${c.bye?'Bye':`<span class="dim">${esc(c.t)}</span>`}</td>`;
+    const cl=c.r==null?'':c.r>=23?'m-easy':c.r<=10?'m-hard':'';
+    const tip=c.r!=null?`${c.opp} is ${ord2(c.r)} vs ${p.p} (allows ${c.avg} fantasy pts/game to ${p.p}; ESPN OPRK)${c.played?' · game already played':''}`:'No ESPN opponent rank';
+    return `<td class="c lk-w ${cl}${c.played?' lk-pl':''}" title="${esc(tip)}">${esc(c.opp)}<br>${c.r!=null?`<b>${ord2(c.r)}</b>`:'<span class="dim">No rank</span>'}</td>`};
+  const menu=LK.open&&LK.q.length>=2?`<div class="lk-menu" id="lkMenu" role="listbox">${LK.hits.length?LK.hits.map((p,i)=>`<div class="lk-opt${i===LK.hi?' on':''}" role="option" data-lkadd="${p.i}"><span>${esc(p.n)}${LK.ids.includes(p.i)?' ✓':''}</span><span class="note">${esc(p.p)} · ${esc(p.t||'FA')} · ${esc(lkOwner(p)[0])}</span></div>`).join(''):'<div class="lk-opt note">No player matches</div>'}</div>`:'';
+  return `<section class="panel"><div class="ph"><h2>Matchup lookup</h2><span class="phr">${resetBtn('lk')}<span class="eyebrow">Rest of season · opponent and ESPN opponent rank vs the player's position · click a column to sort (easiest first)</span></span></div>
+  <div class="lk-bar"><div class="lk-srch"><input type="search" id="lkQ" autocomplete="off" value="${esc(LK.q)}" placeholder="Add a player: type a name (any team or free agent)" aria-label="Search players">${menu}</div>
+  <button class="lk-btn" data-lkmine="1">Add my roster</button><button class="lk-btn ghost" data-lkclear="1">Clear</button></div>
+  <div class="lk-meta note"><span>${esc(L.season)} season · Weeks ${L.currentWeek}–${L.lastWeek} · playoffs Wk ${L.playoffStart}–${L.lastWeek} · ${I.all.length} players · data ${esc(asof)}</span>${W.length>5?`<span><button class="lk-btn sm" data-lkstep="-1" aria-label="Earlier weeks">◀ Weeks</button> <button class="lk-btn sm" data-lkstep="1" aria-label="Later weeks">Weeks ▶</button></span>`:''}</div>
+  <div class="tw lk-sc" id="lkSc"><table class="grid lk-t"><thead><tr>${sh('lk','player','Player')}${sh('lk','owner','Team')}${sh('lk','easy','Easy',1,'Weeks from now to the end of the fantasy season where the opponent ranks 23rd–32nd against his position')}${sh('lk','poe','Playoff easy',1,'Easy matchups in the fantasy playoff weeks only')}${W.map(w=>sh('lk','w'+w,'Wk '+w+(w>=L.playoffStart?' <small class="lk-po">Playoffs</small>':''),1)).join('')}</tr></thead><tbody>
+  ${rows.length?rows.map(p=>{const [o,oc]=lkOwner(p);return `<tr><td class="lk-f0"><button class="lk-x" data-lkrm="${p.i}" aria-label="Remove ${esc(p.n)}">×</button><b>${esc(p.n)}</b> <span class="note">${esc(p.p)} · ${esc(p.t||'FA')}</span>${inj(p.j)}</td><td class="lk-f1"><span class="chip ${oc}" title="${esc(o)}">${esc(o)}</span></td><td class="num lk-f2">${lkEasy(p,W)}</td><td class="num lk-f3">${lkEasy(p,PO)}</td>${W.map(w=>cell(p,w)).join('')}</tr>`}).join('')
+   :`<tr><td colspan="${4+W.length}" class="empty">Search above to add players: yours, other teams' and free agents. Add as many as you like; Clear starts over.</td></tr>`}
+  </tbody></table></div><div class="legend"><span><i class="m-easy"></i>23rd–32nd: easy matchup</span><span><i class="m-hard"></i>1st–10th: tough matchup</span><span>Rank = ESPN's opponent rank (OPRK) for the player's position, season to date. Easy and Playoff easy count the 23rd–32nd weeks. The list is not saved.</span></div></section>`}
+function lkSearch(){const I=lkIndex();if(!I)return;const q=I.key(LK.q).trim();if(q.length<2){LK.hits=[];return}const parts=q.split(/\s+/);
+  LK.hits=I.all.filter(p=>parts.every(s=>p.key.includes(s))).sort((a,b)=>(b.key.startsWith(q)-a.key.startsWith(q))||(b.w||0)-(a.w||0)).slice(0,8);LK.hi=0}
+function lkRedraw(focus){render();if(focus){const i=document.getElementById('lkQ');if(i){i.focus();const n=i.value.length;try{i.setSelectionRange(n,n)}catch(e){}}}}
+function lkAdd(id){if(id&&!LK.ids.includes(id))LK.ids.push(id);LK.q='';LK.hits=[];LK.open=false;lkRedraw(true)}
+document.addEventListener('input',e=>{if(e.target.id!=='lkQ')return;LK.q=e.target.value;LK.open=true;lkSearch();lkRedraw(true)});
+document.addEventListener('keydown',e=>{if(e.target.id!=='lkQ')return;
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){if(!LK.hits.length)return;e.preventDefault();LK.hi=(LK.hi+(e.key==='ArrowDown'?1:-1)+LK.hits.length)%LK.hits.length;lkRedraw(true)}
+  else if(e.key==='Enter'){e.preventDefault();const p=LK.hits[LK.hi];if(p)lkAdd(p.i)}
+  else if(e.key==='Escape'&&LK.open){LK.open=false;lkRedraw(true)}});
+document.addEventListener('mousedown',e=>{const a=e.target.closest('[data-lkadd]');if(a){e.preventDefault();lkAdd(+a.dataset.lkadd)}});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-lkrm],[data-lkmine],[data-lkclear],[data-lkstep]');if(!t)return;
+  if(t.dataset.lkrm){LK.ids=LK.ids.filter(x=>x!==+t.dataset.lkrm);return render()}
+  if(t.dataset.lkmine){const L=S.lookup,I=lkIndex();if(I)I.all.filter(p=>+p.o===+L.myTeam).forEach(p=>{if(!LK.ids.includes(p.i))LK.ids.push(p.i)});return render()}
+  if(t.dataset.lkclear){LK.ids=[];LK.q='';LK.open=false;Object.assign(SORT.lk,SORT_DEF.lk);return lkRedraw(true)}
+  if(t.dataset.lkstep){const s=document.getElementById('lkSc'),c=s?.querySelector('td.lk-w');if(s)s.scrollBy({left:+t.dataset.lkstep*5*(c?c.offsetWidth:110),behavior:'smooth'})}});
+document.addEventListener('focusout',e=>{if(e.target.id==='lkQ'&&LK.open)setTimeout(()=>{if(document.activeElement?.id!=='lkQ'&&LK.open){LK.open=false;render()}},150)});
 
 (async()=>{
   async function load(){
@@ -1788,6 +1878,7 @@ try{new MutationObserver(()=>{cancelAnimationFrame(HT_T);HT_T=requestAnimationFr
       try{const tt=await fetch('data/returns-totals.json?t='+Date.now(),{cache:'no-store'});S.rtot=tt.ok?await tt.json():S.rtot||null}catch(e){}
       try{const tr=await fetch('data/db/transactions/log.json?t='+Date.now(),{cache:'no-store'});S.tx=tr.ok?await tr.json():S.tx||null}catch(e){}
       try{const sr=await fetch('data/schedule.json?t='+Date.now(),{cache:'no-store'});S.sched=sr.ok?await sr.json():S.sched||null}catch(e){}
+      try{const lk=await fetch('data/lookup.json?t='+Date.now(),{cache:'no-store'});if(lk.ok)lkTake(await lk.json())}catch(e){}
       try{const br=await fetch('data/beta.json?t='+Date.now(),{cache:'no-store'});S.beta=br.ok?await br.json():S.beta||{}}catch(e){}
       try{const bq=await fetch('data/beta-runs.json?t='+Date.now(),{cache:'no-store'});S.betaruns=bq.ok?await bq.json():S.betaruns||{}}catch(e){}
       try{const fq=await fetch('data/firm-runs.json?t='+Date.now(),{cache:'no-store'});S.firmruns=fq.ok?await fq.json():S.firmruns||{}}catch(e){}

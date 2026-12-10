@@ -54,6 +54,11 @@ jobs:
         run: |
           set +e
           if python3 tools/db/schedule_pull.py /tmp/schedule.json --prev data/schedule.json; then cp /tmp/schedule.json data/schedule.json; else echo "::warning::schedule_pull failed; last good data/schedule.json kept"; fi
+      - name: Refresh matchup lookup data (every run; a failure keeps the last good data/lookup.json)
+        working-directory: legal-troubles
+        run: |
+          set +e
+          if python3 tools/build_lookup.py /tmp/lookup.json; then cp /tmp/lookup.json data/lookup.json; else echo "::warning::build_lookup failed; last good data/lookup.json kept"; fi
       - name: Build candidate bundle (last good data kept and marked stale for any failed section)
         working-directory: legal-troubles
         run: |
@@ -81,6 +86,7 @@ jobs:
           [ -f legal-troubles/data/punting.json ] && git add legal-troubles/data/punting.json
           [ -f legal-troubles/data/returns-totals.json ] && git add legal-troubles/data/returns-totals.json
           [ -f legal-troubles/data/schedule.json ] && git add legal-troubles/data/schedule.json
+          [ -f legal-troubles/data/lookup.json ] && git add legal-troubles/data/lookup.json
           # Guard: a stored week (or its raw archive) may be added, never modified or deleted
           CHG=$(git diff --name-only --diff-filter=MDRT -- legal-troubles/data/rg/weeks legal-troubles/data/rg/raw ':(glob)legal-troubles/data/rg/injuries/20*.json')
           if [ -n "$CHG" ]; then echo "::error::stored weeks changed, refusing to commit them: $CHG"; git checkout -- legal-troubles/data/rg/weeks legal-troubles/data/rg/raw legal-troubles/data/rg/injuries legal-troubles/data/rg/index.json; fi
