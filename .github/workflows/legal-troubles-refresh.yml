@@ -59,6 +59,15 @@ jobs:
         run: |
           set +e
           if python3 tools/build_lookup.py /tmp/lookup.json; then cp /tmp/lookup.json data/lookup.json; else echo "::warning::build_lookup failed; last good data/lookup.json kept"; fi
+      - name: Weather saves (measured weather every run; forecast on the first 6-11 AM ET run of Tue/Fri/Sat/Sun; a failure keeps the last good file)
+        working-directory: legal-troubles
+        run: |
+          set +e
+          D=$(TZ=America/New_York date +%u); H=$(TZ=America/New_York date +%-H); SNAP=""
+          case "$D" in 2|5|6|7) if [ "$H" -ge 6 ] && [ "$H" -lt 12 ]; then SNAP="--snapshot auto"; fi;; esac
+          cp data/db/weather/db.json /tmp/wx.json
+          python3 tools/weather/weather_db.py /tmp/wx.json --actuals $SNAP; RC=$?
+          if { [ $RC -eq 0 ] || [ $RC -eq 2 ] || [ $RC -eq 3 ]; } && python3 -c "import json,sys; d=json.load(open('/tmp/wx.json')); sys.exit(0 if d.get('weeks') and d.get('rosters') else 1)"; then cp /tmp/wx.json data/db/weather/db.json; [ $RC -eq 0 ] || echo "::warning::weather save rc=$RC (see CHECK lines above)"; else echo "::warning::weather save failed (rc=$RC); last good file kept"; fi
       - name: Build candidate bundle (last good data kept and marked stale for any failed section)
         working-directory: legal-troubles
         run: |
@@ -87,6 +96,7 @@ jobs:
           [ -f legal-troubles/data/returns-totals.json ] && git add legal-troubles/data/returns-totals.json
           [ -f legal-troubles/data/schedule.json ] && git add legal-troubles/data/schedule.json
           [ -f legal-troubles/data/lookup.json ] && git add legal-troubles/data/lookup.json
+          [ -f legal-troubles/data/db/weather/db.json ] && git add legal-troubles/data/db/weather/db.json
           # Guard: a stored week (or its raw archive) may be added, never modified or deleted
           CHG=$(git diff --name-only --diff-filter=MDRT -- legal-troubles/data/rg/weeks legal-troubles/data/rg/raw ':(glob)legal-troubles/data/rg/injuries/20*.json')
           if [ -n "$CHG" ]; then echo "::error::stored weeks changed, refusing to commit them: $CHG"; git checkout -- legal-troubles/data/rg/weeks legal-troubles/data/rg/raw legal-troubles/data/rg/injuries legal-troubles/data/rg/index.json; fi

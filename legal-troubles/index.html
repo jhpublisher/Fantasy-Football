@@ -356,6 +356,58 @@ ul.list{margin:0;padding:0;list-style:none;display:grid;gap:6px}
 @media(max-width:700px){.lk-t th:nth-child(n+2),.lk-f1,.lk-f2,.lk-f3{position:static;box-shadow:none}.lk-t th:nth-child(1),.lk-f0{min-width:170px;max-width:170px}}
 </style>
 
+<style>
+/* Weather tab (Dec 9): all classes start with wx- so nothing else on the page changes */
+.wxv{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;min-width:0}
+.wx-weeks{display:flex;gap:4px;overflow-x:auto;padding-bottom:2px}
+.wx-wk{flex:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;min-width:44px;height:38px;padding:0 8px;cursor:pointer;font-weight:600}
+.wx-wk[aria-pressed=true]{background:var(--field);border-color:var(--field);color:var(--bg)}
+.wx-wk:disabled{opacity:.4;cursor:default}
+.wx-fresh{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.88rem;color:var(--muted);display:grid;gap:2px}
+.wx-fresh b{color:var(--ink);font-weight:600}
+.wx-ctl{display:grid;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.wx-ctl summary{cursor:pointer;min-height:32px;display:flex;align-items:center;gap:8px}
+.wx-ctl h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1.15rem;margin:0;display:inline}
+.wx-ctl h2 small{font-family:var(--body);text-transform:none;font-weight:500;font-size:.85rem;color:var(--muted)}
+.wx-row{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-top:8px}
+.wx-tm{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:6px 12px 6px 8px;cursor:pointer;min-height:40px;background:var(--bg);font-size:.9rem}
+.wx-tm input,.wx-tog input{width:18px;height:18px;margin:0;accent-color:var(--field)}
+.wx-tm i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.wx-tm.on{border-color:var(--ink)}
+.wx-btn{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:8px 12px;cursor:pointer;font-weight:600;min-height:40px}
+.wx-btn:disabled{opacity:.5;cursor:default}
+.wx-tog{display:inline-flex;gap:6px;align-items:center;font-size:.9rem;min-height:40px;cursor:pointer}
+.wx-legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.85rem;color:var(--muted);margin-top:8px}
+.wx-slot{display:grid;gap:10px}
+.wx-slot h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:1.3rem;margin:0;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.wx-slot h3 small{font-family:var(--body);font-weight:500;text-transform:none;font-size:.85rem;color:var(--muted)}
+.wx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.wx-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:10px;align-content:start;min-width:0}
+.wx-ch{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.wx-mu{font-family:var(--display);font-weight:800;font-size:1.45rem;line-height:1;text-transform:uppercase}
+.wx-pill{font-size:.78rem;font-weight:600;border-radius:999px;padding:3px 10px;white-space:nowrap;color:var(--bg)}
+.wx-l-none{background:var(--muted)}.wx-l-low{background:var(--good)}.wx-l-moderate{background:var(--warn)}.wx-l-high{background:var(--bad)}.wx-l-unknown{background:var(--info)}
+.wx-wx{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center}
+.wx-wx svg{width:64px;height:64px}
+.wx-big{font-family:var(--display);font-weight:800;font-size:2.4rem;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.wx-lab{font-weight:600}
+.wx-st{font-size:.9rem;color:var(--muted)}
+.wx-st span{white-space:nowrap}
+.wx-ven{font-size:.85rem;color:var(--muted)}
+.wx-note{font-size:.9rem;border-left:3px solid var(--line);padding-left:8px}
+.wx-n-moderate{border-color:var(--warn)}.wx-n-high{border-color:var(--bad)}
+.wx-snap{font-size:.8rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px}
+.wx-snap span{white-space:nowrap}.wx-snap b{color:var(--ink);font-weight:600}
+.wx-pl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;border-top:1px solid var(--line);padding-top:10px}
+.wx-pl h4{margin:0 0 4px;font-size:.78rem;color:var(--muted);font-weight:600}
+.wx-chips{display:flex;flex-direction:column;gap:3px}
+.wx-chip{font-size:.86rem;border-left:4px solid;padding:2px 6px;border-radius:4px;background:var(--sunk);display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}
+.wx-chip em{font-style:normal;color:var(--muted);font-size:.78rem}
+.wx-chip.bn{opacity:.7}.wx-chip.ir{text-decoration:line-through;opacity:.55}
+.wx-none{font-size:.85rem;color:var(--muted)}
+.wx-foot{font-size:.8rem;color:var(--muted);margin:0}
+@media(max-width:600px){.wx-wx{grid-template-columns:52px minmax(0,1fr) auto}.wx-wx svg{width:52px;height:52px}.wx-big{font-size:2rem}}
+</style>
 <header class="top">
   <div class="top-in">
     <div class="brand"><h1>Legal Troubles <span>Dashboard</span></h1><span class="eyebrow"><span id="stamp">Loading data…</span></span></div>
@@ -368,6 +420,7 @@ ul.list{margin:0;padding:0;list-style:none;display:grid;gap:6px}
       <button class="tab" role="tab" id="tab-waivers" aria-selected="false" data-v="waivers" title="Waivers and free agents in one place. Use the two buttons at the top to switch.">Waivers &amp; FA's</button>
       <button class="tab" role="tab" id="tab-lookup" aria-selected="false" data-v="lookup" title="Look up any players, yours, other teams' or free agents, and compare their rest-of-season matchups.">Matchup lookup</button>
       <button class="tab" role="tab" id="tab-schedule" aria-selected="false" data-v="schedule">NFL schedule</button>
+      <button class="tab" role="tab" id="tab-weather" aria-selected="false" data-v="weather" title="Game weather: forecasts before kickoff and the measured conditions after each game, with the players in each game.">Weather</button>
       <button class="tab" role="tab" id="tab-beta" aria-selected="false" data-v="beta" title="Practice picks for the return game. Not for lineup decisions.">Beta</button>
     </nav>
     <div class="dates" id="dates"></div>
@@ -1581,7 +1634,115 @@ document.addEventListener('click',e=>{const v=e.target.closest('[data-txv]');if(
   if(e.target.closest('[data-txmore]')){TX.n+=60;return render()}});
 document.addEventListener('change',e=>{const s=e.target.closest('select[data-tx]');if(!s)return;TX[s.dataset.tx]=s.value;TX.n=60;render()});
 
-function render(){M=S.extras||null;try{normalize()}catch(e){console.warn('normalize failed',e)}mergePlans();datesStrip();const v={overview,returns:returnsView,league,roster,market,news:newsView,schedule:scheduleView,waivers:wafView,lookup:lookupView,beta:betaView}[S.view];let body;try{body=v()}catch(e){console.warn('view failed',S.view,e);body=`<div class="empty">This tab couldn't be drawn from the current data (${esc(e.message||e)}). Some fields are missing or in an unexpected shape; the other tabs still work. Details are in the browser console.</div>`}let bn='';try{bn=banners()}catch(e){bn=`<div class="banner amber"><b>Data status unavailable:</b> ${esc(e.message||e)}</div>`}let fb='';try{fb=freshBanner(S.view==='waivers'&&WF.v==='fa'?'market':S.view)}catch(e){console.warn('fresh failed',e)}$('#view').innerHTML=bn+fb+body;
+/* ---------- Weather tab (Joe, Dec 9) ----------
+   Reads weather/db.json, a file of this artifact written by the weather saves (claude/tools/weather/weather_db.py).
+   Per game: forecasts saved Tue/Fri/Sat/Sun mornings (NWS) and the conditions measured during the game (nearest airport station). */
+const WX={d:null,err:null,week:null,sel:null,onlyP:false,hideD:false,ctl:null};
+try{const s=JSON.parse(localStorage.getItem('lt-wx')||'null');if(s){WX.selSaved=s.sel||[];WX.onlyP=!!s.onlyP;WX.hideD=!!s.hideD}}catch(e){}
+const wxSave=()=>{try{localStorage.setItem('lt-wx',JSON.stringify({sel:[...WX.sel],onlyP:WX.onlyP,hideD:WX.hideD}))}catch(e){}};
+// claude.ai dashboard: the artifact's own file weather/db.json; GitHub site: data/db/weather/db.json (refreshed by the Action)
+function wxGet(urls){const u=urls[0];return fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).catch(e=>urls.length>1?wxGet(urls.slice(1)):Promise.reject(e))}
+function wxLoad(){wxGet(['weather/db.json','data/db/weather/db.json'])
+  .then(d=>{if(!d||!d.weeks||!d.rosters)throw new Error('file is missing weeks or rosters');WX.d=d;WX.err=null;const R=d.rosters;
+    WX.sel=new Set([R.our,...(WX.selSaved||[]).filter(id=>R.teams.some(t=>t.id===id))]);if(WX.week==null)WX.week=d.currentWeek;if(S.view==='weather')render()})
+  .catch(e=>{WX.err=String(e.message||e);if(S.view==='weather')render()})}
+wxLoad();
+const WX_LVL={none:'No factor',low:'Minimal',moderate:'Some impact',high:'Big impact',unknown:'No data'};
+const WX_PAL=['#2f5d8a','#a23b72','#c46b16','#6a4fb3','#0f7c80','#8a5d12','#b23a32','#4f7a28','#7a4b3a','#3b6fb6','#9c3fa0','#5b6b2f','#cc5a71'];
+const WX_DEFS=`<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="wxi-sun"><circle cx="32" cy="32" r="11" fill="#f2b632"/><g stroke="#f2b632" stroke-width="4" stroke-linecap="round"><path d="M32 8v7M32 49v7M8 32h7M49 32h7M15 15l5 5M44 44l5 5M49 15l-5 5M20 44l-5 5"/></g></g>
+<g id="wxi-moon"><path d="M40 12a20 20 0 1 0 12 30a16 16 0 0 1-12-30z" fill="#c9cde8"/></g>
+<g id="wxi-cloud"><path d="M18 46h28a10 10 0 0 0 0-20a14 14 0 0 0-27-3a11 11 0 0 0-1 23z" fill="#9aa6b2"/></g>
+<g id="wxi-cloudS"><path d="M22 50h24a9 9 0 0 0 0-18a12 12 0 0 0-23-2a10 10 0 0 0-1 20z" fill="#9aa6b2"/></g>
+<g id="wxi-drops"><g stroke="#3d7fd6" stroke-width="3.5" stroke-linecap="round"><path d="M22 52l-3 7M32 52l-3 7M42 52l-3 7"/></g></g>
+<g id="wxi-drop1"><g stroke="#3d7fd6" stroke-width="3.5" stroke-linecap="round"><path d="M30 52l-3 7"/></g></g>
+<g id="wxi-bolt"><path d="M34 44l-8 12h6l-3 8l10-13h-6l4-7z" fill="#f2b632"/></g>
+<g id="wxi-flakes" fill="#6fb4e8"><circle cx="21" cy="55" r="3"/><circle cx="32" cy="58" r="3"/><circle cx="43" cy="55" r="3"/></g>
+<g id="wxi-fog"><g stroke="#9aa6b2" stroke-width="4" stroke-linecap="round"><path d="M12 48h40M16 56h32"/></g></g>
+<g id="wxi-dome"><path d="M8 46a24 18 0 0 1 48 0z" fill="#8a9aa6"/><path d="M8 46a24 18 0 0 1 48 0" fill="none" stroke="#5d6b74" stroke-width="2"/><g stroke="#5d6b74" stroke-width="2"><path d="M20 33v13M32 28v18M44 33v13"/></g><rect x="5" y="46" width="54" height="6" rx="2" fill="#5d6b74"/></g>
+</defs></svg>`;
+function wxIcon(cond,night,roof){const u=id=>`<use href="#wxi-${id}"/>`,sm=night?'moon':'sun';let g;
+  if(roof)g=u('dome');else if(cond==='clear')g=u(sm);
+  else if(cond==='partly')g=`<g transform="translate(-6,-6) scale(.8)">${u(sm)}</g><g transform="translate(6,4) scale(.85)">${u('cloud')}</g>`;
+  else if(cond==='cloudy')g=u('cloud');else if(cond==='fog')g=`<g transform="translate(0,-8)">${u('cloud')}</g>${u('fog')}`;
+  else if(cond==='chance')g=`<g transform="translate(-6,-10) scale(.8)">${u(sm)}</g><g transform="translate(0,-6)">${u('cloudS')}</g>${u('drop1')}`;
+  else if(cond==='rain')g=`<g transform="translate(0,-8)">${u('cloud')}</g>${u('drops')}`;
+  else if(cond==='storm')g=`<g transform="translate(0,-10)">${u('cloud')}</g>${u('bolt')}<g transform="translate(-6,-2)">${u('drop1')}</g>`;
+  else if(cond==='mix')g=`<g transform="translate(0,-8)">${u('cloud')}</g><g transform="translate(-8,0)">${u('drop1')}</g><g fill="#6fb4e8"><circle cx="38" cy="55" r="3"/><circle cx="46" cy="58" r="3"/></g>`;
+  else if(cond==='snow')g=`<g transform="translate(0,-8)">${u('cloud')}</g>${u('flakes')}`;else g=u('cloud');
+  return `<svg viewBox="0 0 64 64" role="img" aria-label="${esc(roof?'Dome':cond||'weather')}">${g}</svg>`}
+function wxTeams(){const R=WX.d.rosters,col={},nm={};let i=0;for(const t of R.teams){col[t.id]=t.id===R.our?'var(--field)':WX_PAL[i++%WX_PAL.length];nm[t.id]=t.id===R.our?t.n+' (you)':t.n}return {col,nm}}
+const wxShort=n=>n.length>12?n.slice(0,11).trim()+'…':n;
+function wxPlayers(nfl){const R=WX.d.rosters,out=[];for(const t of R.teams)if(WX.sel.has(t.id))for(const p of t.p)if(p[2]===nfl)out.push({t:t.id,n:p[0],pos:p[1],slot:p[3],st:p[4]});
+  const bn=p=>p.slot==='Bench'||p.slot==='IR'?1:0;return out.sort((a,b)=>(a.t===R.our?0:1)-(b.t===R.our?0:1)||bn(a)-bn(b)||a.t-b.t)}
+function wxChip(p,T){const R=WX.d.rosters,cls=p.slot==='IR'?'ir':p.slot==='Bench'?'bn':'';
+  const who=p.t===R.our?'':(p.t===R.opp?'Opp':wxShort(T.nm[p.t]))+' · ',tag=who+(p.slot==='Bench'?'bench':p.slot==='IR'?'IR':'starter');
+  return `<div class="wx-chip ${cls}" style="border-color:${T.col[p.t]}" title="${esc(T.nm[p.t])}: ${esc(p.slot)}${p.st&&p.st!=='ACTIVE'?', '+esc(String(p.st).toLowerCase()):''}"><span>${esc(p.n)} <em>${esc(p.pos)}</em></span><em>${esc(tag)}</em></div>`}
+function wxShown(g){if(g.actual&&!g.actual.error&&g.actual.tempF!=null)return {kind:'actual',w:g.actual};
+  const ks=Object.keys(g.forecasts||{}).filter(k=>!g.forecasts[k].error).sort((a,b)=>g.forecasts[a].takenAt<g.forecasts[b].takenAt?1:-1);
+  return ks.length?{kind:'forecast',w:g.forecasts[ks[0]]}:{kind:'none',w:{}}}
+const wxRoofed=g=>g.roof==='dome'||(g.roof==='retractable'&&g.roofStatus==='closed');
+// next scheduled forecast save: Tue/Fri/Sat/Sun about 7:46 AM ET, before kickoff
+function wxNext(ko){const now=new Date();for(let i=0;i<8;i++){const p=etParts(new Date(now.getTime()+i*864e5)),t=etInstant(p.y,p.m,p.d,7,46),wd=new Date(Date.UTC(p.y,p.m-1,p.d)).getUTCDay();
+  if([0,2,5,6].includes(wd)&&t>now)return t<new Date(ko)?t:null}return null}
+const wxDay=t=>new Date(t).toLocaleDateString('en-US',{timeZone:TZ,weekday:'short'});
+const wxTime=t=>new Date(t).toLocaleTimeString('en-US',{timeZone:TZ,hour:'numeric',minute:'2-digit'});
+function wxCard(g,isCur,T){const s=wxShown(g),w=s.w||{},roofed=wxRoofed(g),ko=new Date(g.kickoff);
+  const lh=(ko.getUTCHours()+ko.getUTCMinutes()/60+(g.lon||-80)/15+48)%24,night=lh>=17.5||lh<6.5;
+  const imp=g.impact||{level:'unknown',notes:['No weather data']};
+  const wind=w.windMph!=null?`<span>Wind ${w.windMph} mph${w.gustMph?`, gusts ${w.gustMph}`:''}</span>`:'';
+  const wetCode=(w.wxCodes||[]).some(c=>/RA|DZ|SN|PL|TS/.test(c));
+  const wet=s.kind==='actual'?(g.us===false?`<span>${wetCode?'Rain reported, amount':'Rain amount'} not measured overseas</span>`:w.precipIn?`<span>Rain ${(+w.precipIn).toFixed(2)} in</span>`:`<span>Rain ${wetCode?'trace':'none'}</span>`)
+    :s.kind==='forecast'?`<span>Rain chance ${w.precipProb??0}%</span>${w.snowIn?`<span>Snow ${w.snowIn} in</span>`:''}`:'<span>No forecast saved for this game</span>';
+  const head=s.kind==='actual'?'Actual during game':s.kind==='forecast'?'Forecast':'No weather saved';
+  const label=roofed?'Indoors':s.kind==='forecast'?(w.text||w.label):(w.label||'No weather saved');
+  const roofTxt=g.roof==='dome'?'Dome':g.roof==='retractable'?(g.roofStatus?`Retractable roof (${g.roofStatus})`:'Retractable roof'):'Open air';
+  let snaps='';
+  if(isCur){const saved=Object.values(g.forecasts||{}).filter(f=>!f.error).map(f=>f.takenAt).sort(),nx=ko>new Date()?wxNext(g.kickoff):null;
+    snaps=`<div class="wx-snap" title="Each forecast is saved to the database, so it can be compared with what actually happened">`+(saved.length?`<span>Forecast saved ${saved.map(t=>`<b>${esc(wxDay(t))} ${esc(wxTime(t))}</b>`).join(', ')}</span>`:'<span>No forecast saved yet</span>')
+      +(ko>new Date()?`<span>${nx?`Next update ${esc(wxDay(nx))} morning`:'No more updates before kickoff'}</span>`:s.kind==='actual'?'':'<span>Actual weather is saved the morning after the game</span>')+`</div>`}
+  if(s.kind==='actual')snaps+=`<div class="wx-snap" title="Hourly reports from the nearest airport weather station during the game">Measured at ${esc(w.stationName||w.station)} airport (${esc(w.reports)} hourly reports)</div>`;
+  let pl='';if(isCur){const A=wxPlayers(g.away),H=wxPlayers(g.home);
+    pl=`<div class="wx-pl"><div><h4 title="Players from the ticked teams who play for ${esc(g.away)}">${esc(g.away)} (away)</h4><div class="wx-chips">${A.map(p=>wxChip(p,T)).join('')||'<span class="wx-none">No players</span>'}</div></div><div><h4 title="Players from the ticked teams who play for ${esc(g.home)}">${esc(g.home)} (home)</h4><div class="wx-chips">${H.map(p=>wxChip(p,T)).join('')||'<span class="wx-none">No players</span>'}</div></div></div>`}
+  return `<article class="wx-card"><div class="wx-ch"><div class="wx-mu">${esc(g.away)} @ ${esc(g.home)}</div><span class="wx-pill wx-l-${esc(imp.level)}" title="Rule of thumb from wind, rain, snow and cold. Not a scoring model.">${WX_LVL[imp.level]||esc(imp.level)}</span></div>
+  <div class="wx-wx">${wxIcon(roofed?'dome':w.cond,night,roofed)}<div><div class="wx-lab">${esc(label)}</div><div class="wx-st">${esc(head)}</div></div><div class="wx-big">${w.tempF!=null?esc(w.tempF)+'°':''}</div></div>
+  ${roofed?`<div class="wx-st">${w.tempF!=null?`Outside: ${esc(w.tempF)}°, wind ${esc(w.windMph)} mph`:'Outside weather not saved'}</div>`:`<div class="wx-st">${[wind,wet].filter(Boolean).join(' · ')}</div>`}
+  <div class="wx-ven">${esc(g.venue)} · ${esc(g.city)} · ${esc(roofTxt)}</div>
+  <div class="wx-note wx-n-${esc(imp.level)}">${(imp.notes||[]).map(esc).join('. ')}</div>${snaps}${pl}</article>`}
+function wxBye(T){const R=WX.d.rosters,b=(WX.d.bye||{})[String(WX.week)]||[],ps=[];
+  for(const t of R.teams)if(WX.sel.has(t.id))for(const p of t.p)if(b.includes(p[2])||p[2]==='FA')ps.push(`${p[0]} (${p[2]==='FA'?'no NFL team':p[2]+' bye'}${t.id===R.our?'':', '+(t.id===R.opp?'Opp':wxShort(T.nm[t.id]))})`);
+  return `<div><b>On bye:</b> ${esc(b.join(', ')||'no teams')}. ${ps.length?'Not playing from the ticked teams: '+esc(ps.join(', '))+'.':'None of the ticked teams’ players are on bye.'}</div>`}
+function weatherView(){
+  if(WX.err)return `<div class="empty">The weather file couldn't be loaded (${esc(WX.err)}). Open Claude and tell Linda to run the weather save.</div>`;
+  if(!WX.d)return `<div class="empty">Loading weather…</div>`;
+  const D=WX.d,R=D.rosters,T=wxTeams(),wk=WX.week,isCur=+wk===+D.currentWeek,games=Object.values(D.weeks[wk]?.games||{}).sort((a,b)=>a.kickoff<b.kickoff?-1:a.kickoff>b.kickoff?1:a.home<b.home?-1:1);
+  const vis=games.filter(g=>!(WX.hideD&&wxRoofed(g))&&!(WX.onlyP&&isCur&&!wxPlayers(g.away).length&&!wxPlayers(g.home).length));
+  const slots={};for(const g of vis)(slots[g.kickoff]||=[]).push(g);
+  const board=Object.keys(slots).sort().map(k=>`<section class="wx-slot"><h3 title="Games that kick off at this time (Eastern)">${esc(new Date(k).toLocaleDateString('en-US',{timeZone:TZ,weekday:'long',month:'short',day:'numeric'}))} <small>${esc(wxTime(k))} ET · ${slots[k].length} game${slots[k].length>1?'s':''}</small></h3><div class="wx-grid">${slots[k].map(g=>wxCard(g,isCur,T)).join('')}</div></section>`).join('')||'<p class="wx-none">No games match these filters.</p>';
+  const fcT=games.flatMap(g=>Object.values(g.forecasts||{}).filter(f=>!f.error).map(f=>f.takenAt)).sort().pop(),nAct=games.filter(g=>g.actual&&!g.actual.error).length,anyFc=games.some(g=>Object.keys(g.forecasts||{}).length);
+  const fresh=isCur?`<div><b>Week ${esc(wk)}: forecast</b> from the National Weather Service, last saved ${esc(fcT?fmtShort(fcT):'not yet')}. Forecasts save Tue, Fri, Sat and Sun mornings; the measured conditions save the morning after each game.</div><div>Players: ESPN rosters as of ${esc(fmtShort(R.pulledAt))}.</div>${wxBye(T)}`
+    :`<div><b>Week ${esc(wk)}: actual conditions</b> for ${nAct} of ${games.length} games, measured at the nearest airport weather station during the game (kickoff to about 3¼ hours later).</div><div>${anyFc?'Forecasts saved before the games are kept in the database.':'No forecasts were saved before this week.'} Players are listed on the current week only.</div>`;
+  const weeks=Array.from({length:18},(_,i)=>i+1).map(w=>`<button type="button" class="wx-wk" data-wxw="${w}" aria-pressed="${+w===+wk}" ${D.weeks[w]?'':'disabled title="Not played yet"'}>Wk ${w}</button>`).join('');
+  const order=[...R.teams].sort((a,b)=>a.id===R.our?-1:b.id===R.our?1:a.n.localeCompare(b.n));
+  const teams=order.map(t=>`<label class="wx-tm${WX.sel.has(t.id)?' on':''}"><input type="checkbox" data-wxt="${t.id}" ${t.id===R.our?'disabled ':''}${WX.sel.has(t.id)?'checked':''}><i style="background:${T.col[t.id]}"></i>${esc(T.nm[t.id])}${t.id===R.opp?' · opponent':''}</label>`).join('');
+  const legend=['none','low','moderate','high'].map(l=>`<span><span class="wx-pill wx-l-${l}">${WX_LVL[l]}</span> ${({none:'dome or closed roof',low:'nothing notable',moderate:'wind 15+ mph, gusts 25+, rain, snow or 20° and below',high:'wind 20+ mph, gusts 35+, heavy rain or snow'})[l]}</span>`).join('');
+  if(WX.ctl==null)WX.ctl=!matchMedia('(max-width:600px)').matches;
+  if(!WX.scrolled){WX.scrolled=true;requestAnimationFrame(()=>{const b=document.querySelector('.wx-wk[aria-pressed=true]'),s=b&&b.parentElement;if(s)s.scrollLeft=b.offsetLeft-s.clientWidth/2+b.offsetWidth/2})}
+  return `${WX_DEFS}<div class="wxv"><div class="wx-weeks" role="group" aria-label="NFL week">${weeks}</div>
+  <div class="wx-fresh" title="Where this week's weather comes from and when it was saved">${fresh}</div>
+  <details class="wx-ctl" ${WX.ctl?'open':''}><summary data-wxctl><h2 title="Tick a league team to list its players on the games they play in. Your team is always shown.">Show players from <small>${WX.sel.size===1?'(your team)':`(${WX.sel.size} teams)`}</small></h2></summary>
+  <div class="wx-row">${teams}</div>
+  <div class="wx-row"><button type="button" class="wx-btn" data-wxa="opp" ${R.opp==null?'disabled title="No opponent this week"':''}>Add this week's opponent</button><button type="button" class="wx-btn" data-wxa="all">All teams</button><button type="button" class="wx-btn" data-wxa="none">Just mine</button>
+  <label class="wx-tog"><input type="checkbox" data-wxf="onlyP" ${WX.onlyP?'checked':''} ${isCur?'':'disabled'}> Only games with these players</label><label class="wx-tog"><input type="checkbox" data-wxf="hideD" ${WX.hideD?'checked':''}> Hide dome and closed-roof games</label></div>
+  <div class="wx-legend" title="How each game's weather is rated. A rule of thumb, not a scoring model.">${legend}</div></details>
+  ${board}<p class="wx-foot">Weather database updated ${esc(fmtShort(D.updatedAt))}. Forecasts: National Weather Service. Measured: nearest airport weather station (Iowa Environmental Mesonet archive).</p></div>`}
+document.addEventListener('click',e=>{if(S.view!=='weather')return;
+  const w=e.target.closest('[data-wxw]');if(w&&!w.disabled){WX.week=+w.dataset.wxw;return render()}
+  const a=e.target.closest('[data-wxa]');if(a&&WX.d){const R=WX.d.rosters;if(a.dataset.wxa==='opp'&&R.opp!=null)WX.sel.add(R.opp);else if(a.dataset.wxa==='all')R.teams.forEach(t=>WX.sel.add(t.id));else if(a.dataset.wxa==='none')WX.sel=new Set([R.our]);wxSave();return render()}
+  if(e.target.closest('[data-wxctl]')){e.preventDefault();WX.ctl=!WX.ctl;return render()}});
+document.addEventListener('change',e=>{if(S.view!=='weather')return;const t=e.target.closest('[data-wxt]');if(t){const id=+t.dataset.wxt;t.checked?WX.sel.add(id):WX.sel.delete(id);wxSave();return render()}
+  const f=e.target.closest('[data-wxf]');if(f){WX[f.dataset.wxf]=f.checked;wxSave();return render()}});
+function render(){M=S.extras||null;try{normalize()}catch(e){console.warn('normalize failed',e)}mergePlans();datesStrip();const v={overview,weather:weatherView,returns:returnsView,league,roster,market,news:newsView,schedule:scheduleView,waivers:wafView,lookup:lookupView,beta:betaView}[S.view];let body;try{body=v()}catch(e){console.warn('view failed',S.view,e);body=`<div class="empty">This tab couldn't be drawn from the current data (${esc(e.message||e)}). Some fields are missing or in an unexpected shape; the other tabs still work. Details are in the browser console.</div>`}let bn='';try{bn=banners()}catch(e){bn=`<div class="banner amber"><b>Data status unavailable:</b> ${esc(e.message||e)}</div>`}let fb='';try{fb=freshBanner(S.view==='waivers'&&WF.v==='fa'?'market':S.view)}catch(e){console.warn('fresh failed',e)}$('#view').innerHTML=bn+fb+body;
   document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===S.view));
   if(S.meta){const dt=dataTime();$('#stamp').textContent=`Week ${LGD().week??S.meta.week} · data updated ${dt?fmtShort(dt):'time unknown'}${dt&&(Date.now()-dt)/36e5>STALE_H?' (stale)':''}`}}
 function setView(v){S.view=v;try{localStorage.setItem('lt-bi-view',v)}catch(e){}render()}
@@ -1627,7 +1788,7 @@ document.addEventListener('change',async e=>{const sel=e.target.closest('select[
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#drawer').hidden)closeDrawer();
   if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-rgtw]')){e.preventDefault();const [tt,ww]=e.target.dataset.rgtw.split(':');return openRgTeamWk(tt,ww)}
   if(e.key==='Enter'&&e.target.matches('tr.row')){const t=e.target;t.dataset.rgplayer?openRgPlayer(t.dataset.rgplayer):t.dataset.rgteam?openRgTeam(t.dataset.rgteam):t.dataset.player?openPlayer(t.dataset.player):openTeam(t.dataset.team)}});
-try{const v=localStorage.getItem('lt-bi-view');if(v==='market'){S.view='waivers';WF.v='fa'}else if(v&&['overview','returns','league','roster','market','news','schedule','waivers','lookup','beta'].includes(v))S.view=v}catch(e){}
+try{const v=localStorage.getItem('lt-bi-view');if(v==='market'){S.view='waivers';WF.v='fa'}else if(v&&['overview','returns','league','roster','market','news','schedule','waivers','lookup','weather','beta'].includes(v))S.view=v}catch(e){}
 
 render();
 

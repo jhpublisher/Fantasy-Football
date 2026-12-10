@@ -1,0 +1,395 @@
+{
+ "_about": "NFL 2026 venues keyed by ESPN venue id. roof: dome (fixed roof) | retractable | open. station = nearest airport weather station (METAR) used for actual game conditions; IEM ASOS archive. nws=true: US venue, forecast from the National Weather Service. backup = second station used when the first has too few reports during the game (part-time stations).",
+ "3687": {
+  "name": "AT&T Stadium",
+  "city": "Arlington, TX",
+  "lat": 32.7473,
+  "lon": -97.0945,
+  "roof": "retractable",
+  "station": "GKY",
+  "nws": true
+ },
+ "3752": {
+  "name": "Acrisure Stadium",
+  "city": "Pittsburgh, PA",
+  "lat": 40.4468,
+  "lon": -80.0158,
+  "roof": "open",
+  "station": "AGC",
+  "nws": true
+ },
+ "6501": {
+  "name": "Allegiant Stadium",
+  "city": "Las Vegas, NV",
+  "lat": 36.0909,
+  "lon": -115.1833,
+  "roof": "dome",
+  "station": "LAS",
+  "nws": true
+ },
+ "3622": {
+  "name": "Arrowhead Stadium",
+  "city": "Kansas City, MO",
+  "lat": 39.0489,
+  "lon": -94.4839,
+  "roof": "open",
+  "station": "MKC",
+  "nws": true
+ },
+ "3628": {
+  "name": "Bank of America Stadium",
+  "city": "Charlotte, NC",
+  "lat": 35.2258,
+  "lon": -80.8528,
+  "roof": "open",
+  "station": "CLT",
+  "nws": true
+ },
+ "3493": {
+  "name": "Caesars Superdome",
+  "city": "New Orleans, LA",
+  "lat": 29.9511,
+  "lon": -90.0812,
+  "roof": "dome",
+  "station": "MSY",
+  "nws": true
+ },
+ "3937": {
+  "name": "Empower Field at Mile High",
+  "city": "Denver, CO",
+  "lat": 39.7439,
+  "lon": -105.0201,
+  "roof": "open",
+  "station": "BKF",
+  "nws": true,
+  "backup": "DEN"
+ },
+ "8219": {
+  "name": "Estadio Banorte",
+  "city": "Mexico City, Mexico",
+  "lat": 19.3029,
+  "lon": -99.1505,
+  "roof": "open",
+  "station": "MMMX",
+  "nws": false
+ },
+ "3712": {
+  "name": "EverBank Stadium",
+  "city": "Jacksonville, FL",
+  "lat": 30.3239,
+  "lon": -81.6373,
+  "roof": "open",
+  "station": "CRG",
+  "nws": true
+ },
+ "11930": {
+  "name": "FC Bayern Munich Stadium",
+  "city": "Munich, Germany",
+  "lat": 48.2188,
+  "lon": 11.6247,
+  "roof": "open",
+  "station": "EDDM",
+  "nws": false
+ },
+ "3727": {
+  "name": "Ford Field",
+  "city": "Detroit, MI",
+  "lat": 42.34,
+  "lon": -83.0456,
+  "roof": "dome",
+  "station": "DET",
+  "nws": true
+ },
+ "3738": {
+  "name": "Gillette Stadium",
+  "city": "Foxborough, MA",
+  "lat": 42.0909,
+  "lon": -71.2643,
+  "roof": "open",
+  "station": "OWD",
+  "nws": true
+ },
+ "3948": {
+  "name": "Hard Rock Stadium",
+  "city": "Miami Gardens, FL",
+  "lat": 25.958,
+  "lon": -80.2389,
+  "roof": "open",
+  "station": "OPF",
+  "nws": true
+ },
+ "11938": {
+  "name": "Highmark Stadium",
+  "city": "Orchard Park, NY",
+  "lat": 42.7738,
+  "lon": -78.787,
+  "roof": "open",
+  "station": "BUF",
+  "nws": true
+ },
+ "3679": {
+  "name": "Huntington Bank Field",
+  "city": "Cleveland, OH",
+  "lat": 41.5061,
+  "lon": -81.6995,
+  "roof": "open",
+  "station": "BKL",
+  "nws": true
+ },
+ "3798": {
+  "name": "Lambeau Field",
+  "city": "Green Bay, WI",
+  "lat": 44.5013,
+  "lon": -88.0622,
+  "roof": "open",
+  "station": "GRB",
+  "nws": true
+ },
+ "4738": {
+  "name": "Levi's Stadium",
+  "city": "Santa Clara, CA",
+  "lat": 37.403,
+  "lon": -121.9697,
+  "roof": "open",
+  "station": "SJC",
+  "nws": true
+ },
+ "3806": {
+  "name": "Lincoln Financial Field",
+  "city": "Philadelphia, PA",
+  "lat": 39.9008,
+  "lon": -75.1675,
+  "roof": "open",
+  "station": "PHL",
+  "nws": true
+ },
+ "3812": {
+  "name": "Lucas Oil Stadium",
+  "city": "Indianapolis, IN",
+  "lat": 39.7601,
+  "lon": -86.1639,
+  "roof": "retractable",
+  "station": "IND",
+  "nws": true
+ },
+ "3673": {
+  "name": "Lumen Field",
+  "city": "Seattle, WA",
+  "lat": 47.5952,
+  "lon": -122.3316,
+  "roof": "open",
+  "station": "BFI",
+  "nws": true
+ },
+ "3814": {
+  "name": "M&T Bank Stadium",
+  "city": "Baltimore, MD",
+  "lat": 39.278,
+  "lon": -76.6227,
+  "roof": "open",
+  "station": "BWI",
+  "nws": true,
+  "backup": "DMH"
+ },
+ "11931": {
+  "name": "Maracana Stadium",
+  "city": "Rio de Janeiro, Brazil",
+  "lat": -22.9122,
+  "lon": -43.2302,
+  "roof": "open",
+  "station": "SBRJ",
+  "nws": false
+ },
+ "9119": {
+  "name": "Melbourne Cricket Ground",
+  "city": "Melbourne, Australia",
+  "lat": -37.82,
+  "lon": 144.983,
+  "roof": "open",
+  "station": "YMML",
+  "nws": false
+ },
+ "5348": {
+  "name": "Mercedes-Benz Stadium",
+  "city": "Atlanta, GA",
+  "lat": 33.7554,
+  "lon": -84.4009,
+  "roof": "retractable",
+  "station": "ATL",
+  "nws": true
+ },
+ "3839": {
+  "name": "MetLife Stadium",
+  "city": "East Rutherford, NJ",
+  "lat": 40.8135,
+  "lon": -74.0745,
+  "roof": "open",
+  "station": "TEB",
+  "nws": true
+ },
+ "3810": {
+  "name": "Nissan Stadium",
+  "city": "Nashville, TN",
+  "lat": 36.1665,
+  "lon": -86.7713,
+  "roof": "open",
+  "station": "BNA",
+  "nws": true
+ },
+ "3719": {
+  "name": "Northwest Stadium",
+  "city": "Landover, MD",
+  "lat": 38.9076,
+  "lon": -76.8645,
+  "roof": "open",
+  "station": "ADW",
+  "nws": true,
+  "backup": "DCA"
+ },
+ "3874": {
+  "name": "Paycor Stadium",
+  "city": "Cincinnati, OH",
+  "lat": 39.0954,
+  "lon": -84.516,
+  "roof": "open",
+  "station": "LUK",
+  "nws": true,
+  "backup": "CVG"
+ },
+ "3886": {
+  "name": "Raymond James Stadium",
+  "city": "Tampa, FL",
+  "lat": 27.9759,
+  "lon": -82.5033,
+  "roof": "open",
+  "station": "TPA",
+  "nws": true
+ },
+ "3891": {
+  "name": "NRG Stadium",
+  "city": "Houston, TX",
+  "lat": 29.6847,
+  "lon": -95.4107,
+  "roof": "retractable",
+  "station": "HOU",
+  "nws": true
+ },
+ "1353": {
+  "name": "Santiago Bernabeu",
+  "city": "Madrid, Spain",
+  "lat": 40.4531,
+  "lon": -3.6883,
+  "roof": "retractable",
+  "station": "LEMD",
+  "nws": false
+ },
+ "7065": {
+  "name": "SoFi Stadium",
+  "city": "Inglewood, CA",
+  "lat": 33.9535,
+  "lon": -118.3392,
+  "roof": "dome",
+  "station": "HHR",
+  "nws": true
+ },
+ "3933": {
+  "name": "Soldier Field",
+  "city": "Chicago, IL",
+  "lat": 41.8623,
+  "lon": -87.6167,
+  "roof": "open",
+  "station": "MDW",
+  "nws": true
+ },
+ "1781": {
+  "name": "Stade de France",
+  "city": "Saint-Denis, France",
+  "lat": 48.9245,
+  "lon": 2.3602,
+  "roof": "open",
+  "station": "LFPB",
+  "nws": false
+ },
+ "3970": {
+  "name": "State Farm Stadium",
+  "city": "Glendale, AZ",
+  "lat": 33.5276,
+  "lon": -112.2626,
+  "roof": "retractable",
+  "station": "GEU",
+  "nws": true,
+  "backup": "PHX"
+ },
+ "5534": {
+  "name": "Tottenham Hotspur Stadium",
+  "city": "London, England",
+  "lat": 51.6043,
+  "lon": -0.0664,
+  "roof": "open",
+  "station": "EGLC",
+  "nws": false
+ },
+ "5239": {
+  "name": "U.S. Bank Stadium",
+  "city": "Minneapolis, MN",
+  "lat": 44.9738,
+  "lon": -93.2575,
+  "roof": "dome",
+  "station": "MSP",
+  "nws": true
+ },
+ "2455": {
+  "name": "Wembley Stadium",
+  "city": "London, England",
+  "lat": 51.556,
+  "lon": -0.2796,
+  "roof": "open",
+  "station": "EGLL",
+  "nws": false
+ },
+ "_stationNames": {
+  "GKY": "Arlington Municipal",
+  "AGC": "Pittsburgh Allegheny County",
+  "LAS": "Las Vegas Harry Reid",
+  "MKC": "Kansas City Downtown",
+  "CLT": "Charlotte Douglas",
+  "MSY": "New Orleans Armstrong",
+  "BKF": "Aurora Buckley",
+  "MMMX": "Mexico City Benito Juarez",
+  "CRG": "Jacksonville Craig",
+  "EDDM": "Munich",
+  "DET": "Detroit City",
+  "OWD": "Norwood",
+  "OPF": "Miami Opa-locka",
+  "BUF": "Buffalo Niagara",
+  "BKL": "Cleveland Burke Lakefront",
+  "GRB": "Green Bay Austin Straubel",
+  "SJC": "San Jose",
+  "PHL": "Philadelphia",
+  "IND": "Indianapolis",
+  "BFI": "Seattle Boeing Field",
+  "BWI": "Baltimore BWI",
+  "DMH": "Baltimore Inner Harbor",
+  "SBRJ": "Rio Santos Dumont",
+  "YMML": "Melbourne",
+  "ATL": "Atlanta Hartsfield",
+  "TEB": "Teterboro",
+  "BNA": "Nashville",
+  "ADW": "Joint Base Andrews",
+  "DCA": "Washington Reagan National",
+  "LUK": "Cincinnati Lunken",
+  "CVG": "Cincinnati/Northern Kentucky",
+  "TPA": "Tampa",
+  "HOU": "Houston Hobby",
+  "LEMD": "Madrid Barajas",
+  "HHR": "Hawthorne",
+  "MDW": "Chicago Midway",
+  "LFPB": "Paris Le Bourget",
+  "GEU": "Glendale Municipal",
+  "PHX": "Phoenix Sky Harbor",
+  "DEN": "Denver International",
+  "EGLC": "London City",
+  "MSP": "Minneapolis-St Paul",
+  "EGLL": "London Heathrow"
+ }
+}
