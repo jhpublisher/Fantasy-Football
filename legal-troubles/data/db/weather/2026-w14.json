@@ -1,0 +1,1160 @@
+{
+ "season": 2026,
+ "week": 14,
+ "games": {
+  "401873109": {
+   "espnId": "401873109",
+   "away": "MIN",
+   "home": "NE",
+   "kickoff": "2026-12-11T01:15Z",
+   "kickoffET": "Thu Dec 10, 8:15 PM ET",
+   "venueId": "3738",
+   "venue": "Gillette Stadium",
+   "city": "Foxborough, MA",
+   "roof": "open",
+   "station": "OWD",
+   "forecasts": {
+    "wed": {
+     "source": "NWS",
+     "issued": "2026-12-09T11:15:19+00:00",
+     "takenAt": "2026-12-09T14:07Z",
+     "tempF": 36,
+     "windMph": 2,
+     "windMaxMph": 2,
+     "gustMph": 6,
+     "precipProb": 2,
+     "rainIn": 0.0,
+     "snowIn": 0.0,
+     "cond": "cloudy",
+     "label": "Cloudy",
+     "text": "Mostly Cloudy",
+     "hourly": [
+      {
+       "t": "2026-12-11T01:00Z",
+       "tempF": 37,
+       "windMph": 2,
+       "gustMph": 6,
+       "precipProb": 2
+      },
+      {
+       "t": "2026-12-11T02:00Z",
+       "tempF": 36,
+       "windMph": 2,
+       "gustMph": 6,
+       "precipProb": 2
+      },
+      {
+       "t": "2026-12-11T03:00Z",
+       "tempF": 36,
+       "windMph": 2,
+       "gustMph": 6,
+       "precipProb": 2
+      },
+      {
+       "t": "2026-12-11T04:00Z",
+       "tempF": 36,
+       "windMph": 2,
+       "gustMph": 6,
+       "precipProb": 2
+      }
+     ],
+     "impact": {
+      "level": "low",
+      "notes": [
+       "Minimal impact"
+      ]
+     }
+    }
+   },
+   "actual": null,
+   "impact": {
+    "basis": "forecast:wed",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -71.2643,
+   "us": true
+  },
+  "401873119": {
+   "espnId": "401873119",
+   "away": "KC",
+   "home": "CIN",
+   "kickoff": "2026-12-13T18:00Z",
+   "kickoffET": "Sun Dec 13, 1:00 PM ET",
+   "venueId": "3874",
+   "venue": "Paycor Stadium",
+   "city": "Cincinnati, OH",
+   "roof": "open",
+   "station": "LUK",
+   "forecasts": {
+    "wed": {
+     "source": "NWS",
+     "issued": "2026-12-09T09:00:31+00:00",
+     "takenAt": "2026-12-09T14:07Z",
+     "tempF": 51,
+     "windMph": 6,
+     "windMaxMph": 8,
+     "gustMph": 16,
+     "precipProb": 75,
+     "rainIn": null,
+     "snowIn": null,
+     "cond": "rain",
+     "label": "Rain",
+     "text": "Light Rain",
+     "hourly": [
+      {
+       "t": "2026-12-13T18:00Z",
+       "tempF": 50,
+       "windMph": 8,
+       "gustMph": 16,
+       "precipProb": 75
+      },
+      {
+       "t": "2026-12-13T19:00Z",
+       "tempF": 51,
+       "windMph": 7,
+       "gustMph": 15,
+       "precipProb": 75
+      },
+      {
+       "t": "2026-12-13T20:00Z",
+       "tempF": 51,
+       "windMph": 6,
+       "gustMph": 13,
+       "precipProb": 75
+      },
+      {
+       "t": "2026-12-13T21:00Z",
+       "tempF": 51,
+       "windMph": 5,
+       "gustMph": 10,
+       "precipProb": 75
+      }
+     ],
+     "impact": {
+      "level": "moderate",
+      "notes": [
+       "Rain: ball security and passing slightly worse"
+      ]
+     },
+     "fixes": [
+      "rainIn set to null on Dec 9: NWS gave no amount this far ahead (stored 0.0 was a placeholder)",
+      "snowIn set to null on Dec 9: NWS gave no amount this far ahead (stored 0.0 was a placeholder)"
+     ]
+    }
+   },
+   "actual": null,
+   "impact": {
+    "basis": "forecast:wed",
+    "level": "moderate",
+    "notes": [
+     "Rain: ball security and passing slightly worse"
+    ]
+   },
+   "lon": -84.516,
+   "us": true
+  },
+  "401873110": {
+   "espnId": "401873110",
+   "away": "ATL",
+   "home": "CLE",
+   "kickoff": "2026-12-13T18:00Z",
+   "kickoffET": "Sun Dec 13, 1:00 PM ET",
+   "venueId": "3679",
+   "venue": "Huntington Bank Field",
+   "city": "Cleveland, OH",
+   "roof": "open",
+   "station": "BKL",
+   "forecasts": {
+    "wed": {
+     "source": "NWS",
+     "issued": "2026-12-09T07:46:21+00:00",
+     "takenAt": "2026-12-09T14:07Z",
+     "tempF": 50,
+     "windMph": 12,
+     "windMaxMph": 13,
+     "gustMph": 23,
+     "precipProb": 61,
+     "rainIn": 0.04,
+     "snowIn": 0.0,
+     "cond": "rain",
+     "label": "Rain",
+     "text": "Light Rain Likely",
+     "hourly": [
+      {
+       "t": "2026-12-13T18:00Z",
+       "tempF": 50,
+       "windMph": 13,
+       "gustMph": 23,
+       "precipProb": 61
+      },
+      {
+       "t": "2026-12-13T19:00Z",
+       "tempF": 50,
+       "windMph": 13,
+       "gustMph": 22,
+       "precipProb": 61
+      },
+      {
+       "t": "2026-12-13T20:00Z",
+       "tempF": 50,
+       "windMph": 12,
+       "gustMph": 20,
+       "precipProb": 61
+      },
+      {
+       "t": "2026-12-13T21:00Z",
+       "tempF": 50,
+       "windMph": 10,
+       "gustMph": 18,
+       "precipProb": 61
+      }
+     ],
+     "impact": {
+      "level": "moderate",
+      "notes": [
+       "Rain: ball security and passing slightly worse"
+      ]
+     }
+    }
+   },
+   "actual": null,
+   "impact": {
+    "basis": "forecast:wed",
+    "level": "moderate",
+    "notes": [
+     "Rain: ball security and passing slightly worse"
+    ]
+   },
+   "lon": -81.6995,
+   "us": true
+  },
+  "401873117": {
+   "espnId": "401873117",
+   "away": "TEN",
+   "home": "DET",
+   "kickoff": "2026-12-13T18:00Z",
+   "kickoffET": "Sun Dec 13, 1:00 PM ET",
+   "venueId": "3727",
+   "venue": "Ford Field",
+   "city": "Detroit, MI",
+   "roof": "dome",
+   "station": "DET",
+   "forecasts": {
+    "wed": {
+     "source": "NWS",
+     "issued": "2026-12-09T08:24:11+00:00",
+     "takenAt": "2026-12-09T14:07Z",
+     "tempF": 47,
+     "windMph": 10,
+     "windMaxMph": 10,
+     "gustMph": 20,
+     "precipProb": 51,
+     "rainIn": null,
+     "snowIn": null,
+     "cond": "rain",
+     "label": "Rain",
+     "text": "Chance Light Rain",
+     "hourly": [
+      {
+       "t": "2026-12-13T18:00Z",
+       "tempF": 46,
+       "windMph": 10,
+       "gustMph": 20,
+       "precipProb": 51
+      },
+      {
+       "t": "2026-12-13T19:00Z",
+       "tempF": 47,
+       "windMph": 10,
+       "gustMph": 18,
+       "precipProb": 51
+      },
+      {
+       "t": "2026-12-13T20:00Z",
+       "tempF": 47,
+       "windMph": 9,
+       "gustMph": 16,
+       "precipProb": 51
+      },
+      {
+       "t": "2026-12-13T21:00Z",
+       "tempF": 47,
+       "windMph": 9,
+       "gustMph": 15,
+       "precipProb": 51
+      }
+     ],
+     "impact": {
+      "level": "none",
+      "notes": [
+       "Dome: weather is not a factor"
+      ]
+     },
+     "fixes": [
+      "rainIn set to null on Dec 9: NWS gave no amount this far ahead (stored 0.0 was a placeholder)",
+      "snowIn set to null on Dec 9: NWS gave no amount this far ahead (stored 0.0 was a placeholder)"
+     ]
+    }
+   },
+   "actual": null,
+   "impact": {
+    "basis": "forecast:wed",
+    "level": "none",
+    "notes": [
+     "Dome: weather is not a factor"
+    ]
+   },
+   "lon": -83.0456,
+   "us": true
+  },
+  "401873111": {
+   "espnId": "401873111",
+   "away": "CHI",
+   "home": "MIA",
+   "kickoff": "2026-12-13T18:00Z",
+   "kickoffET": "Sun Dec 13, 1:00 PM ET",
+   "venueId": "3948",
+   "venue": "Hard Rock Stadium",
+   "city": "Miami Gardens, FL",
+   "roof": "open",
+   "station": "OPF",
+   "forecasts": {
+    "wed": {
+     "source": "NWS",
+     "issued": "2026-12-09T13:02:11+00:00",
+     "takenAt": "2026-12-09T14:07Z",
+     "tempF": 80,
+     "windMph": 16,
+     "windMaxMph": 17,
+     "gustMph": 29,
+     "precipProb": 26,
+     "rainIn": 0.03,
+     "snowIn": 0.0,
+     "cond": "chance",
+     "label": "Chance of rain",
+     "text": "Chance Rain Showers",
+     "hourly": [
+      {
+       "t": "2026-12-13T18:00Z",
+       "tempF": 79,
+       "windMph": 17,
+       "gustMph": 29,
+       "precipProb": 26
+      },
+      {
+       "t": "2026-12-13T19:00Z",
+       "tempF": 79,
+       "windMph": 16,
+       "gustMph": 28,
+       "precipProb": 26
+      },
+      {
+       "t": "2026-12-13T20:00Z",
+       "tempF": 80,
+       "windMph": 16,
+       "gustMph": 28,
+       "precipProb": 26
+      },
+      {
+       "t": "2026-12-13T21:00Z",
+       "tempF": 80,
+       "windMph": 15,
+       "gustMph": 26,
+       "precipProb": 26
+      }
+     ],
+     "impact": {
+      "level": "moderate",
+      "notes": [
+       "Windy: long field goals and deep passing harder"
+      ]
+     }
+    }
+   },
+   "actual": null,
+   "impact": {
+    "basis": "forecast:wed",
+    "level": "moderate",
+    "notes": [
+     "Windy: long field goals and deep passing harder"
+    ]
+   },
+   "lon": -80.2389,
+   "us": true
+  },
+  "401873112": {
+   "espnId": "401873112",
+   "away": "DEN",
+   "home": "NYJ",
+   "kickoff": "2026-12-13T18:00Z",
+   "kickoffET": "Sun Dec 13, 1:00 PM ET",
+   "venueId": "3839",
+   "venue": "MetLife Stadium",
+   "city": "East Rutherford, NJ",
+   "roof": "open",
+   "station": "TEB",
+   "forecasts": {
+    "wed": {
+     "source": "NWS",
+     "issued": "2026-12-09T06:39:31+00:00",
+     "takenAt": "2026-12-09T14:07Z",
+     "tempF": 53,
+     "windMph": 7,
+     "windMaxMph": 7,
+     "gustMph": 13,
+     "precipProb": 0,
+     "rainIn": null,
+     "snowIn": null,
+     "cond": "clear",
+     "label": "Clear",
+     "text": "Sunny",
+     "hourly": [
+      {
+       "t": "2026-12-13T18:00Z",
+       "tempF": 52,
+       "windMph": 7,
+       "gustMph": 13,
+       "precipProb": 0
+      },
+      {
+       "t": "2026-12-13T19:00Z",
+       "tempF": 53,
+       "windMph": 7,
+       "gustMph": 13,
+       "precipProb": 0
+      },
+      {
+       "t": "2026-12-13T20:00Z",
+       "tempF": 53,
+       "windMph": 7,
+       "gustMph": 13,
+       "precipProb": 0
+      },
+      {
+       "t": "2026-12-13T21:00Z",
+       "tempF": 53,
+       "windMph": 6,
+       "gustMph": 12,
+       "precipProb": 0
+      }
+     ],
+     "impact": {
+      "level": "low",
+      "notes": [
+       "Minimal impact"
+      ]
+     },
+     "fixes": [
+      "rainIn set to null on Dec 9: NWS gave no amount this far ahead (stored 0.0 was a placeholder)",
+      "snowIn set to null on Dec 9: NWS gave no amount this far ahead (stored 0.0 was a placeholder)"
+     ]
+    }
+   },
+   "actual": null,
+   "impact": {
+    "basis": "forecast:wed",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -74.0745,
+   "us": true
+  },
+  "401873114": {
+   "espnId": "401873114",
+   "away": "IND",
+   "home": "PHI",
+   "kickoff": "2026-12-13T18:00Z",
+   "kickoffET": "Sun Dec 13, 1:00 PM ET",
+   "venueId": "3806",
+   "venue": "Lincoln Financial Field",
+   "city": "Philadelphia, PA",
+   "roof": "open",
+   "station": "PHL",
+   "forecasts": {
+    "wed": {
+     "source": "NWS",
+     "issued": "2026-12-09T09:07:25+00:00",
+     "takenAt": "2026-12-09T14:07Z",
+     "tempF": 55,
+     "windMph": 7,
+     "windMaxMph": 8,
+     "gustMph": 15,
+     "precipProb": 1,
+     "rainIn": null,
+     "snowIn": null,
+     "cond": "clear",
+     "label": "Clear",
+     "text": "Sunny",
+     "hourly": [
+      {
+       "t": "2026-12-13T18:00Z",
+       "tempF": 54,
+       "windMph": 8,
+       "gustMph": 15,
+       "precipProb": 1
+      },
+      {
+       "t": "2026-12-13T19:00Z",
+       "tempF": 55,
+       "windMph": 8,
+       "gustMph": 14,
+       "precipProb": 1
+      },
+      {
+       "t": "2026-12-13T20:00Z",
+       "tempF": 56,
+       "windMph": 7,
+       "gustMph": 13,
+       "precipProb": 1
+      },
+      {
+       "t": "2026-12-13T21:00Z",
+       "tempF": 55,
+       "windMph": 6,
+       "gustMph": 10,
+       "precipProb": 1
+      }
+     ],
+     "impact": {
+      "level": "low",
+      "notes": [
+       "Minimal impact"
+      ]
+     },
+     "fixes": [
+      "rainIn set to null on Dec 9: NWS gave no amount this far ahead (stored 0.0 was a placeholder)",
+      "snowIn set to null on Dec 9: NWS gave no amount this far ahead (stored 0.0 was a placeholder)"
+     ]
+    }
+   },
+   "actual": null,
+   "impact": {
+    "basis": "forecast:wed",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -75.1675,
+   "us": true
+  },
+  "401873113": {
+   "espnId": "401873113",
+   "away": "HOU",
+   "home": "WSH",
+   "kickoff": "2026-12-13T18:00Z",
+   "kickoffET": "Sun Dec 13, 1:00 PM ET",
+   "venueId": "3719",
+   "venue": "Northwest Stadium",
+   "city": "Landover, MD",
+   "roof": "open",
+   "station": "ADW",
+   "forecasts": {
+    "wed": {
+     "source": "NWS",
+     "issued": "2026-12-09T11:53:13+00:00",
+     "takenAt": "2026-12-09T14:07Z",
+     "tempF": 56,
+     "windMph": 8,
+     "windMaxMph": 9,
+     "gustMph": 16,
+     "precipProb": 1,
+     "rainIn": null,
+     "snowIn": null,
+     "cond": "clear",
+     "label": "Clear",
+     "text": "Sunny",
+     "hourly": [
+      {
+       "t": "2026-12-13T18:00Z",
+       "tempF": 55,
+       "windMph": 9,
+       "gustMph": 16,
+       "precipProb": 1
+      },
+      {
+       "t": "2026-12-13T19:00Z",
+       "tempF": 57,
+       "windMph": 9,
+       "gustMph": 16,
+       "precipProb": 1
+      },
+      {
+       "t": "2026-12-13T20:00Z",
+       "tempF": 57,
+       "windMph": 8,
+       "gustMph": 15,
+       "precipProb": 1
+      },
+      {
+       "t": "2026-12-13T21:00Z",
+       "tempF": 57,
+       "windMph": 7,
+       "gustMph": 14,
+       "precipProb": 1
+      }
+     ],
+     "impact": {
+      "level": "low",
+      "notes": [
+       "Minimal impact"
+      ]
+     },
+     "fixes": [
+      "rainIn set to null on Dec 9: NWS gave no amount this far ahead (stored 0.0 was a placeholder)",
+      "snowIn set to null on Dec 9: NWS gave no amount this far ahead (stored 0.0 was a placeholder)"
+     ]
+    }
+   },
+   "actual": null,
+   "impact": {
+    "basis": "forecast:wed",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -76.8645,
+   "us": true
+  },
+  "401873115": {
+   "espnId": "401873115",
+   "away": "NO",
+   "home": "CAR",
+   "kickoff": "2026-12-13T18:00Z",
+   "kickoffET": "Sun Dec 13, 1:00 PM ET",
+   "venueId": "3628",
+   "venue": "Bank of America Stadium",
+   "city": "Charlotte, NC",
+   "roof": "open",
+   "station": "CLT",
+   "forecasts": {
+    "wed": {
+     "source": "NWS",
+     "issued": "2026-12-09T10:20:31+00:00",
+     "takenAt": "2026-12-09T14:07Z",
+     "tempF": 58,
+     "windMph": 5,
+     "windMaxMph": 5,
+     "gustMph": 10,
+     "precipProb": 26,
+     "rainIn": 0.01,
+     "snowIn": 0.0,
+     "cond": "chance",
+     "label": "Chance of rain",
+     "text": "Chance Light Rain",
+     "hourly": [
+      {
+       "t": "2026-12-13T18:00Z",
+       "tempF": 57,
+       "windMph": 5,
+       "gustMph": 9,
+       "precipProb": 26
+      },
+      {
+       "t": "2026-12-13T19:00Z",
+       "tempF": 59,
+       "windMph": 5,
+       "gustMph": 10,
+       "precipProb": 26
+      },
+      {
+       "t": "2026-12-13T20:00Z",
+       "tempF": 59,
+       "windMph": 5,
+       "gustMph": 10,
+       "precipProb": 26
+      },
+      {
+       "t": "2026-12-13T21:00Z",
+       "tempF": 59,
+       "windMph": 5,
+       "gustMph": 10,
+       "precipProb": 26
+      }
+     ],
+     "impact": {
+      "level": "low",
+      "notes": [
+       "Minimal impact"
+      ]
+     }
+    }
+   },
+   "actual": null,
+   "impact": {
+    "basis": "forecast:wed",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -80.8528,
+   "us": true
+  },
+  "401873116": {
+   "espnId": "401873116",
+   "away": "TB",
+   "home": "BAL",
+   "kickoff": "2026-12-13T18:00Z",
+   "kickoffET": "Sun Dec 13, 1:00 PM ET",
+   "venueId": "3814",
+   "venue": "M&T Bank Stadium",
+   "city": "Baltimore, MD",
+   "roof": "open",
+   "station": "BWI",
+   "forecasts": {
+    "wed": {
+     "source": "NWS",
+     "issued": "2026-12-09T11:53:13+00:00",
+     "takenAt": "2026-12-09T14:07Z",
+     "tempF": 56,
+     "windMph": 9,
+     "windMaxMph": 9,
+     "gustMph": 15,
+     "precipProb": 1,
+     "rainIn": null,
+     "snowIn": null,
+     "cond": "clear",
+     "label": "Clear",
+     "text": "Sunny",
+     "hourly": [
+      {
+       "t": "2026-12-13T18:00Z",
+       "tempF": 54,
+       "windMph": 9,
+       "gustMph": 15,
+       "precipProb": 1
+      },
+      {
+       "t": "2026-12-13T19:00Z",
+       "tempF": 56,
+       "windMph": 9,
+       "gustMph": 15,
+       "precipProb": 1
+      },
+      {
+       "t": "2026-12-13T20:00Z",
+       "tempF": 56,
+       "windMph": 9,
+       "gustMph": 15,
+       "precipProb": 1
+      },
+      {
+       "t": "2026-12-13T21:00Z",
+       "tempF": 56,
+       "windMph": 8,
+       "gustMph": 14,
+       "precipProb": 1
+      }
+     ],
+     "impact": {
+      "level": "low",
+      "notes": [
+       "Minimal impact"
+      ]
+     },
+     "fixes": [
+      "rainIn set to null on Dec 9: NWS gave no amount this far ahead (stored 0.0 was a placeholder)",
+      "snowIn set to null on Dec 9: NWS gave no amount this far ahead (stored 0.0 was a placeholder)"
+     ]
+    }
+   },
+   "actual": null,
+   "impact": {
+    "basis": "forecast:wed",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -76.6227,
+   "us": true
+  },
+  "401873118": {
+   "espnId": "401873118",
+   "away": "LAC",
+   "home": "LV",
+   "kickoff": "2026-12-13T21:05Z",
+   "kickoffET": "Sun Dec 13, 4:05 PM ET",
+   "venueId": "6501",
+   "venue": "Allegiant Stadium",
+   "city": "Las Vegas, NV",
+   "roof": "dome",
+   "station": "LAS",
+   "forecasts": {
+    "wed": {
+     "source": "NWS",
+     "issued": "2026-12-09T07:23:01+00:00",
+     "takenAt": "2026-12-09T14:07Z",
+     "tempF": 53,
+     "windMph": 3,
+     "windMaxMph": 3,
+     "gustMph": 6,
+     "precipProb": 0,
+     "rainIn": 0.0,
+     "snowIn": 0.0,
+     "cond": "clear",
+     "label": "Clear",
+     "text": "Sunny",
+     "hourly": [
+      {
+       "t": "2026-12-13T21:00Z",
+       "tempF": 54,
+       "windMph": 3,
+       "gustMph": 6,
+       "precipProb": 0
+      },
+      {
+       "t": "2026-12-13T22:00Z",
+       "tempF": 54,
+       "windMph": 3,
+       "gustMph": 5,
+       "precipProb": 0
+      },
+      {
+       "t": "2026-12-13T23:00Z",
+       "tempF": 53,
+       "windMph": 2,
+       "gustMph": 5,
+       "precipProb": 0
+      },
+      {
+       "t": "2026-12-14T00:00Z",
+       "tempF": 52,
+       "windMph": 2,
+       "gustMph": 3,
+       "precipProb": 0
+      }
+     ],
+     "impact": {
+      "level": "none",
+      "notes": [
+       "Dome: weather is not a factor"
+      ]
+     }
+    }
+   },
+   "actual": null,
+   "impact": {
+    "basis": "forecast:wed",
+    "level": "none",
+    "notes": [
+     "Dome: weather is not a factor"
+    ]
+   },
+   "lon": -115.1833,
+   "us": true
+  },
+  "401873120": {
+   "espnId": "401873120",
+   "away": "LAR",
+   "home": "SF",
+   "kickoff": "2026-12-13T21:25Z",
+   "kickoffET": "Sun Dec 13, 4:25 PM ET",
+   "venueId": "4738",
+   "venue": "Levi's Stadium",
+   "city": "Santa Clara, CA",
+   "roof": "open",
+   "station": "SJC",
+   "forecasts": {
+    "wed": {
+     "source": "NWS",
+     "issued": "2026-12-09T12:52:01+00:00",
+     "takenAt": "2026-12-09T14:08Z",
+     "tempF": 58,
+     "windMph": 4,
+     "windMaxMph": 5,
+     "gustMph": 9,
+     "precipProb": 0,
+     "rainIn": 0.0,
+     "snowIn": 0.0,
+     "cond": "clear",
+     "label": "Clear",
+     "text": "Sunny",
+     "hourly": [
+      {
+       "t": "2026-12-13T21:00Z",
+       "tempF": 59,
+       "windMph": 5,
+       "gustMph": 9,
+       "precipProb": 0
+      },
+      {
+       "t": "2026-12-13T22:00Z",
+       "tempF": 59,
+       "windMph": 5,
+       "gustMph": 9,
+       "precipProb": 0
+      },
+      {
+       "t": "2026-12-13T23:00Z",
+       "tempF": 59,
+       "windMph": 5,
+       "gustMph": 9,
+       "precipProb": 0
+      },
+      {
+       "t": "2026-12-14T00:00Z",
+       "tempF": 57,
+       "windMph": 3,
+       "gustMph": 8,
+       "precipProb": 0
+      }
+     ],
+     "impact": {
+      "level": "low",
+      "notes": [
+       "Minimal impact"
+      ]
+     }
+    }
+   },
+   "actual": null,
+   "impact": {
+    "basis": "forecast:wed",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -121.9697,
+   "us": true
+  },
+  "401873121": {
+   "espnId": "401873121",
+   "away": "NYG",
+   "home": "SEA",
+   "kickoff": "2026-12-13T21:25Z",
+   "kickoffET": "Sun Dec 13, 4:25 PM ET",
+   "venueId": "3673",
+   "venue": "Lumen Field",
+   "city": "Seattle, WA",
+   "roof": "open",
+   "station": "BFI",
+   "forecasts": {
+    "wed": {
+     "source": "NWS",
+     "issued": "2026-12-09T10:02:41+00:00",
+     "takenAt": "2026-12-09T14:08Z",
+     "tempF": 49,
+     "windMph": 4,
+     "windMaxMph": 5,
+     "gustMph": 8,
+     "precipProb": 42,
+     "rainIn": 0.01,
+     "snowIn": 0.0,
+     "cond": "chance",
+     "label": "Chance of rain",
+     "text": "Chance Light Rain",
+     "hourly": [
+      {
+       "t": "2026-12-13T21:00Z",
+       "tempF": 49,
+       "windMph": 5,
+       "gustMph": 8,
+       "precipProb": 42
+      },
+      {
+       "t": "2026-12-13T22:00Z",
+       "tempF": 49,
+       "windMph": 5,
+       "gustMph": 8,
+       "precipProb": 42
+      },
+      {
+       "t": "2026-12-13T23:00Z",
+       "tempF": 49,
+       "windMph": 5,
+       "gustMph": 8,
+       "precipProb": 42
+      },
+      {
+       "t": "2026-12-14T00:00Z",
+       "tempF": 48,
+       "windMph": 3,
+       "gustMph": 6,
+       "precipProb": 33
+      }
+     ],
+     "impact": {
+      "level": "low",
+      "notes": [
+       "Minimal impact"
+      ]
+     }
+    }
+   },
+   "actual": null,
+   "impact": {
+    "basis": "forecast:wed",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -122.3316,
+   "us": true
+  },
+  "401873122": {
+   "espnId": "401873122",
+   "away": "BUF",
+   "home": "GB",
+   "kickoff": "2026-12-14T01:20Z",
+   "kickoffET": "Sun Dec 13, 8:20 PM ET",
+   "venueId": "3798",
+   "venue": "Lambeau Field",
+   "city": "Green Bay, WI",
+   "roof": "open",
+   "station": "GRB",
+   "forecasts": {
+    "wed": {
+     "source": "NWS",
+     "issued": "2026-12-09T13:36:16+00:00",
+     "takenAt": "2026-12-09T14:08Z",
+     "tempF": 31,
+     "windMph": 4,
+     "windMaxMph": 5,
+     "gustMph": 13,
+     "precipProb": 3,
+     "rainIn": null,
+     "snowIn": null,
+     "cond": "partly",
+     "label": "Partly cloudy",
+     "text": "Partly Cloudy",
+     "hourly": [
+      {
+       "t": "2026-12-14T01:00Z",
+       "tempF": 33,
+       "windMph": 5,
+       "gustMph": 13,
+       "precipProb": 3
+      },
+      {
+       "t": "2026-12-14T02:00Z",
+       "tempF": 31,
+       "windMph": 3,
+       "gustMph": 12,
+       "precipProb": 3
+      },
+      {
+       "t": "2026-12-14T03:00Z",
+       "tempF": 30,
+       "windMph": 3,
+       "gustMph": 12,
+       "precipProb": 3
+      },
+      {
+       "t": "2026-12-14T04:00Z",
+       "tempF": 29,
+       "windMph": 3,
+       "gustMph": 10,
+       "precipProb": 3
+      }
+     ],
+     "impact": {
+      "level": "low",
+      "notes": [
+       "Minimal impact"
+      ]
+     },
+     "fixes": [
+      "rainIn set to null on Dec 9: NWS gave no amount this far ahead (stored 0.0 was a placeholder)",
+      "snowIn set to null on Dec 9: NWS gave no amount this far ahead (stored 0.0 was a placeholder)"
+     ]
+    }
+   },
+   "actual": null,
+   "impact": {
+    "basis": "forecast:wed",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -88.0622,
+   "us": true
+  },
+  "401873123": {
+   "espnId": "401873123",
+   "away": "PIT",
+   "home": "JAX",
+   "kickoff": "2026-12-15T01:15Z",
+   "kickoffET": "Mon Dec 14, 8:15 PM ET",
+   "venueId": "3712",
+   "venue": "EverBank Stadium",
+   "city": "Jacksonville, FL",
+   "roof": "open",
+   "station": "CRG",
+   "forecasts": {
+    "wed": {
+     "source": "NWS",
+     "issued": "2026-12-09T12:56:22+00:00",
+     "takenAt": "2026-12-09T14:08Z",
+     "tempF": 67,
+     "windMph": 9,
+     "windMaxMph": 9,
+     "gustMph": 16,
+     "precipProb": 49,
+     "rainIn": 0.11,
+     "snowIn": 0.0,
+     "cond": "chance",
+     "label": "Chance of rain",
+     "text": "Chance Rain Showers",
+     "hourly": [
+      {
+       "t": "2026-12-15T01:00Z",
+       "tempF": 68,
+       "windMph": 9,
+       "gustMph": 16,
+       "precipProb": 49
+      },
+      {
+       "t": "2026-12-15T02:00Z",
+       "tempF": 67,
+       "windMph": 9,
+       "gustMph": 16,
+       "precipProb": 49
+      },
+      {
+       "t": "2026-12-15T03:00Z",
+       "tempF": 67,
+       "windMph": 9,
+       "gustMph": 16,
+       "precipProb": 49
+      },
+      {
+       "t": "2026-12-15T04:00Z",
+       "tempF": 67,
+       "windMph": 9,
+       "gustMph": 15,
+       "precipProb": 49
+      }
+     ],
+     "impact": {
+      "level": "low",
+      "notes": [
+       "Minimal impact"
+      ]
+     }
+    }
+   },
+   "actual": null,
+   "impact": {
+    "basis": "forecast:wed",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -81.6373,
+   "us": true
+  }
+ },
+ "updatedAt": "2026-12-10T02:37Z"
+}

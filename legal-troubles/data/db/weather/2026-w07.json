@@ -1,0 +1,738 @@
+{
+ "season": 2026,
+ "week": 7,
+ "games": {
+  "401873010": {
+   "espnId": "401873010",
+   "away": "NE",
+   "home": "CHI",
+   "kickoff": "2026-10-23T00:15Z",
+   "kickoffET": "Thu Oct 22, 8:15 PM ET",
+   "venueId": "3933",
+   "venue": "Soldier Field",
+   "city": "Chicago, IL",
+   "roof": "open",
+   "station": "MDW",
+   "forecasts": {},
+   "actual": {
+    "source": "IEM ASOS (airport METAR)",
+    "station": "MDW",
+    "reports": 3,
+    "takenAt": "2026-12-09T14:10Z",
+    "window": "2026-10-23T00:15Z to 2026-10-23T03:30Z",
+    "tempF": 60,
+    "windMph": 3,
+    "windMaxMph": 5,
+    "gustMph": null,
+    "precipIn": 0.0,
+    "rainIn": 0,
+    "snowIn": null,
+    "wxCodes": [],
+    "cond": "clear",
+    "label": "Clear",
+    "precipProb": null,
+    "impact": {
+     "level": "low",
+     "notes": [
+      "Minimal impact"
+     ]
+    },
+    "stationName": "Chicago Midway"
+   },
+   "nflverse": {
+    "roof": "outdoors",
+    "tempF": null,
+    "windMph": null
+   },
+   "impact": {
+    "basis": "actual",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -87.6167,
+   "us": true
+  },
+  "401873011": {
+   "espnId": "401873011",
+   "away": "PIT",
+   "home": "NO",
+   "kickoff": "2026-10-25T13:30Z",
+   "kickoffET": "Sun Oct 25, 9:30 AM ET",
+   "venueId": "1781",
+   "venue": "Stade de France",
+   "city": "Saint-Denis, France",
+   "roof": "open",
+   "station": "LFPB",
+   "forecasts": {},
+   "actual": {
+    "source": "IEM ASOS (airport METAR)",
+    "station": "LFPB",
+    "reports": 3,
+    "takenAt": "2026-12-09T14:10Z",
+    "window": "2026-10-25T13:30Z to 2026-10-25T16:45Z",
+    "tempF": 58,
+    "windMph": 20,
+    "windMaxMph": 24,
+    "gustMph": 37,
+    "precipIn": 0.0,
+    "rainIn": 0,
+    "snowIn": null,
+    "wxCodes": [],
+    "cond": "clear",
+    "label": "Clear",
+    "precipProb": null,
+    "impact": {
+     "level": "high",
+     "notes": [
+      "High wind: kicking and deep passing much harder"
+     ]
+    },
+    "stationName": "Paris Le Bourget"
+   },
+   "nflverse": {
+    "roof": "dome",
+    "tempF": null,
+    "windMph": null
+   },
+   "impact": {
+    "basis": "actual",
+    "level": "high",
+    "notes": [
+     "High wind: kicking and deep passing much harder"
+    ]
+   },
+   "lon": 2.3602,
+   "us": false
+  },
+  "401873017": {
+   "espnId": "401873017",
+   "away": "SF",
+   "home": "ATL",
+   "kickoff": "2026-10-25T17:00Z",
+   "kickoffET": "Sun Oct 25, 1:00 PM ET",
+   "venueId": "5348",
+   "venue": "Mercedes-Benz Stadium",
+   "city": "Atlanta, GA",
+   "roof": "retractable",
+   "station": "ATL",
+   "forecasts": {},
+   "actual": {
+    "source": "IEM ASOS (airport METAR)",
+    "station": "ATL",
+    "reports": 3,
+    "takenAt": "2026-12-09T14:10Z",
+    "window": "2026-10-25T17:00Z to 2026-10-25T20:15Z",
+    "tempF": 69,
+    "windMph": 13,
+    "windMaxMph": 15,
+    "gustMph": 22,
+    "precipIn": 0.0,
+    "rainIn": 0,
+    "snowIn": null,
+    "wxCodes": [],
+    "cond": "clear",
+    "label": "Clear",
+    "precipProb": null,
+    "impact": {
+     "level": "low",
+     "notes": [
+      "Minimal impact"
+     ]
+    },
+    "stationName": "Atlanta Hartsfield"
+   },
+   "nflverse": {
+    "roof": "open",
+    "tempF": null,
+    "windMph": null
+   },
+   "roofStatus": "open",
+   "impact": {
+    "basis": "actual",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -84.4009,
+   "us": true
+  },
+  "401873013": {
+   "espnId": "401873013",
+   "away": "CLE",
+   "home": "TEN",
+   "kickoff": "2026-10-25T17:00Z",
+   "kickoffET": "Sun Oct 25, 1:00 PM ET",
+   "venueId": "3810",
+   "venue": "Nissan Stadium",
+   "city": "Nashville, TN",
+   "roof": "open",
+   "station": "BNA",
+   "forecasts": {},
+   "actual": {
+    "source": "IEM ASOS (airport METAR)",
+    "station": "BNA",
+    "reports": 3,
+    "takenAt": "2026-12-09T14:10Z",
+    "window": "2026-10-25T17:00Z to 2026-10-25T20:15Z",
+    "tempF": 74,
+    "windMph": 2,
+    "windMaxMph": 5,
+    "gustMph": null,
+    "precipIn": 0.0,
+    "rainIn": 0,
+    "snowIn": null,
+    "wxCodes": [],
+    "cond": "clear",
+    "label": "Clear",
+    "precipProb": null,
+    "impact": {
+     "level": "low",
+     "notes": [
+      "Minimal impact"
+     ]
+    },
+    "stationName": "Nashville"
+   },
+   "nflverse": {
+    "roof": "outdoors",
+    "tempF": null,
+    "windMph": null
+   },
+   "impact": {
+    "basis": "actual",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -86.7713,
+   "us": true
+  },
+  "401873014": {
+   "espnId": "401873014",
+   "away": "IND",
+   "home": "MIN",
+   "kickoff": "2026-10-25T17:00Z",
+   "kickoffET": "Sun Oct 25, 1:00 PM ET",
+   "venueId": "5239",
+   "venue": "U.S. Bank Stadium",
+   "city": "Minneapolis, MN",
+   "roof": "dome",
+   "station": "MSP",
+   "forecasts": {},
+   "actual": {
+    "source": "IEM ASOS (airport METAR)",
+    "station": "MSP",
+    "reports": 3,
+    "takenAt": "2026-12-09T14:10Z",
+    "window": "2026-10-25T17:00Z to 2026-10-25T20:15Z",
+    "tempF": 55,
+    "windMph": 10,
+    "windMaxMph": 13,
+    "gustMph": null,
+    "precipIn": 0.0,
+    "rainIn": 0,
+    "snowIn": null,
+    "wxCodes": [],
+    "cond": "cloudy",
+    "label": "Cloudy",
+    "precipProb": null,
+    "impact": {
+     "level": "none",
+     "notes": [
+      "Dome: weather is not a factor"
+     ]
+    },
+    "stationName": "Minneapolis-St Paul"
+   },
+   "nflverse": {
+    "roof": "dome",
+    "tempF": null,
+    "windMph": null
+   },
+   "impact": {
+    "basis": "actual",
+    "level": "none",
+    "notes": [
+     "Dome: weather is not a factor"
+    ]
+   },
+   "lon": -93.2575,
+   "us": true
+  },
+  "401873015": {
+   "espnId": "401873015",
+   "away": "MIA",
+   "home": "NYJ",
+   "kickoff": "2026-10-25T17:00Z",
+   "kickoffET": "Sun Oct 25, 1:00 PM ET",
+   "venueId": "3839",
+   "venue": "MetLife Stadium",
+   "city": "East Rutherford, NJ",
+   "roof": "open",
+   "station": "TEB",
+   "forecasts": {},
+   "actual": {
+    "source": "IEM ASOS (airport METAR)",
+    "station": "TEB",
+    "reports": 3,
+    "takenAt": "2026-12-09T14:10Z",
+    "window": "2026-10-25T17:00Z to 2026-10-25T20:15Z",
+    "tempF": 66,
+    "windMph": 2,
+    "windMaxMph": 6,
+    "gustMph": null,
+    "precipIn": 0.0,
+    "rainIn": 0,
+    "snowIn": null,
+    "wxCodes": [],
+    "cond": "clear",
+    "label": "Clear",
+    "precipProb": null,
+    "impact": {
+     "level": "low",
+     "notes": [
+      "Minimal impact"
+     ]
+    },
+    "stationName": "Teterboro"
+   },
+   "nflverse": {
+    "roof": "outdoors",
+    "tempF": null,
+    "windMph": null
+   },
+   "impact": {
+    "basis": "actual",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -74.0745,
+   "us": true
+  },
+  "401873018": {
+   "espnId": "401873018",
+   "away": "TB",
+   "home": "CAR",
+   "kickoff": "2026-10-25T17:00Z",
+   "kickoffET": "Sun Oct 25, 1:00 PM ET",
+   "venueId": "3628",
+   "venue": "Bank of America Stadium",
+   "city": "Charlotte, NC",
+   "roof": "open",
+   "station": "CLT",
+   "forecasts": {},
+   "actual": {
+    "source": "IEM ASOS (airport METAR)",
+    "station": "CLT",
+    "reports": 3,
+    "takenAt": "2026-12-09T14:10Z",
+    "window": "2026-10-25T17:00Z to 2026-10-25T20:15Z",
+    "tempF": 68,
+    "windMph": 10,
+    "windMaxMph": 12,
+    "gustMph": 20,
+    "precipIn": 0.0,
+    "rainIn": 0,
+    "snowIn": null,
+    "wxCodes": [],
+    "cond": "clear",
+    "label": "Clear",
+    "precipProb": null,
+    "impact": {
+     "level": "low",
+     "notes": [
+      "Minimal impact"
+     ]
+    },
+    "stationName": "Charlotte Douglas"
+   },
+   "nflverse": {
+    "roof": "outdoors",
+    "tempF": null,
+    "windMph": null
+   },
+   "impact": {
+    "basis": "actual",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -80.8528,
+   "us": true
+  },
+  "401873012": {
+   "espnId": "401873012",
+   "away": "CIN",
+   "home": "BAL",
+   "kickoff": "2026-10-25T17:00Z",
+   "kickoffET": "Sun Oct 25, 1:00 PM ET",
+   "venueId": "3814",
+   "venue": "M&T Bank Stadium",
+   "city": "Baltimore, MD",
+   "roof": "open",
+   "station": "DMH",
+   "forecasts": {},
+   "actual": {
+    "source": "IEM ASOS (airport METAR)",
+    "station": "BWI",
+    "reports": 3,
+    "takenAt": "2026-12-09T14:13Z",
+    "window": "2026-10-25T17:00Z to 2026-10-25T20:15Z",
+    "tempF": 65,
+    "windMph": 3,
+    "windMaxMph": 5,
+    "gustMph": null,
+    "precipIn": 0.0,
+    "rainIn": 0,
+    "snowIn": null,
+    "wxCodes": [],
+    "cond": "clear",
+    "label": "Clear",
+    "precipProb": null,
+    "impact": {
+     "level": "low",
+     "notes": [
+      "Minimal impact"
+     ]
+    },
+    "stationName": "Baltimore BWI"
+   },
+   "nflverse": {
+    "roof": "outdoors",
+    "tempF": null,
+    "windMph": null
+   },
+   "impact": {
+    "basis": "actual",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -76.6227,
+   "us": true
+  },
+  "401873016": {
+   "espnId": "401873016",
+   "away": "NYG",
+   "home": "HOU",
+   "kickoff": "2026-10-25T17:00Z",
+   "kickoffET": "Sun Oct 25, 1:00 PM ET",
+   "venueId": "3891",
+   "venue": "NRG Stadium",
+   "city": "Houston, TX",
+   "roof": "retractable",
+   "station": "HOU",
+   "forecasts": {},
+   "actual": {
+    "source": "IEM ASOS (airport METAR)",
+    "station": "HOU",
+    "reports": 3,
+    "takenAt": "2026-12-09T14:10Z",
+    "window": "2026-10-25T17:00Z to 2026-10-25T20:15Z",
+    "tempF": 79,
+    "windMph": 13,
+    "windMaxMph": 14,
+    "gustMph": null,
+    "precipIn": 0.0,
+    "rainIn": 0,
+    "snowIn": null,
+    "wxCodes": [],
+    "cond": "cloudy",
+    "label": "Cloudy",
+    "precipProb": null,
+    "impact": {
+     "level": "none",
+     "notes": [
+      "Roof was closed: weather not a factor"
+     ]
+    },
+    "stationName": "Houston Hobby"
+   },
+   "nflverse": {
+    "roof": "closed",
+    "tempF": null,
+    "windMph": null
+   },
+   "roofStatus": "closed",
+   "impact": {
+    "basis": "actual",
+    "level": "none",
+    "notes": [
+     "Roof was closed: weather not a factor"
+    ]
+   },
+   "lon": -95.4107,
+   "us": true
+  },
+  "401873019": {
+   "espnId": "401873019",
+   "away": "DEN",
+   "home": "ARI",
+   "kickoff": "2026-10-25T20:05Z",
+   "kickoffET": "Sun Oct 25, 4:05 PM ET",
+   "venueId": "3970",
+   "venue": "State Farm Stadium",
+   "city": "Glendale, AZ",
+   "roof": "retractable",
+   "station": "GEU",
+   "forecasts": {},
+   "actual": {
+    "source": "IEM ASOS (airport METAR)",
+    "station": "GEU",
+    "reports": 3,
+    "takenAt": "2026-12-09T14:10Z",
+    "window": "2026-10-25T20:05Z to 2026-10-25T23:20Z",
+    "tempF": 80,
+    "windMph": 1,
+    "windMaxMph": 3,
+    "gustMph": null,
+    "precipIn": 0.0,
+    "rainIn": 0,
+    "snowIn": null,
+    "wxCodes": [],
+    "cond": "clear",
+    "label": "Clear",
+    "precipProb": null,
+    "impact": {
+     "level": "none",
+     "notes": [
+      "Roof was closed: weather not a factor"
+     ]
+    },
+    "stationName": "Glendale Municipal"
+   },
+   "nflverse": {
+    "roof": "closed",
+    "tempF": null,
+    "windMph": null
+   },
+   "roofStatus": "closed",
+   "impact": {
+    "basis": "actual",
+    "level": "none",
+    "notes": [
+     "Roof was closed: weather not a factor"
+    ]
+   },
+   "lon": -112.2626,
+   "us": true
+  },
+  "401873020": {
+   "espnId": "401873020",
+   "away": "GB",
+   "home": "DET",
+   "kickoff": "2026-10-25T20:25Z",
+   "kickoffET": "Sun Oct 25, 4:25 PM ET",
+   "venueId": "3727",
+   "venue": "Ford Field",
+   "city": "Detroit, MI",
+   "roof": "dome",
+   "station": "DET",
+   "forecasts": {},
+   "actual": {
+    "source": "IEM ASOS (airport METAR)",
+    "station": "DET",
+    "reports": 3,
+    "takenAt": "2026-12-09T14:10Z",
+    "window": "2026-10-25T20:25Z to 2026-10-25T23:40Z",
+    "tempF": 65,
+    "windMph": 6,
+    "windMaxMph": 7,
+    "gustMph": null,
+    "precipIn": 0.0,
+    "rainIn": 0,
+    "snowIn": null,
+    "wxCodes": [],
+    "cond": "clear",
+    "label": "Clear",
+    "precipProb": null,
+    "impact": {
+     "level": "none",
+     "notes": [
+      "Dome: weather is not a factor"
+     ]
+    },
+    "stationName": "Detroit City"
+   },
+   "nflverse": {
+    "roof": "dome",
+    "tempF": null,
+    "windMph": null
+   },
+   "impact": {
+    "basis": "actual",
+    "level": "none",
+    "notes": [
+     "Dome: weather is not a factor"
+    ]
+   },
+   "lon": -83.0456,
+   "us": true
+  },
+  "401873021": {
+   "espnId": "401873021",
+   "away": "LAR",
+   "home": "LV",
+   "kickoff": "2026-10-25T20:25Z",
+   "kickoffET": "Sun Oct 25, 4:25 PM ET",
+   "venueId": "6501",
+   "venue": "Allegiant Stadium",
+   "city": "Las Vegas, NV",
+   "roof": "dome",
+   "station": "LAS",
+   "forecasts": {},
+   "actual": {
+    "source": "IEM ASOS (airport METAR)",
+    "station": "LAS",
+    "reports": 3,
+    "takenAt": "2026-12-09T14:10Z",
+    "window": "2026-10-25T20:25Z to 2026-10-25T23:40Z",
+    "tempF": 72,
+    "windMph": 4,
+    "windMaxMph": 5,
+    "gustMph": null,
+    "precipIn": 0.0,
+    "rainIn": 0,
+    "snowIn": null,
+    "wxCodes": [],
+    "cond": "clear",
+    "label": "Clear",
+    "precipProb": null,
+    "impact": {
+     "level": "none",
+     "notes": [
+      "Dome: weather is not a factor"
+     ]
+    },
+    "stationName": "Las Vegas Harry Reid"
+   },
+   "nflverse": {
+    "roof": "dome",
+    "tempF": null,
+    "windMph": null
+   },
+   "impact": {
+    "basis": "actual",
+    "level": "none",
+    "notes": [
+     "Dome: weather is not a factor"
+    ]
+   },
+   "lon": -115.1833,
+   "us": true
+  },
+  "401873022": {
+   "espnId": "401873022",
+   "away": "KC",
+   "home": "SEA",
+   "kickoff": "2026-10-26T00:20Z",
+   "kickoffET": "Sun Oct 25, 8:20 PM ET",
+   "venueId": "3673",
+   "venue": "Lumen Field",
+   "city": "Seattle, WA",
+   "roof": "open",
+   "station": "BFI",
+   "forecasts": {},
+   "actual": {
+    "source": "IEM ASOS (airport METAR)",
+    "station": "BFI",
+    "reports": 3,
+    "takenAt": "2026-12-09T14:10Z",
+    "window": "2026-10-26T00:20Z to 2026-10-26T03:35Z",
+    "tempF": 55,
+    "windMph": 5,
+    "windMaxMph": 7,
+    "gustMph": null,
+    "precipIn": 0.0,
+    "rainIn": 0,
+    "snowIn": null,
+    "wxCodes": [],
+    "cond": "cloudy",
+    "label": "Cloudy",
+    "precipProb": null,
+    "impact": {
+     "level": "low",
+     "notes": [
+      "Minimal impact"
+     ]
+    },
+    "stationName": "Seattle Boeing Field"
+   },
+   "nflverse": {
+    "roof": "outdoors",
+    "tempF": null,
+    "windMph": null
+   },
+   "impact": {
+    "basis": "actual",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -122.3316,
+   "us": true
+  },
+  "401873009": {
+   "espnId": "401873009",
+   "away": "DAL",
+   "home": "PHI",
+   "kickoff": "2026-10-27T00:15Z",
+   "kickoffET": "Mon Oct 26, 8:15 PM ET",
+   "venueId": "3806",
+   "venue": "Lincoln Financial Field",
+   "city": "Philadelphia, PA",
+   "roof": "open",
+   "station": "PHL",
+   "forecasts": {},
+   "actual": {
+    "source": "IEM ASOS (airport METAR)",
+    "station": "PHL",
+    "reports": 3,
+    "takenAt": "2026-12-09T14:10Z",
+    "window": "2026-10-27T00:15Z to 2026-10-27T03:30Z",
+    "tempF": 59,
+    "windMph": 7,
+    "windMaxMph": 12,
+    "gustMph": null,
+    "precipIn": 0.0,
+    "rainIn": 0,
+    "snowIn": null,
+    "wxCodes": [],
+    "cond": "clear",
+    "label": "Clear",
+    "precipProb": null,
+    "impact": {
+     "level": "low",
+     "notes": [
+      "Minimal impact"
+     ]
+    },
+    "stationName": "Philadelphia"
+   },
+   "nflverse": {
+    "roof": "outdoors",
+    "tempF": null,
+    "windMph": null
+   },
+   "impact": {
+    "basis": "actual",
+    "level": "low",
+    "notes": [
+     "Minimal impact"
+    ]
+   },
+   "lon": -75.1675,
+   "us": true
+  }
+ },
+ "updatedAt": "2026-12-09T14:13Z"
+}
