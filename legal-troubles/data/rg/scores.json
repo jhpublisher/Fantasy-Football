@@ -2135,6 +2135,138 @@
 "winner": "MIN",
 "loser": "NE",
 "tie": false
+},
+"401873110": {
+"week": 14,
+"date": "2026-12-13T18:00Z",
+"home": "CLE",
+"away": "ATL",
+"homeScore": 27,
+"awayScore": 13,
+"winner": "CLE",
+"loser": "ATL",
+"tie": false
+},
+"401873111": {
+"week": 14,
+"date": "2026-12-13T18:00Z",
+"home": "MIA",
+"away": "CHI",
+"homeScore": 23,
+"awayScore": 29,
+"winner": "CHI",
+"loser": "MIA",
+"tie": false
+},
+"401873112": {
+"week": 14,
+"date": "2026-12-13T18:00Z",
+"home": "NYJ",
+"away": "DEN",
+"homeScore": 22,
+"awayScore": 24,
+"winner": "DEN",
+"loser": "NYJ",
+"tie": false
+},
+"401873113": {
+"week": 14,
+"date": "2026-12-13T18:00Z",
+"home": "WSH",
+"away": "HOU",
+"homeScore": 22,
+"awayScore": 19,
+"winner": "WSH",
+"loser": "HOU",
+"tie": false
+},
+"401873114": {
+"week": 14,
+"date": "2026-12-13T18:00Z",
+"home": "PHI",
+"away": "IND",
+"homeScore": 0,
+"awayScore": 27,
+"winner": "IND",
+"loser": "PHI",
+"tie": false
+},
+"401873115": {
+"week": 14,
+"date": "2026-12-13T18:00Z",
+"home": "CAR",
+"away": "NO",
+"homeScore": 52,
+"awayScore": 35,
+"winner": "CAR",
+"loser": "NO",
+"tie": false
+},
+"401873116": {
+"week": 14,
+"date": "2026-12-13T18:00Z",
+"home": "BAL",
+"away": "TB",
+"homeScore": 32,
+"awayScore": 33,
+"winner": "TB",
+"loser": "BAL",
+"tie": false
+},
+"401873117": {
+"week": 14,
+"date": "2026-12-13T18:00Z",
+"home": "DET",
+"away": "TEN",
+"homeScore": 31,
+"awayScore": 24,
+"winner": "DET",
+"loser": "TEN",
+"tie": false
+},
+"401873118": {
+"week": 14,
+"date": "2026-12-13T21:05Z",
+"home": "LV",
+"away": "LAC",
+"homeScore": 18,
+"awayScore": 41,
+"winner": "LAC",
+"loser": "LV",
+"tie": false
+},
+"401873119": {
+"week": 14,
+"date": "2026-12-13T18:00Z",
+"home": "CIN",
+"away": "KC",
+"homeScore": 30,
+"awayScore": 20,
+"winner": "CIN",
+"loser": "KC",
+"tie": false
+},
+"401873120": {
+"week": 14,
+"date": "2026-12-13T21:25Z",
+"home": "SF",
+"away": "LAR",
+"homeScore": 27,
+"awayScore": 12,
+"winner": "SF",
+"loser": "LAR",
+"tie": false
+},
+"401873121": {
+"week": 14,
+"date": "2026-12-13T21:25Z",
+"home": "SEA",
+"away": "NYG",
+"homeScore": 38,
+"awayScore": 10,
+"winner": "SEA",
+"loser": "NYG",
+"tie": false
 }
 }
 }
