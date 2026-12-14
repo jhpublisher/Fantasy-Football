@@ -2267,6 +2267,17 @@
 "winner": "SEA",
 "loser": "NYG",
 "tie": false
+},
+"401873122": {
+"week": 14,
+"date": "2026-12-14T01:20Z",
+"home": "GB",
+"away": "BUF",
+"homeScore": 37,
+"awayScore": 40,
+"winner": "BUF",
+"loser": "GB",
+"tie": false
 }
 }
 }

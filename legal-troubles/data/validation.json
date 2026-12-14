@@ -1,9 +1,7 @@
 {
  "ok": true,
  "failures": [],
- "warnings": [
-  "news source 'Practice reports': practice days have passed with no report found for our injured players: Skyy Moore (Frank: check the official injury report)"
- ],
+ "warnings": [],
  "info": [
   "tag for Skyy Moore expired (week 13); page must not show it as current",
   "tag for Dylan Laube expired (week 13); page must not show it as current",
@@ -25,9 +23,9 @@
   "rumor A.J. Brown expired (week 13)",
   "curated tags: 14 expired: Josh Allen, Kenneth Walker III, Zavion Thomas, Tucker Kraft, Rams D/ST, Brandon Aubrey, Jadarian Price, Zach Charbonnet, Skyy Moore, Josh Downs, Dylan Laube, Jonathon Brooks, Josh Jacobs, Jaylen Wright"
  ],
- "checkedAt": "2026-12-14T00:56+00:00",
+ "checkedAt": "2026-12-14T06:48+00:00",
  "staleData": false,
  "staleSections": [],
  "maxAgeHours": 6.0,
- "bundleBuiltAt": "2026-12-14T00:56+00:00"
+ "bundleBuiltAt": "2026-12-14T06:48+00:00"
 }
