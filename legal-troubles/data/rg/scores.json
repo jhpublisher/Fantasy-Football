@@ -2278,6 +2278,17 @@
 "winner": "BUF",
 "loser": "GB",
 "tie": false
+},
+"401873123": {
+"week": 14,
+"date": "2026-12-15T01:15Z",
+"home": "JAX",
+"away": "PIT",
+"homeScore": 27,
+"awayScore": 9,
+"winner": "JAX",
+"loser": "PIT",
+"tie": false
 }
 }
 }

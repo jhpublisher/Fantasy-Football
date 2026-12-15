@@ -104,6 +104,14 @@
    "outPlayers": 71,
    "warnings": 3,
    "unmatched": 0
+  },
+  "14": {
+   "file": "2026-w14.json",
+   "sha256": "8d9df530c52dce61ef9843b2f1e78ba3b428ad4f9a7f5220fe9b545bf28305d0",
+   "addedAt": "2026-12-15T11:35Z",
+   "outPlayers": 55,
+   "warnings": 0,
+   "unmatched": 2
   }
  }
 }
