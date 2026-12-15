@@ -1,7 +1,7 @@
 {
  "league_id": 293318,
  "season": 2026,
- "built": "2026-12-08",
+ "built": "2026-12-15",
  "frozen_weeks": [
   1,
   2,
@@ -15,9 +15,10 @@
   10,
   11,
   12,
-  13
+  13,
+  14
  ],
- "in_progress_week": 14,
+ "in_progress_week": 15,
  "files": {
   "weeks/w01/boxscore.json": {
    "bytes": 724972,
@@ -84,40 +85,40 @@
    "sha256": "cb58d7187a5a72a1e24e8ddf66c1e2709f11f255ce1161e85a255bec073aa4f1"
   },
   "league/mDraftDetail.json": {
-   "bytes": 52680,
-   "sha256": "85b64468c5aa4bb9328e20f72def5ea7a41839e92b964b96ce9281acf98768e2"
+   "bytes": 52782,
+   "sha256": "fd8d87316dc34b4d54be57d830db9267bb7fdeb56ee28ec341e8f8e4610a353e"
   },
   "league/mNav.json": {
-   "bytes": 7844,
-   "sha256": "6624a8d6e47fe1cd1399fb585cb347bc6197f9a9dc0c0b1b658730eb80a01b9c"
+   "bytes": 7945,
+   "sha256": "9de15cffe4301ec2ad8130b878aea87b5628cc07e762932a2ddb5058137adb3e"
   },
   "league/mPositionalRatings.json": {
-   "bytes": 10242,
-   "sha256": "58e437e95b9ef3e79dbe95197b77490a538d126561e947c2ca67db86b68aa3d1"
+   "bytes": 10807,
+   "sha256": "2c61eaf82842352ce1b67ff46b222e84bfda5b9b19c286a316a17b0f61b9cf06"
   },
   "league/mSettings.json": {
-   "bytes": 10838,
-   "sha256": "9a8c68f4c4a1de8dc83e83ea7ae14fe40b57be634c81356a66b4e0a1539930b5"
+   "bytes": 10966,
+   "sha256": "c96790fbdb2384f1108b2ac828fc794deeb0803ad2c6ba0b36c4bb4023b7d872"
   },
   "league/mStandings.json": {
-   "bytes": 20462,
-   "sha256": "ddda05fcbbe4238ec7fb9524b0c192776b9376869b171027d787c8edee9e5e2c"
+   "bytes": 21562,
+   "sha256": "b75b8f22775811e71b54478c0bef0ee5890d4c7c7f026401848a29cfc5e51921"
   },
   "league/mStatus.json": {
-   "bytes": 1953,
-   "sha256": "49639874fc452a7926bdb0dadfd4d457450ea6928958196c6b7afe3342d34373"
+   "bytes": 2055,
+   "sha256": "edb78c2bef347f7f4a317e62fa8a3aa9a277f7e4000f06352a4b79956044c7c5"
   },
   "league/mTeam.json": {
-   "bytes": 57622,
-   "sha256": "33678c7c450d853eea9f4030a4b70d1e1f9fbadcdec4a8a35fb88d05aa7b01a8"
+   "bytes": 57837,
+   "sha256": "84930e61046a41743abb7d585625d709eb51605b219abcdc8e2bee4538e2b549"
   },
   "league/mTransactions2.json": {
-   "bytes": 1953,
-   "sha256": "49639874fc452a7926bdb0dadfd4d457450ea6928958196c6b7afe3342d34373"
+   "bytes": 2055,
+   "sha256": "edb78c2bef347f7f4a317e62fa8a3aa9a277f7e4000f06352a4b79956044c7c5"
   },
   "league/nfl_schedule.json": {
-   "bytes": 108777,
-   "sha256": "8bf2a004ef9870c0d69327c58395498e76a857e6b165f92c2131ccf0f5b073b1"
+   "bytes": 108834,
+   "sha256": "c1d7efd4abca1c1a49c062b96cbdc603f1c85bba278d57fdd559e80ce1636c40"
   },
   "current/boxscore_wk5.json": {
    "bytes": 550459,
@@ -340,8 +341,8 @@
    "sha256": "7e7b43b3e3fbd1754ca0e95897d14802c0e51884af874332264d5761f9241a28"
   },
   "plans.json": {
-   "bytes": 184,
-   "sha256": "070078bfdff962118a0fd3ee9f2996d177a424c2697c3effef02a221ce9f2556"
+   "bytes": 186,
+   "sha256": "0a1116ff8d0c332065fc71ee5a316ea208477e418b6a7fcf14b1a0b0a1eba65f"
   },
   "weeks/w13/SHA256.json": {
    "bytes": 467,
@@ -366,6 +367,30 @@
   "weeks/w13/roster.json": {
    "bytes": 5666393,
    "sha256": "f1d377b812cd4334ea33bf57dc1653ef56b978ba6a3404c800f7bac9bb9e6869"
+  },
+  "weeks/w14/SHA256.json": {
+   "bytes": 467,
+   "sha256": "1b8759c2e41407eb0a82ecbd5ed9155f6be0dc683eb4cd3f9ed79e55f2271d26"
+  },
+  "weeks/w14/boxscore.json": {
+   "bytes": 1295506,
+   "sha256": "1b2012546805b5aa5202563a6c7bb3bb92a926f7e831096767b6cc5e7ebeb31c"
+  },
+  "weeks/w14/matchups_all.json": {
+   "bytes": 7409453,
+   "sha256": "bd37f72afa18d42c82a474c37c232faa2a5c623c4b7dce6ea7461f3824796904"
+  },
+  "weeks/w14/players_week.json": {
+   "bytes": 70065,
+   "sha256": "2c413a4403d7770a3244c4ba714c770c95a2b22a31c38efec517fcbcf5951c1e"
+  },
+  "weeks/w14/pool.json": {
+   "bytes": 14462011,
+   "sha256": "df84579e2fbf285b97cb4b12550c4dc73ceec4a17b79e12f28b062c63f4ef48f"
+  },
+  "weeks/w14/roster.json": {
+   "bytes": 5860876,
+   "sha256": "ceda3360d87a49838883cf0e2b15e55da6e5ed44918fedf99e55fe9f9fe86d4a"
   }
  }
 }

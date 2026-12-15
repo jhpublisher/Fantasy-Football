@@ -77,6 +77,7 @@ if not mine: fail("our roster empty")
 sched=get(B+"?view=mMatchup")["schedule"]
 oppw={}
 for m in sched:
+    if "home" not in m or "away" not in m: continue  # bye / playoff-bye entries have no opponent
     h,a=m["home"]["teamId"],m["away"]["teamId"]
     if ME in (h,a): oppw[m["matchupPeriodId"]]=a if h==ME else h
 opp={}
