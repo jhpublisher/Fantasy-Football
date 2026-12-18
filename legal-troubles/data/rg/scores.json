@@ -2289,6 +2289,17 @@
 "winner": "JAX",
 "loser": "PIT",
 "tie": false
+},
+"401873124": {
+"week": 15,
+"date": "2026-12-18T01:15Z",
+"home": "LAC",
+"away": "SF",
+"homeScore": 21,
+"awayScore": 31,
+"winner": "SF",
+"loser": "LAC",
+"tie": false
 }
 }
 }
