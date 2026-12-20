@@ -2311,6 +2311,17 @@
 "winner": "SEA",
 "loser": "PHI",
 "tie": false
+},
+"401873126": {
+"week": 15,
+"date": "2026-12-20T01:20Z",
+"home": "BUF",
+"away": "CHI",
+"homeScore": 34,
+"awayScore": 28,
+"winner": "BUF",
+"loser": "CHI",
+"tie": false
 }
 }
 }
