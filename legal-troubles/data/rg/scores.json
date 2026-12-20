@@ -2300,6 +2300,17 @@
 "winner": "SF",
 "loser": "LAC",
 "tie": false
+},
+"401873125": {
+"week": 15,
+"date": "2026-12-19T22:00Z",
+"home": "PHI",
+"away": "SEA",
+"homeScore": 17,
+"awayScore": 25,
+"winner": "SEA",
+"loser": "PHI",
+"tie": false
 }
 }
 }
