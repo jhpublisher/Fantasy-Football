@@ -2322,6 +2322,116 @@
 "winner": "BUF",
 "loser": "CHI",
 "tie": false
+},
+"401873127": {
+"week": 15,
+"date": "2026-12-20T18:00Z",
+"home": "WSH",
+"away": "ATL",
+"homeScore": 21,
+"awayScore": 22,
+"winner": "ATL",
+"loser": "WSH",
+"tie": false
+},
+"401873128": {
+"week": 15,
+"date": "2026-12-20T18:00Z",
+"home": "PIT",
+"away": "BAL",
+"homeScore": 13,
+"awayScore": 13,
+"winner": null,
+"loser": null,
+"tie": true
+},
+"401873129": {
+"week": 15,
+"date": "2026-12-20T18:00Z",
+"home": "CAR",
+"away": "CIN",
+"homeScore": 45,
+"awayScore": 20,
+"winner": "CAR",
+"loser": "CIN",
+"tie": false
+},
+"401873130": {
+"week": 15,
+"date": "2026-12-20T18:00Z",
+"home": "NYG",
+"away": "CLE",
+"homeScore": 21,
+"awayScore": 13,
+"winner": "NYG",
+"loser": "CLE",
+"tie": false
+},
+"401873131": {
+"week": 15,
+"date": "2026-12-20T18:00Z",
+"home": "TEN",
+"away": "IND",
+"homeScore": 20,
+"awayScore": 14,
+"winner": "TEN",
+"loser": "IND",
+"tie": false
+},
+"401873132": {
+"week": 15,
+"date": "2026-12-20T18:00Z",
+"home": "HOU",
+"away": "JAX",
+"homeScore": 10,
+"awayScore": 16,
+"winner": "JAX",
+"loser": "HOU",
+"tie": false
+},
+"401873133": {
+"week": 15,
+"date": "2026-12-20T18:00Z",
+"home": "GB",
+"away": "MIA",
+"homeScore": 28,
+"awayScore": 7,
+"winner": "GB",
+"loser": "MIA",
+"tie": false
+},
+"401873134": {
+"week": 15,
+"date": "2026-12-20T18:00Z",
+"home": "TB",
+"away": "NO",
+"homeScore": 20,
+"awayScore": 32,
+"winner": "NO",
+"loser": "TB",
+"tie": false
+},
+"401873135": {
+"week": 15,
+"date": "2026-12-20T21:05Z",
+"home": "ARI",
+"away": "NYJ",
+"homeScore": 14,
+"awayScore": 35,
+"winner": "NYJ",
+"loser": "ARI",
+"tie": false
+},
+"401873136": {
+"week": 15,
+"date": "2026-12-20T21:25Z",
+"home": "LAR",
+"away": "DAL",
+"homeScore": 30,
+"awayScore": 23,
+"winner": "LAR",
+"loser": "DAL",
+"tie": false
 }
 }
 }
