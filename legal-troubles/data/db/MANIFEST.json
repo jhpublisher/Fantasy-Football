@@ -1,7 +1,7 @@
 {
  "league_id": 293318,
  "season": 2026,
- "built": "2026-12-15",
+ "built": "2026-12-22",
  "frozen_weeks": [
   1,
   2,
@@ -16,9 +16,10 @@
   11,
   12,
   13,
-  14
+  14,
+  15
  ],
- "in_progress_week": 15,
+ "in_progress_week": 16,
  "files": {
   "weeks/w01/boxscore.json": {
    "bytes": 724972,
@@ -391,6 +392,30 @@
   "weeks/w14/roster.json": {
    "bytes": 5860876,
    "sha256": "ceda3360d87a49838883cf0e2b15e55da6e5ed44918fedf99e55fe9f9fe86d4a"
+  },
+  "weeks/w15/boxscore.json": {
+   "bytes": 1367032,
+   "sha256": "d55303ee5db511416749aae0b8ef069aaf248c53181a4274d9ebf4c9432b2946"
+  },
+  "weeks/w15/matchups_all.json": {
+   "bytes": 7776153,
+   "sha256": "d0c61571838755d94fbc26d3be64901f5eccf9e351fb6bcef5a50f5c9a6bdcb2"
+  },
+  "weeks/w15/pool.json": {
+   "bytes": 15258772,
+   "sha256": "c1e173048c5195b1e689cf0abffe53b9df03219ad65dc10d16ab725ee2449bf1"
+  },
+  "weeks/w15/players_week.json": {
+   "bytes": 70968,
+   "sha256": "3993753563373bffd3c6030550954b784b27c1a83513d1bb7591d2679c71ba7f"
+  },
+  "weeks/w15/roster.json": {
+   "bytes": 6101726,
+   "sha256": "ed171e4c3c9158c69e1db98685ecf6199dd3e6f2e264c81fced69a11b06ec234"
+  },
+  "weeks/w15/SHA256.json": {
+   "bytes": 467,
+   "sha256": "3999208499d9b9cef45e4811e9c3c74c7dea9470c9a34ddde32a5da09483f1de"
   }
  }
 }

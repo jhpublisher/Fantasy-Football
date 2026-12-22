@@ -40,6 +40,7 @@ nfill=0
 for m in bj["schedule"]:
     if m["matchupPeriodId"]!=w: continue
     for side in("home","away"):
+        if side not in m: continue  # playoff bye: matchup has only one side
         for e in m[side]["rosterForCurrentScoringPeriod"]["entries"]:
             pid=str(e["playerId"]); ppe=e.get("playerPoolEntry",{})
             if "appliedStatTotal" in ppe and abs(players.get(pid,{}).get("actual",0)-ppe["appliedStatTotal"])>0.005:
@@ -49,6 +50,7 @@ if nfill: print(f"filled {nfill} roster players from boxscore appliedStatTotal")
 for m in bj["schedule"]:
     if m["matchupPeriodId"]!=w: continue
     for side in("home","away"):
+        if side not in m: continue  # playoff bye: matchup has only one side
         t=m[side]; n+=1
         s=sum(players[str(e["playerId"])].get("actual",0) for e in t["rosterForCurrentScoringPeriod"]["entries"] if e["lineupSlotId"] not in(20,21))
         if abs(s-t["totalPoints"])>0.05: bad+=1; print("mismatch team",t["teamId"],round(s,2),t["totalPoints"])
