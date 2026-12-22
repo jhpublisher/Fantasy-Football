@@ -1,0 +1,5444 @@
+{
+"season": 2026,
+"week": 15,
+"reportOnly": false,
+"sources": {
+"injury_report": "https://www.nfl.com/injuries/league/2026/reg15",
+"inactives": "ESPN game rosters (didNotPlay), sports.core.api.espn.com competitions/{id}/competitors/{team}/roster"
+},
+"byes": [],
+"games": [
+{
+"game_id": "401873124",
+"home": "LAC",
+"away": "SF",
+"date": "2026-12-18T01:15Z",
+"final": true
+},
+{
+"game_id": "401873125",
+"home": "PHI",
+"away": "SEA",
+"date": "2026-12-19T22:00Z",
+"final": true
+},
+{
+"game_id": "401873126",
+"home": "BUF",
+"away": "CHI",
+"date": "2026-12-20T01:20Z",
+"final": true
+},
+{
+"game_id": "401873133",
+"home": "GB",
+"away": "MIA",
+"date": "2026-12-20T18:00Z",
+"final": true
+},
+{
+"game_id": "401873131",
+"home": "TEN",
+"away": "IND",
+"date": "2026-12-20T18:00Z",
+"final": true
+},
+{
+"game_id": "401873130",
+"home": "NYG",
+"away": "CLE",
+"date": "2026-12-20T18:00Z",
+"final": true
+},
+{
+"game_id": "401873128",
+"home": "PIT",
+"away": "BAL",
+"date": "2026-12-20T18:00Z",
+"final": true
+},
+{
+"game_id": "401873134",
+"home": "TB",
+"away": "NO",
+"date": "2026-12-20T18:00Z",
+"final": true
+},
+{
+"game_id": "401873127",
+"home": "WSH",
+"away": "ATL",
+"date": "2026-12-20T18:00Z",
+"final": true
+},
+{
+"game_id": "401873129",
+"home": "CAR",
+"away": "CIN",
+"date": "2026-12-20T18:00Z",
+"final": true
+},
+{
+"game_id": "401873132",
+"home": "HOU",
+"away": "JAX",
+"date": "2026-12-20T18:00Z",
+"final": true
+},
+{
+"game_id": "401873135",
+"home": "ARI",
+"away": "NYJ",
+"date": "2026-12-20T21:05Z",
+"final": true
+},
+{
+"game_id": "401873137",
+"home": "LV",
+"away": "DEN",
+"date": "2026-12-20T21:25Z",
+"final": true
+},
+{
+"game_id": "401873136",
+"home": "LAR",
+"away": "DAL",
+"date": "2026-12-20T21:25Z",
+"final": true
+},
+{
+"game_id": "401873138",
+"home": "MIN",
+"away": "DET",
+"date": "2026-12-21T01:20Z",
+"final": true
+},
+{
+"game_id": "401873139",
+"home": "KC",
+"away": "NE",
+"date": "2026-12-22T01:15Z",
+"final": true
+}
+],
+"report": {
+"SF": [
+{
+"player": "Mike Evans",
+"pos": "WR",
+"injury": "Achilles",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "mike-evans",
+"match": "game roster/team roster",
+"espn_id": 16737,
+"inactive": false
+},
+{
+"player": "Luke Gifford",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "luke-gifford",
+"match": "game roster/team roster",
+"espn_id": 3116097,
+"inactive": false
+},
+{
+"player": "Dre Greenlaw",
+"pos": "LB",
+"injury": "Neck",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "dre-greenlaw-x9042",
+"match": "game roster/team roster",
+"espn_id": 3916903,
+"inactive": false
+},
+{
+"player": "Mac Jones",
+"pos": "QB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "mac-jones",
+"match": "game roster/team roster",
+"espn_id": 4241464,
+"inactive": false
+},
+{
+"player": "Deommodore Lenoir",
+"pos": "CB",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "deommodore-lenoir",
+"match": "game roster/team roster",
+"espn_id": 4242488,
+"inactive": true
+},
+{
+"player": "Siran Neal",
+"pos": "S",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "siran-neal",
+"match": "game roster/team roster",
+"espn_id": 3057524,
+"inactive": false
+},
+{
+"player": "Dominick Puni",
+"pos": "G",
+"injury": "Knee",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "dominick-puni",
+"match": "game roster/team roster",
+"espn_id": 5092959,
+"inactive": false
+},
+{
+"player": "Deebo Samuel Sr.",
+"pos": "WR",
+"injury": "Shoulder",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "deebo-samuel",
+"match": "game roster/team roster",
+"espn_id": 3126486,
+"inactive": false
+},
+{
+"player": "Upton Stout",
+"pos": "CB",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "upton-stout",
+"match": "game roster/team roster",
+"espn_id": 4565200,
+"inactive": false
+},
+{
+"player": "Garret Wallow",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "garret-wallow",
+"match": "game roster/team roster",
+"espn_id": 4241807,
+"inactive": false
+}
+],
+"LAC": [
+{
+"player": "Travis Burke",
+"pos": "T",
+"injury": "Shoulder",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "travis-burke",
+"match": "game roster/team roster",
+"espn_id": 4876658,
+"inactive": false
+},
+{
+"player": "Tre Harris",
+"pos": "WR",
+"injury": "Back",
+"practice": "Did Not Participate In Practice",
+"game_status": "Questionable",
+"nfl_slug": "tre-harris",
+"match": "game roster/team roster",
+"espn_id": 4686612,
+"inactive": true
+},
+{
+"player": "Daiyan Henley",
+"pos": "LB",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "daiyan-henley",
+"match": "game roster/team roster",
+"espn_id": 4241597,
+"inactive": true
+},
+{
+"player": "Derwin James",
+"pos": "S",
+"injury": "Hamstring",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "derwin-james",
+"match": "game roster/team roster",
+"espn_id": 3691739,
+"inactive": false
+},
+{
+"player": "Scott Matlock",
+"pos": "FB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "scott-matlock",
+"match": "game roster/team roster",
+"espn_id": 4373684,
+"inactive": false
+},
+{
+"player": "David Njoku",
+"pos": "TE",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "david-njoku",
+"match": "game roster/team roster",
+"espn_id": 3123076,
+"inactive": false
+},
+{
+"player": "Kimani Vidal",
+"pos": "RB",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "kimani-vidal",
+"match": "game roster/team roster",
+"espn_id": 4430968,
+"inactive": true
+}
+],
+"SEA": [
+{
+"player": "Zach Charbonnet",
+"pos": "RB",
+"injury": "Knee",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "zach-charbonnet",
+"match": "game roster/team roster",
+"espn_id": 4426385,
+"inactive": false
+},
+{
+"player": "Irvin Charles",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "irvin-charles",
+"match": null,
+"espn_id": null,
+"inactive": false
+},
+{
+"player": "Ernest Jones",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "ernest-jones-2",
+"match": "game roster/team roster",
+"espn_id": 4362851,
+"inactive": false
+},
+{
+"player": "DeMarcus Lawrence",
+"pos": "LB",
+"injury": "Shoulder",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "demarcus-lawrence",
+"match": "game roster/team roster",
+"espn_id": 16802,
+"inactive": true
+},
+{
+"player": "Abraham Lucas",
+"pos": "T",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "abraham-lucas",
+"match": "game roster/team roster",
+"espn_id": 4245171,
+"inactive": false
+},
+{
+"player": "Quenton Nelson",
+"pos": "G",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "quenton-nelson",
+"match": "game roster/team roster",
+"espn_id": 3129308,
+"inactive": false
+},
+{
+"player": "Patrick O'Connell",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "patrick-o-connell",
+"match": "game roster/team roster",
+"espn_id": 4364623,
+"inactive": false
+},
+{
+"player": "Ty Okada",
+"pos": "S",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "ty-okada",
+"match": "game roster/team roster",
+"espn_id": 4247808,
+"inactive": true
+},
+{
+"player": "Nehemiah Pritchett",
+"pos": "CB",
+"injury": "Hamstring",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "nehemiah-pritchett",
+"match": "game roster/team roster",
+"espn_id": 4567222,
+"inactive": true
+},
+{
+"player": "Jarran Reed",
+"pos": "DT",
+"injury": "Toe",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "jarran-reed",
+"match": "game roster/team roster",
+"espn_id": 3115312,
+"inactive": false
+},
+{
+"player": "Rashid Shaheed",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "rashid-shaheed",
+"match": "game roster/team roster",
+"espn_id": 4032473,
+"inactive": false
+},
+{
+"player": "Jaxon Smith-Njigba",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "jaxon-smith-njigba",
+"match": "game roster/team roster",
+"espn_id": 4430878,
+"inactive": false
+}
+],
+"PHI": [
+{
+"player": "Jihaad Campbell",
+"pos": "LB",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "jihaad-campbell",
+"match": "game roster/team roster",
+"espn_id": 4685287,
+"inactive": false
+},
+{
+"player": "Jalen Carter",
+"pos": "DT",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "jalen-carter",
+"match": "game roster/team roster",
+"espn_id": 4685759,
+"inactive": false
+},
+{
+"player": "Michael Carter II",
+"pos": "CB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "michael-carter-ii",
+"match": "game roster/team roster",
+"espn_id": 4240456,
+"inactive": false
+},
+{
+"player": "Darius Cooper",
+"pos": "WR",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "darius-cooper",
+"match": "game roster/team roster",
+"espn_id": 4715355,
+"inactive": true
+},
+{
+"player": "Jake Elliott",
+"pos": "K",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "jake-elliott",
+"match": "game roster/team roster",
+"espn_id": 3050478,
+"inactive": false
+},
+{
+"player": "Marcus Epps",
+"pos": "S",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "marcus-epps",
+"match": "game roster/team roster",
+"espn_id": 3139368,
+"inactive": false
+},
+{
+"player": "Dallas Goedert",
+"pos": "TE",
+"injury": "Shoulder",
+"practice": "Limited Participation in Practice",
+"game_status": "Out",
+"nfl_slug": "dallas-goedert",
+"match": "game roster/team roster",
+"espn_id": 3121023,
+"inactive": true
+},
+{
+"player": "Jonathan Jones",
+"pos": "CB",
+"injury": "Ankle",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "jonathan-jones",
+"match": "game roster/team roster",
+"espn_id": 2971027,
+"inactive": false
+},
+{
+"player": "Drew Kendall",
+"pos": "C",
+"injury": "Knee, Heel",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "drew-kendall",
+"match": "game roster/team roster",
+"espn_id": 4567802,
+"inactive": false
+},
+{
+"player": "Mac McWilliams",
+"pos": "CB",
+"injury": "Ankle",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "mac-mcwilliams",
+"match": "game roster/team roster",
+"espn_id": 4689651,
+"inactive": false
+},
+{
+"player": "Smael Mondon Jr.",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "smael-mondon-jr",
+"match": "game roster/team roster",
+"espn_id": 4431573,
+"inactive": false
+},
+{
+"player": "Kenny Moore II",
+"pos": "CB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "kenny-moore",
+"match": "game roster/team roster",
+"espn_id": 4218312,
+"inactive": false
+},
+{
+"player": "Moro Ojomo",
+"pos": "DT",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "moro-ojomo",
+"match": "game roster/team roster",
+"espn_id": 4362116,
+"inactive": false
+},
+{
+"player": "Kelee Ringo",
+"pos": "CB",
+"injury": "Hamstring",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "kelee-ringo",
+"match": "game roster/team roster",
+"espn_id": 4428992,
+"inactive": true
+},
+{
+"player": "DeVonta Smith",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "devonta-smith",
+"match": "game roster/team roster",
+"espn_id": 4241478,
+"inactive": false
+},
+{
+"player": "Jeremiah Trotter Jr.",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "jeremiah-trotter-jr",
+"match": "game roster/team roster",
+"espn_id": 4432777,
+"inactive": false
+},
+{
+"player": "Riq Woolen",
+"pos": "CB",
+"injury": "Quadricep",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "tariq-woolen",
+"match": "game roster/team roster",
+"espn_id": 4245185,
+"inactive": true
+},
+{
+"player": "Byron Young",
+"pos": "DT",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "byron-young",
+"match": "game roster/team roster",
+"espn_id": 4567123,
+"inactive": false
+}
+],
+"CHI": [
+{
+"player": "Austin Booker",
+"pos": "DE",
+"injury": "Oblique",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "austin-booker",
+"match": "game roster/team roster",
+"espn_id": 4683553,
+"inactive": true
+},
+{
+"player": "Coby Bryant",
+"pos": "S",
+"injury": "Knee",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "coby-bryant",
+"match": "game roster/team roster",
+"espn_id": 4239094,
+"inactive": false
+},
+{
+"player": "Hayden Large",
+"pos": "TE",
+"injury": "Abdomen",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "hayden-large",
+"match": "game roster/team roster",
+"espn_id": 5150662,
+"inactive": false
+},
+{
+"player": "Cam Lewis",
+"pos": "S",
+"injury": "Ankle",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "cam-lewis",
+"match": "game roster/team roster",
+"espn_id": 3916577,
+"inactive": true
+},
+{
+"player": "Colston Loveland",
+"pos": "TE",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "colston-loveland",
+"match": "game roster/team roster",
+"espn_id": 4723086,
+"inactive": true
+},
+{
+"player": "Clark Phillips III",
+"pos": "CB",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "clark-phillips-iii",
+"match": "game roster/team roster",
+"espn_id": 4429067,
+"inactive": true
+},
+{
+"player": "D'Andre Swift",
+"pos": "RB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "d-andre-swift",
+"match": "game roster/team roster",
+"espn_id": 4259545,
+"inactive": false
+},
+{
+"player": "Ozzy Trapilo",
+"pos": "T",
+"injury": "Foot",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "ozzy-trapilo",
+"match": "game roster/team roster",
+"espn_id": 4432595,
+"inactive": false
+}
+],
+"BUF": [
+{
+"player": "Terrel Bernard",
+"pos": "DT",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "terrel-bernard",
+"match": "game roster/team roster",
+"espn_id": 4259166,
+"inactive": false
+},
+{
+"player": "Greg Gaines",
+"pos": "DT",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "greg-gaines",
+"match": "game roster/team roster",
+"espn_id": 3127294,
+"inactive": false
+},
+{
+"player": "Keleki Latu",
+"pos": "TE",
+"injury": "Thumb",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "keleki-latu",
+"match": "game roster/team roster",
+"espn_id": 4688552,
+"inactive": true
+},
+{
+"player": "DJ Moore",
+"pos": "WR",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "d-j-moore",
+"match": "game roster/team roster",
+"espn_id": 3915416,
+"inactive": false
+},
+{
+"player": "Ed Oliver",
+"pos": "DE",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "ed-oliver",
+"match": "game roster/team roster",
+"espn_id": 4039303,
+"inactive": false
+},
+{
+"player": "Greg Rousseau",
+"pos": "LB",
+"injury": "Knee",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "gregory-rousseau",
+"match": "game roster/team roster",
+"espn_id": 4362506,
+"inactive": true
+},
+{
+"player": "T.J. Sanders",
+"pos": "DE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "t-j-sanders",
+"match": "game roster/team roster",
+"espn_id": 4684527,
+"inactive": true
+}
+],
+"ATL": [
+{
+"player": "Matthew Bergeron",
+"pos": "G",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "matthew-bergeron",
+"match": "game roster/team roster",
+"espn_id": 4568510,
+"inactive": false
+},
+{
+"player": "Billy Bowman Jr.",
+"pos": "CB",
+"injury": "Hamstring",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "billy-bowman-jr",
+"match": "game roster/team roster",
+"espn_id": 4431194,
+"inactive": true
+},
+{
+"player": "Zachariah Branch",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "zachariah-branch",
+"match": "game roster/team roster",
+"espn_id": 4870612,
+"inactive": false
+},
+{
+"player": "Sydney Brown",
+"pos": "S",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "sydney-brown",
+"match": "game roster/team roster",
+"espn_id": 4360386,
+"inactive": false
+},
+{
+"player": "Beaux Collins",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "beaux-collins",
+"match": "ESPN search (Beaux Collins)",
+"espn_id": 4431210,
+"inactive": false
+},
+{
+"player": "Kendal Daniels",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "kendal-daniels",
+"match": "game roster/team roster",
+"espn_id": 4595343,
+"inactive": false
+},
+{
+"player": "Gervon Dexter Sr.",
+"pos": "DT",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "gervon-dexter",
+"match": "game roster/team roster",
+"espn_id": 4429014,
+"inactive": false
+},
+{
+"player": "Brandon Dorlus",
+"pos": "DT",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "brandon-dorlus",
+"match": "game roster/team roster",
+"espn_id": 4427090,
+"inactive": false
+},
+{
+"player": "Samson Ebukam",
+"pos": "DE",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "samson-ebukam",
+"match": "game roster/team roster",
+"espn_id": 3045527,
+"inactive": false
+},
+{
+"player": "Zach Harrison",
+"pos": "DE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "zach-harrison",
+"match": "game roster/team roster",
+"espn_id": 4426412,
+"inactive": false
+},
+{
+"player": "DeMarcco Hellams",
+"pos": "S",
+"injury": "Foot",
+"practice": "Did Not Participate In Practice",
+"game_status": "Questionable",
+"nfl_slug": "demarcco-hellams",
+"match": "game roster/team roster",
+"espn_id": 4567111,
+"inactive": false
+},
+{
+"player": "C.J. Henderson",
+"pos": "CB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "c-j-henderson",
+"match": "game roster/team roster",
+"espn_id": 4240596,
+"inactive": false
+},
+{
+"player": "LaCale London",
+"pos": "DT",
+"injury": "Hip",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "lacale-london",
+"match": "game roster/team roster",
+"espn_id": 4376288,
+"inactive": false
+},
+{
+"player": "Jake Matthews",
+"pos": "T",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "jake-matthews",
+"match": "game roster/team roster",
+"espn_id": 16713,
+"inactive": false
+},
+{
+"player": "Kyle Pitts",
+"pos": "TE",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "kyle-pitts",
+"match": "game roster/team roster",
+"espn_id": 4360248,
+"inactive": false
+},
+{
+"player": "Brian Robinson",
+"pos": "RB",
+"injury": "Hamstring",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "brian-robinson",
+"match": "game roster/team roster",
+"espn_id": 4241474,
+"inactive": false
+},
+{
+"player": "Za'Darius Smith",
+"pos": "DE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "za-darius-smith",
+"match": "game roster/team roster",
+"espn_id": 3043168,
+"inactive": false
+},
+{
+"player": "Jawaan Taylor",
+"pos": "T",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "jawaan-taylor",
+"match": "game roster/team roster",
+"espn_id": 4034961,
+"inactive": false
+},
+{
+"player": "Cameron Thomas",
+"pos": "DE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "cameron-thomas",
+"match": "game roster/team roster",
+"espn_id": 4361510,
+"inactive": false
+},
+{
+"player": "Josh Woods",
+"pos": "LB",
+"injury": "Back",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "josh-woods",
+"match": "game roster/team roster",
+"espn_id": 3128303,
+"inactive": false
+}
+],
+"WSH": [
+{
+"player": "Dyami Brown",
+"pos": "WR",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "dyami-brown",
+"match": "game roster/team roster",
+"espn_id": 4361577,
+"inactive": false
+},
+{
+"player": "K'Lavon Chaisson",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "k-lavon-chaisson",
+"match": "game roster/team roster",
+"espn_id": 4242205,
+"inactive": false
+},
+{
+"player": "Sam Cosmi",
+"pos": "G",
+"injury": "Ankle, Knee",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "samuel-cosmi",
+"match": "game roster/team roster",
+"espn_id": 4262199,
+"inactive": false
+},
+{
+"player": "Jayden Daniels",
+"pos": "QB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "jayden-daniels",
+"match": "game roster/team roster",
+"espn_id": 4426348,
+"inactive": false
+},
+{
+"player": "Stefon Diggs",
+"pos": "WR",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "stefon-diggs",
+"match": "game roster/team roster",
+"espn_id": 2976212,
+"inactive": false
+},
+{
+"player": "Jordan Magee",
+"pos": "LB",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "jordan-magee",
+"match": "game roster/team roster",
+"espn_id": 4568617,
+"inactive": false
+},
+{
+"player": "Charles Omenihu",
+"pos": "DE",
+"injury": "Calf",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "charles-omenihu",
+"match": "game roster/team roster",
+"espn_id": 3929865,
+"inactive": true
+},
+{
+"player": "Lucas Patrick",
+"pos": "C",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "lucas-patrick",
+"match": "game roster/team roster",
+"espn_id": 2576736,
+"inactive": false
+},
+{
+"player": "Amik Robertson",
+"pos": "CB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "amik-robertson",
+"match": "game roster/team roster",
+"espn_id": 4239694,
+"inactive": false
+},
+{
+"player": "Tim Settle",
+"pos": "DT",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "tim-settle",
+"match": "game roster/team roster",
+"espn_id": 3929956,
+"inactive": false
+},
+{
+"player": "Rachaad White",
+"pos": "RB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "rachaad-white",
+"match": "game roster/team roster",
+"espn_id": 4697815,
+"inactive": false
+},
+{
+"player": "Antonio Williams",
+"pos": "WR",
+"injury": "Knee",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "antonio-williams-2",
+"match": "game roster/team roster",
+"espn_id": 5081432,
+"inactive": false
+},
+{
+"player": "Deatrich Wise",
+"pos": "DE",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "deatrich-wise",
+"match": "game roster/team roster",
+"espn_id": 2980080,
+"inactive": false
+},
+{
+"player": "Colson Yankoff",
+"pos": "TE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "colson-yankoff",
+"match": "game roster/team roster",
+"espn_id": 4361088,
+"inactive": false
+}
+],
+"IND": [
+{
+"player": "Micheal Clemons",
+"pos": "DE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "micheal-clemons",
+"match": "game roster/team roster",
+"espn_id": 4240896,
+"inactive": false
+},
+{
+"player": "Ashton Dulin",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "ashton-dulin",
+"match": "game roster/team roster",
+"espn_id": 4061956,
+"inactive": false
+},
+{
+"player": "Johnathan Edwards",
+"pos": "CB",
+"injury": "Illness",
+"practice": "Did Not Participate In Practice",
+"game_status": "Questionable",
+"nfl_slug": "johnathan-edwards",
+"match": "game roster/team roster",
+"espn_id": 4695991,
+"inactive": false
+},
+{
+"player": "Sauce Gardner",
+"pos": "CB",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "sauce-gardner",
+"match": "game roster/team roster",
+"espn_id": 4427250,
+"inactive": false
+},
+{
+"player": "Anthony Gould",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "anthony-gould",
+"match": "game roster/team roster",
+"espn_id": 4429684,
+"inactive": false
+},
+{
+"player": "Arden Key",
+"pos": "DE",
+"injury": "Ankle",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "arden-key",
+"match": "game roster/team roster",
+"espn_id": 3843843,
+"inactive": true
+},
+{
+"player": "Will Mallory",
+"pos": "TE",
+"injury": "Hamstring",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "will-mallory",
+"match": "game roster/team roster",
+"espn_id": 4362523,
+"inactive": false
+},
+{
+"player": "Seth McGowan",
+"pos": "RB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "seth-mcgowan",
+"match": "game roster/team roster",
+"espn_id": 4686468,
+"inactive": false
+},
+{
+"player": "Andrew Ogletree",
+"pos": "TE",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "andrew-ogletree",
+"match": "ESPN search (Drew Ogletree)",
+"espn_id": 4722908,
+"inactive": true
+},
+{
+"player": "Bernhard Raimann",
+"pos": "T",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "bernhard-raimann",
+"match": "game roster/team roster",
+"espn_id": 4362580,
+"inactive": false
+},
+{
+"player": "Grover Stewart",
+"pos": "DT",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "grover-stewart",
+"match": "game roster/team roster",
+"espn_id": 4058825,
+"inactive": false
+},
+{
+"player": "Justin Walley",
+"pos": "CB",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "justin-walley",
+"match": "game roster/team roster",
+"espn_id": 4682909,
+"inactive": false
+},
+{
+"player": "Charvarius Ward",
+"pos": "CB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "charvarius-ward",
+"match": "game roster/team roster",
+"espn_id": 4037361,
+"inactive": false
+}
+],
+"TEN": [
+{
+"player": "Tony Adams",
+"pos": "S",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "tony-adams-4",
+"match": "game roster/team roster",
+"espn_id": 4240532,
+"inactive": false
+},
+{
+"player": "John Franklin-Myers",
+"pos": "DE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "john-franklin-myers",
+"match": "game roster/team roster",
+"espn_id": 3120464,
+"inactive": false
+},
+{
+"player": "Truman Jones",
+"pos": "DE",
+"injury": "Hamstring",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "truman-jones",
+"match": "game roster/team roster",
+"espn_id": 4367828,
+"inactive": true
+},
+{
+"player": "JC Latham",
+"pos": "T",
+"injury": "Shoulder",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "jc-latham",
+"match": "game roster/team roster",
+"espn_id": 4431437,
+"inactive": false
+},
+{
+"player": "Dorian Mausi",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "dorian-mausi",
+"match": "game roster/team roster",
+"espn_id": 4573318,
+"inactive": false
+},
+{
+"player": "Dan Moore Jr.",
+"pos": "T",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "dan-moore-jr",
+"match": "game roster/team roster",
+"espn_id": 4240920,
+"inactive": false
+},
+{
+"player": "Tony Pollard",
+"pos": "RB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "tony-pollard",
+"match": "game roster/team roster",
+"espn_id": 3916148,
+"inactive": false
+},
+{
+"player": "Peter Skoronski",
+"pos": "G",
+"injury": "Hamstring",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "peter-skoronski",
+"match": "game roster/team roster",
+"espn_id": 4429100,
+"inactive": false
+},
+{
+"player": "Jackson Slater",
+"pos": "G",
+"injury": "Foot",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "jackson-slater",
+"match": "game roster/team roster",
+"espn_id": 4876319,
+"inactive": false
+},
+{
+"player": "Solomon Thomas",
+"pos": "DT",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "solomon-thomas",
+"match": "game roster/team roster",
+"espn_id": 3117258,
+"inactive": false
+},
+{
+"player": "Tommy Townsend",
+"pos": "P",
+"injury": "Knee, Achilles",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "tommy-townsend",
+"match": "game roster/team roster",
+"espn_id": 3915398,
+"inactive": false
+},
+{
+"player": "James Williams",
+"pos": "LB",
+"injury": "Groin",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "james-williams-8",
+"match": "game roster/team roster",
+"espn_id": 4431613,
+"inactive": false
+}
+],
+"CLE": [
+{
+"player": "Denzel Boston",
+"pos": "WR",
+"injury": "Concussion, Quadricep",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "denzel-boston",
+"match": "game roster/team roster",
+"espn_id": 4832800,
+"inactive": false
+},
+{
+"player": "Maliek Collins",
+"pos": "DT",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "maliek-collins",
+"match": "game roster/team roster",
+"espn_id": 3040471,
+"inactive": false
+},
+{
+"player": "Harold Fannin Jr.",
+"pos": "TE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "harold-fannin-jr",
+"match": "game roster/team roster",
+"espn_id": 5083076,
+"inactive": false
+},
+{
+"player": "Mike Hall Jr.",
+"pos": "DT",
+"injury": "Concussion",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "michael-hall-jr",
+"match": "game roster/team roster",
+"espn_id": 4600415,
+"inactive": true
+},
+{
+"player": "Tytus Howard",
+"pos": "T",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "tytus-howard-x1979",
+"match": "game roster/team roster",
+"espn_id": 3131498,
+"inactive": false
+},
+{
+"player": "Elgton Jenkins",
+"pos": "C",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "elgton-jenkins",
+"match": "game roster/team roster",
+"espn_id": 3115485,
+"inactive": false
+},
+{
+"player": "Quinshon Judkins",
+"pos": "RB",
+"injury": "Concussion",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "quinshon-judkins",
+"match": "game roster/team roster",
+"espn_id": 4685702,
+"inactive": true
+},
+{
+"player": "Isaiah McGuire",
+"pos": "DE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "isaiah-mcguire",
+"match": "game roster/team roster",
+"espn_id": 4427963,
+"inactive": false
+},
+{
+"player": "Jared Verse",
+"pos": "DE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "jared-verse",
+"match": "game roster/team roster",
+"espn_id": 4578085,
+"inactive": false
+}
+],
+"NYG": [
+{
+"player": "Darius Alexander",
+"pos": "DT",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "darius-alexander",
+"match": "game roster/team roster",
+"espn_id": 4426542,
+"inactive": false
+},
+{
+"player": "Korie Black",
+"pos": "CB",
+"injury": "Groin",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "korie-black",
+"match": "game roster/team roster",
+"espn_id": 4429281,
+"inactive": false
+},
+{
+"player": "Jermaine Eluemunor",
+"pos": "T",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "jermaine-eluemunor",
+"match": "game roster/team roster",
+"espn_id": 3115303,
+"inactive": false
+},
+{
+"player": "Malachi Fields",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "malachi-fields",
+"match": "game roster/team roster",
+"espn_id": 4682648,
+"inactive": false
+},
+{
+"player": "Xavier Gipson",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "xavier-gipson",
+"match": "game roster/team roster",
+"espn_id": 4427278,
+"inactive": false
+},
+{
+"player": "Jevon Holland",
+"pos": "S",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "jevon-holland",
+"match": "game roster/team roster",
+"espn_id": 4373809,
+"inactive": false
+},
+{
+"player": "Bryan Hudson",
+"pos": "C",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "bryan-hudson",
+"match": "game roster/team roster",
+"espn_id": 4426489,
+"inactive": false
+},
+{
+"player": "Isaiah Likely",
+"pos": "TE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "isaiah-likely",
+"match": "game roster/team roster",
+"espn_id": 4361050,
+"inactive": false
+},
+{
+"player": "Francis Mauigoa",
+"pos": "T",
+"injury": "Shoulder",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "francis-mauigoa",
+"match": "game roster/team roster",
+"espn_id": 4870914,
+"inactive": true
+},
+{
+"player": "Darnell Mooney",
+"pos": "WR",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "darnell-mooney",
+"match": "game roster/team roster",
+"espn_id": 4040655,
+"inactive": true
+}
+],
+"JAX": [
+{
+"player": "Dennis Gardeck",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "dennis-gardeck",
+"match": "game roster/team roster",
+"espn_id": 4334300,
+"inactive": false
+},
+{
+"player": "Antonio Johnson",
+"pos": "S",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "antonio-johnson-3",
+"match": "game roster/team roster",
+"espn_id": 4429168,
+"inactive": false
+},
+{
+"player": "Trevor Lawrence",
+"pos": "QB",
+"injury": "Concussion",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "trevor-lawrence",
+"match": "game roster/team roster",
+"espn_id": 4360310,
+"inactive": true
+},
+{
+"player": "Jalen McLeod",
+"pos": "LB",
+"injury": "Concussion",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "jalen-mcleod",
+"match": "game roster/team roster",
+"espn_id": 4576129,
+"inactive": true
+},
+{
+"player": "Kaevon Merriweather",
+"pos": "S",
+"injury": "Foot",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "kaevon-merriweather",
+"match": "game roster/team roster",
+"espn_id": 4360502,
+"inactive": true
+},
+{
+"player": "Chris Rodriguez Jr.",
+"pos": "RB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "chris-rodriguez-jr",
+"match": "game roster/team roster",
+"espn_id": 4362619,
+"inactive": false
+},
+{
+"player": "Bhayshul Tuten",
+"pos": "RB",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "bhayshul-tuten",
+"match": "game roster/team roster",
+"espn_id": 4882093,
+"inactive": false
+},
+{
+"player": "Parker Washington",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "parker-washington",
+"match": "game roster/team roster",
+"espn_id": 4432620,
+"inactive": false
+}
+],
+"HOU": [
+{
+"player": "Christian Barmore",
+"pos": "DT",
+"injury": "Knee",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "christian-barmore",
+"match": "game roster/team roster",
+"espn_id": 4372030,
+"inactive": false
+},
+{
+"player": "Reed Blankenship",
+"pos": "S",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "reed-blankenship",
+"match": "game roster/team roster",
+"espn_id": 4243956,
+"inactive": false
+},
+{
+"player": "Kayshon Boutte",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "kayshon-boutte",
+"match": "game roster/team roster",
+"espn_id": 4429022,
+"inactive": true
+},
+{
+"player": "Trent Brown",
+"pos": "T",
+"injury": "Finger",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "trent-brown",
+"match": "game roster/team roster",
+"espn_id": 3043109,
+"inactive": false
+},
+{
+"player": "Tank Dell",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "tank-dell",
+"match": "game roster/team roster",
+"espn_id": 4366031,
+"inactive": false
+},
+{
+"player": "Aireontae Ersery",
+"pos": "T",
+"injury": "Groin",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "aireontae-ersery",
+"match": "game roster/team roster",
+"espn_id": 4429693,
+"inactive": false
+},
+{
+"player": "Logan Hall",
+"pos": "DE",
+"injury": "Knee",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "logan-hall",
+"match": "game roster/team roster",
+"espn_id": 4360189,
+"inactive": true
+},
+{
+"player": "Jake Hansen",
+"pos": "LB",
+"injury": "Back",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "jake-hansen",
+"match": "game roster/team roster",
+"espn_id": 4033812,
+"inactive": true
+},
+{
+"player": "Xavier Hutchinson",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "xavier-hutchinson",
+"match": "game roster/team roster",
+"espn_id": 4686422,
+"inactive": false
+},
+{
+"player": "Ed Ingram",
+"pos": "G",
+"injury": "Ankle",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "ed-ingram",
+"match": "game roster/team roster",
+"espn_id": 4242227,
+"inactive": true
+},
+{
+"player": "Naquan Jones",
+"pos": "DT",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "naquan-jones",
+"match": "game roster/team roster",
+"espn_id": 4046716,
+"inactive": false
+},
+{
+"player": "Marlin Klein",
+"pos": "TE",
+"injury": "Concussion",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "marlin-klein",
+"match": "game roster/team roster",
+"espn_id": 4695705,
+"inactive": true
+},
+{
+"player": "Kamari Lassiter",
+"pos": "CB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "kamari-lassiter",
+"match": "game roster/team roster",
+"espn_id": 4602699,
+"inactive": false
+},
+{
+"player": "Henry To'oTo'o",
+"pos": "LB",
+"injury": "Hand",
+"practice": "Did Not Participate In Practice",
+"game_status": "Questionable",
+"nfl_slug": "henry-to-oto-o",
+"match": "game roster/team roster",
+"espn_id": 4426350,
+"inactive": false
+}
+],
+"MIA": [
+{
+"player": "Zayne Anderson",
+"pos": "S",
+"injury": "Neck",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "zayne-anderson",
+"match": "game roster/team roster",
+"espn_id": 3932335,
+"inactive": false
+},
+{
+"player": "Jordyn Brooks",
+"pos": "LB",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "jordyn-brooks",
+"match": "game roster/team roster",
+"espn_id": 4043130,
+"inactive": false
+},
+{
+"player": "Caleb Douglas",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "caleb-douglas",
+"match": "game roster/team roster",
+"espn_id": 4869645,
+"inactive": false
+},
+{
+"player": "Greg Dulcich",
+"pos": "TE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "greg-dulcich",
+"match": "game roster/team roster",
+"espn_id": 4367209,
+"inactive": false
+},
+{
+"player": "Ollie Gordon II",
+"pos": "RB",
+"injury": "Ankle",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "ollie-gordon-ii",
+"match": "game roster/team roster",
+"espn_id": 4711533,
+"inactive": true
+},
+{
+"player": "Austin Jackson",
+"pos": "T",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "austin-jackson",
+"match": "game roster/team roster",
+"espn_id": 4271632,
+"inactive": false
+},
+{
+"player": "Will Kacmarek",
+"pos": "TE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "will-kacmarek",
+"match": "game roster/team roster",
+"espn_id": 4880236,
+"inactive": false
+},
+{
+"player": "Trey Moore",
+"pos": "LB",
+"injury": "Ankle",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "trey-moore",
+"match": "game roster/team roster",
+"espn_id": 4879212,
+"inactive": false
+},
+{
+"player": "Jalen Reagor",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "jalen-reagor",
+"match": "game roster/team roster",
+"espn_id": 4241802,
+"inactive": false
+},
+{
+"player": "Chop Robinson",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "chop-robinson",
+"match": "game roster/team roster",
+"espn_id": 4431586,
+"inactive": false
+},
+{
+"player": "Jacob Rodriguez",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "jacob-rodriguez",
+"match": "game roster/team roster",
+"espn_id": 4566094,
+"inactive": false
+},
+{
+"player": "Dante Trader Jr.",
+"pos": "S",
+"injury": "Groin, Quadricep",
+"practice": "Did Not Participate In Practice",
+"game_status": "Doubtful",
+"nfl_slug": "dante-trader-jr",
+"match": "game roster/team roster",
+"espn_id": 4431664,
+"inactive": true
+},
+{
+"player": "Joshua Uche",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "josh-uche",
+"match": "game roster/team roster",
+"espn_id": 4046528,
+"inactive": false
+},
+{
+"player": "Malik Willis",
+"pos": "QB",
+"injury": "Groin",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "malik-willis",
+"match": "game roster/team roster",
+"espn_id": 4242512,
+"inactive": false
+}
+],
+"GB": [
+{
+"player": "Aaron Banks",
+"pos": "G",
+"injury": "Elbow, Shoulder",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "aaron-banks",
+"match": "game roster/team roster",
+"espn_id": 4242390,
+"inactive": true
+},
+{
+"player": "Warren Brinson",
+"pos": "DT",
+"injury": "Groin",
+"practice": "Limited Participation in Practice",
+"game_status": "Out",
+"nfl_slug": "warren-brinson",
+"match": "game roster/team roster",
+"espn_id": 4429136,
+"inactive": false
+},
+{
+"player": "Karl Brooks",
+"pos": "DT",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "karl-brooks",
+"match": "game roster/team roster",
+"espn_id": 4373423,
+"inactive": false
+},
+{
+"player": "Brandon Cisse",
+"pos": "CB",
+"injury": "Ankle",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "brandon-cisse",
+"match": "game roster/team roster",
+"espn_id": 5076652,
+"inactive": true
+},
+{
+"player": "Kamal Hadden",
+"pos": "CB",
+"injury": "Hamstring",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "kamal-hadden",
+"match": "game roster/team roster",
+"espn_id": 4427356,
+"inactive": false
+},
+{
+"player": "Josh Jacobs",
+"pos": "RB",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "josh-jacobs-x3315",
+"match": "game roster/team roster",
+"espn_id": 4047365,
+"inactive": false
+},
+{
+"player": "Skyy Moore",
+"pos": "WR",
+"injury": "Rib",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "skyy-moore",
+"match": "game roster/team roster",
+"espn_id": 4430191,
+"inactive": false
+},
+{
+"player": "Collin Oliver",
+"pos": "LB",
+"injury": "Calf",
+"practice": "Full Participation in Practice",
+"game_status": "Out",
+"nfl_slug": "collin-oliver",
+"match": "game roster/team roster",
+"espn_id": 4683059,
+"inactive": false
+},
+{
+"player": "Micah Parsons",
+"pos": "LB",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "micah-parsons",
+"match": "game roster/team roster",
+"espn_id": 4361423,
+"inactive": false
+},
+{
+"player": "Lukas Van Ness",
+"pos": "LB",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "lukas-van-ness",
+"match": "game roster/team roster",
+"espn_id": 4686906,
+"inactive": false
+}
+],
+"BAL": [
+{
+"player": "Rashod Bateman",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "rashod-bateman",
+"match": "game roster/team roster",
+"espn_id": 4360939,
+"inactive": false
+},
+{
+"player": "Calais Campbell",
+"pos": "DT",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "calais-campbell",
+"match": "game roster/team roster",
+"espn_id": 11284,
+"inactive": false
+},
+{
+"player": "Chuma Edoga",
+"pos": "T",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "chuma-edoga",
+"match": "game roster/team roster",
+"espn_id": 3701582,
+"inactive": true
+},
+{
+"player": "Zay Flowers",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "zay-flowers",
+"match": "game roster/team roster",
+"espn_id": 4429615,
+"inactive": false
+},
+{
+"player": "Mike Green",
+"pos": "LB",
+"injury": "Foot",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "mike-green-5",
+"match": "game roster/team roster",
+"espn_id": 4683188,
+"inactive": false
+},
+{
+"player": "Kyle Hamilton",
+"pos": "S",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "kyle-hamilton",
+"match": "game roster/team roster",
+"espn_id": 4575517,
+"inactive": false
+},
+{
+"player": "Trey Hendrickson",
+"pos": "LB",
+"injury": "Elbow",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "trey-hendrickson",
+"match": "game roster/team roster",
+"espn_id": 3052743,
+"inactive": false
+},
+{
+"player": "Olaivavega Ioane",
+"pos": "G",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "olaivavega-ioane",
+"match": "game roster/team roster",
+"espn_id": 4832793,
+"inactive": false
+},
+{
+"player": "Bilhal Kone",
+"pos": "CB",
+"injury": "Quadricep",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "bilhal-kone",
+"match": "game roster/team roster",
+"espn_id": 5083656,
+"inactive": false
+},
+{
+"player": "Tyler Loop",
+"pos": "K",
+"injury": "Groin",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "tyler-loop",
+"match": "game roster/team roster",
+"espn_id": 4697745,
+"inactive": false
+},
+{
+"player": "Nnamdi Madubuike",
+"pos": "DT",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "nnamdi-madubuike",
+"match": "game roster/team roster",
+"espn_id": 4035245,
+"inactive": false
+},
+{
+"player": "Keyon Martin",
+"pos": "CB",
+"injury": "Concussion",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "keyon-martin",
+"match": "game roster/team roster",
+"espn_id": 4694334,
+"inactive": true
+},
+{
+"player": "John Simpson",
+"pos": "G",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "john-simpson-2",
+"match": "game roster/team roster",
+"espn_id": 4035479,
+"inactive": false
+},
+{
+"player": "Ronnie Stanley",
+"pos": "T",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "ronnie-stanley",
+"match": "game roster/team roster",
+"espn_id": 2980153,
+"inactive": false
+},
+{
+"player": "T.J. Tampa",
+"pos": "CB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "t-j-tampa",
+"match": "game roster/team roster",
+"espn_id": 4575483,
+"inactive": false
+},
+{
+"player": "Devontez Walker",
+"pos": "WR",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "devontez-walker",
+"match": "game roster/team roster",
+"espn_id": 4696882,
+"inactive": false
+},
+{
+"player": "Nate Wiggins",
+"pos": "CB",
+"injury": "Concussion",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "nate-wiggins",
+"match": "game roster/team roster",
+"espn_id": 4601278,
+"inactive": true
+}
+],
+"PIT": [
+{
+"player": "Chris Boswell",
+"pos": "K",
+"injury": "Back",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "chris-boswell",
+"match": "game roster/team roster",
+"espn_id": 17372,
+"inactive": true
+},
+{
+"player": "Sean Murphy-Bunting",
+"pos": "CB",
+"injury": "Quadricep",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "sean-murphy-bunting",
+"match": "game roster/team roster",
+"espn_id": 3932886,
+"inactive": true
+},
+{
+"player": "Brandin Echols",
+"pos": "CB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "brandin-echols",
+"match": "game roster/team roster",
+"espn_id": 4567979,
+"inactive": false
+},
+{
+"player": "Zach Frazier",
+"pos": "C",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "zach-frazier",
+"match": "game roster/team roster",
+"espn_id": 4429775,
+"inactive": false
+},
+{
+"player": "Cameron Heyward",
+"pos": "DT",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "cameron-heyward",
+"match": "game roster/team roster",
+"espn_id": 13977,
+"inactive": false
+},
+{
+"player": "Cole Holcomb",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "cole-holcomb",
+"match": "game roster/team roster",
+"espn_id": 3116689,
+"inactive": false
+},
+{
+"player": "Donte Kent",
+"pos": "CB",
+"injury": "Knee",
+"practice": "Full Participation in Practice",
+"game_status": "Out",
+"nfl_slug": "donte-kent",
+"match": "game roster/team roster",
+"espn_id": 4608004,
+"inactive": false
+},
+{
+"player": "Patrick Queen",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "patrick-queen",
+"match": "game roster/team roster",
+"espn_id": 4242207,
+"inactive": false
+},
+{
+"player": "Jalen Ramsey",
+"pos": "CB",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "jalen-ramsey",
+"match": "game roster/team roster",
+"espn_id": 3045373,
+"inactive": false
+},
+{
+"player": "Jack Sawyer",
+"pos": "LB",
+"injury": "Knee",
+"practice": "Limited Participation in Practice",
+"game_status": "Out",
+"nfl_slug": "jack-sawyer",
+"match": "game roster/team roster",
+"espn_id": 4431590,
+"inactive": true
+},
+{
+"player": "Darnell Washington",
+"pos": "TE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "darnell-washington",
+"match": "game roster/team roster",
+"espn_id": 4430802,
+"inactive": false
+},
+{
+"player": "T.J. Watt",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "t-j-watt",
+"match": "game roster/team roster",
+"espn_id": 3045282,
+"inactive": false
+}
+],
+"NO": [
+{
+"player": "Kelvin Banks Jr.",
+"pos": "T",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "kelvin-banks-jr",
+"match": "game roster/team roster",
+"espn_id": 4685260,
+"inactive": false
+},
+{
+"player": "Barion Brown",
+"pos": "WR",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "barion-brown",
+"match": "game roster/team roster",
+"espn_id": 4698597,
+"inactive": true
+},
+{
+"player": "Kaden Elliss",
+"pos": "LB",
+"injury": "Hamstring",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "kaden-elliss",
+"match": "game roster/team roster",
+"espn_id": 3124890,
+"inactive": false
+},
+{
+"player": "Martin Emerson",
+"pos": "CB",
+"injury": "Shin",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "martin-emerson",
+"match": "game roster/team roster",
+"espn_id": 4429568,
+"inactive": true
+},
+{
+"player": "Carl Granderson",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "carl-granderson",
+"match": "game roster/team roster",
+"espn_id": 3918310,
+"inactive": false
+},
+{
+"player": "Alvin Kamara",
+"pos": "RB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "alvin-kamara",
+"match": "game roster/team roster",
+"espn_id": 3054850,
+"inactive": false
+},
+{
+"player": "Quincy Riley",
+"pos": "CB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "quincy-riley",
+"match": "game roster/team roster",
+"espn_id": 4428350,
+"inactive": false
+},
+{
+"player": "Tyler Shough",
+"pos": "QB",
+"injury": "Shoulder",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "tyler-shough",
+"match": "game roster/team roster",
+"espn_id": 4360689,
+"inactive": true
+},
+{
+"player": "Charlie Smyth",
+"pos": "K",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "charlie-smyth",
+"match": "game roster/team roster",
+"espn_id": 5208518,
+"inactive": false
+},
+{
+"player": "Isaiah Stalbird",
+"pos": "LB",
+"injury": "Illness",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "isaiah-stalbird",
+"match": "game roster/team roster",
+"espn_id": 4361194,
+"inactive": false
+},
+{
+"player": "Pete Werner",
+"pos": "LB",
+"injury": "Hamstring",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "pete-werner",
+"match": "game roster/team roster",
+"espn_id": 4241993,
+"inactive": true
+}
+],
+"TB": [
+{
+"player": "Alex Anzalone",
+"pos": "LB",
+"injury": "Ankle",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "alex-anzalone",
+"match": "game roster/team roster",
+"espn_id": 3043107,
+"inactive": false
+},
+{
+"player": "Evan Deckers",
+"pos": "LS",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "evan-deckers",
+"match": "game roster/team roster",
+"espn_id": 4361727,
+"inactive": false
+},
+{
+"player": "Chris Godwin Jr.",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "chris-godwin",
+"match": "game roster/team roster",
+"espn_id": 3116165,
+"inactive": false
+},
+{
+"player": "Bucky Irving",
+"pos": "RB",
+"injury": "Ankle, Not injury related - personal matter",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "bucky-irving",
+"match": "game roster/team roster",
+"espn_id": 4596448,
+"inactive": true
+},
+{
+"player": "Calijah Kancey",
+"pos": "DT",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "calijah-kancey",
+"match": "game roster/team roster",
+"espn_id": 4427673,
+"inactive": false
+},
+{
+"player": "Ko Kieft",
+"pos": "TE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "ko-kieft",
+"match": "game roster/team roster",
+"espn_id": 4034779,
+"inactive": false
+},
+{
+"player": "Anthony Nelson",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "anthony-nelson",
+"match": "game roster/team roster",
+"espn_id": 3894856,
+"inactive": false
+},
+{
+"player": "Cade Otton",
+"pos": "TE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "cade-otton",
+"match": "game roster/team roster",
+"espn_id": 4243331,
+"inactive": false
+},
+{
+"player": "Bauer Sharp",
+"pos": "TE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "bauer-sharp",
+"match": "game roster/team roster",
+"espn_id": 4890373,
+"inactive": false
+},
+{
+"player": "Justin Skule",
+"pos": "T",
+"injury": "Calf",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "justin-skule",
+"match": "game roster/team roster",
+"espn_id": 3915777,
+"inactive": true
+},
+{
+"player": "Tykee Smith",
+"pos": "S",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "tykee-smith",
+"match": "game roster/team roster",
+"espn_id": 4428522,
+"inactive": false
+},
+{
+"player": "Antoine Winfield Jr.",
+"pos": "S",
+"injury": "Ankle",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "antoine-winfield-jr",
+"match": "game roster/team roster",
+"espn_id": 4034790,
+"inactive": true
+}
+],
+"CIN": [
+{
+"player": "Jonathan Allen",
+"pos": "DT",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "jonathan-allen",
+"match": "game roster/team roster",
+"espn_id": 3054840,
+"inactive": false
+},
+{
+"player": "Oren Burks",
+"pos": "LB",
+"injury": "Groin",
+"practice": "Full Participation in Practice",
+"game_status": "Doubtful",
+"nfl_slug": "oren-burks",
+"match": "game roster/team roster",
+"espn_id": 3051746,
+"inactive": false
+},
+{
+"player": "Joe Burrow",
+"pos": "QB",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "joe-burrow",
+"match": "game roster/team roster",
+"espn_id": 3915511,
+"inactive": false
+},
+{
+"player": "B.J. Hill",
+"pos": "DT",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "b-j-hill",
+"match": "game roster/team roster",
+"espn_id": 3116748,
+"inactive": false
+},
+{
+"player": "Dexter Lawrence",
+"pos": "DT",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "dexter-lawrence",
+"match": "game roster/team roster",
+"espn_id": 4035483,
+"inactive": false
+},
+{
+"player": "Samaje Perine",
+"pos": "RB",
+"injury": "Hip",
+"practice": "Did Not Participate In Practice",
+"game_status": "Questionable",
+"nfl_slug": "samaje-perine",
+"match": "game roster/team roster",
+"espn_id": 3116389,
+"inactive": false
+}
+],
+"CAR": [
+{
+"player": "Derrick Brown",
+"pos": "DT",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "derrick-brown",
+"match": "game roster/team roster",
+"espn_id": 4035495,
+"inactive": false
+},
+{
+"player": "Ikem Ekwonu",
+"pos": "T",
+"injury": "Knee",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "ikem-ekwonu",
+"match": "game roster/team roster",
+"espn_id": 4427132,
+"inactive": false
+},
+{
+"player": "Feleipe Franks",
+"pos": "TE",
+"injury": "Wrist",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "feleipe-franks",
+"match": "game roster/team roster",
+"espn_id": 4034948,
+"inactive": false
+},
+{
+"player": "Jaycee Horn",
+"pos": "CB",
+"injury": "Quadricep",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "jaycee-horn",
+"match": "game roster/team roster",
+"espn_id": 4362847,
+"inactive": false
+},
+{
+"player": "Chuba Hubbard",
+"pos": "RB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "chuba-hubbard",
+"match": "game roster/team roster",
+"espn_id": 4241416,
+"inactive": false
+},
+{
+"player": "Patrick Jones II",
+"pos": "LB",
+"injury": "Ankle",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "patrick-jones-ii",
+"match": "game roster/team roster",
+"espn_id": 4036063,
+"inactive": true
+},
+{
+"player": "Damien Lewis",
+"pos": "G",
+"injury": "Ankle",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "damien-lewis",
+"match": "game roster/team roster",
+"espn_id": 4362647,
+"inactive": false
+},
+{
+"player": "Devin Lloyd",
+"pos": "LB",
+"injury": "Groin",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "devin-lloyd",
+"match": "game roster/team roster",
+"espn_id": 4243256,
+"inactive": true
+},
+{
+"player": "Darren Waller",
+"pos": "TE",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Doubtful",
+"nfl_slug": "darren-waller",
+"match": "game roster/team roster",
+"espn_id": 2576925,
+"inactive": true
+},
+{
+"player": "Bryce Young",
+"pos": "QB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "bryce-young",
+"match": "game roster/team roster",
+"espn_id": 4685720,
+"inactive": false
+}
+],
+"NYJ": [
+{
+"player": "Tyler Baron",
+"pos": "DE",
+"injury": "Knee",
+"practice": "Limited Participation in Practice",
+"game_status": "Out",
+"nfl_slug": "tyler-baron",
+"match": "game roster/team roster",
+"espn_id": 4692555,
+"inactive": false
+},
+{
+"player": "Anez Cooper",
+"pos": "G",
+"injury": "Shoulder",
+"practice": "Full Participation in Practice",
+"game_status": "Out",
+"nfl_slug": "anez-cooper",
+"match": "game roster/team roster",
+"espn_id": 4905597,
+"inactive": false
+},
+{
+"player": "Marcelino McCrary-Ball",
+"pos": "LB",
+"injury": "Ankle",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "marcelino-mccrary-ball",
+"match": "game roster/team roster",
+"espn_id": 4045299,
+"inactive": false
+},
+{
+"player": "Adonai Mitchell",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "adonai-mitchell",
+"match": "game roster/team roster",
+"espn_id": 4597500,
+"inactive": false
+},
+{
+"player": "Max Mitchell",
+"pos": "T",
+"injury": "Concussion",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "max-mitchell",
+"match": "game roster/team roster",
+"espn_id": 4373656,
+"inactive": false
+},
+{
+"player": "Harrison Phillips",
+"pos": "DT",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "harrison-phillips",
+"match": "game roster/team roster",
+"espn_id": 3117255,
+"inactive": false
+}
+],
+"ARI": [
+{
+"player": "Budda Baker",
+"pos": "S",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "budda-baker",
+"match": "game roster/team roster",
+"espn_id": 3127287,
+"inactive": false
+},
+{
+"player": "Carson Beck",
+"pos": "QB",
+"injury": "Back",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "carson-beck",
+"match": "game roster/team roster",
+"espn_id": 4430841,
+"inactive": false
+},
+{
+"player": "Hjalte Froholdt",
+"pos": "C",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "hjalte-froholdt",
+"match": "game roster/team roster",
+"espn_id": 3886633,
+"inactive": false
+},
+{
+"player": "Jon Gaines II",
+"pos": "G",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "jon-gaines-ii",
+"match": "game roster/team roster",
+"espn_id": 4367199,
+"inactive": false
+},
+{
+"player": "Bam Knight",
+"pos": "RB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "bam-knight",
+"match": "game roster/team roster",
+"espn_id": 4427728,
+"inactive": false
+},
+{
+"player": "Eku Leota",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "eku-leota",
+"match": "game roster/team roster",
+"espn_id": 4361272,
+"inactive": false
+},
+{
+"player": "Jeremiyah Love",
+"pos": "RB",
+"injury": "Ankle",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "jeremiyah-love",
+"match": "game roster/team roster",
+"espn_id": 4870808,
+"inactive": false
+},
+{
+"player": "Max Melton",
+"pos": "CB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "max-melton",
+"match": "game roster/team roster",
+"espn_id": 4698113,
+"inactive": false
+},
+{
+"player": "Teagan Quitoriano",
+"pos": "TE",
+"injury": "Hamstring",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "teagan-quitoriano",
+"match": "game roster/team roster",
+"espn_id": 4374045,
+"inactive": true
+},
+{
+"player": "Isaac Seumalo",
+"pos": "G",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "isaac-seumalo",
+"match": "game roster/team roster",
+"espn_id": 2978247,
+"inactive": false
+},
+{
+"player": "Cody Simon",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "cody-simon",
+"match": "game roster/team roster",
+"espn_id": 4429071,
+"inactive": false
+},
+{
+"player": "Josh Sweat",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "josh-sweat",
+"match": "game roster/team roster",
+"espn_id": 3693166,
+"inactive": false
+},
+{
+"player": "Wydett Williams Jr.",
+"pos": "S",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Questionable",
+"nfl_slug": "wydett-williams-jr",
+"match": "game roster/team roster",
+"espn_id": 5099542,
+"inactive": true
+}
+],
+"DAL": [
+{
+"player": "Tyler Booker",
+"pos": "G",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "tyler-booker",
+"match": "game roster/team roster",
+"espn_id": 4685263,
+"inactive": false
+},
+{
+"player": "Caleb Downs",
+"pos": "S",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "caleb-downs",
+"match": "game roster/team roster",
+"espn_id": 4870706,
+"inactive": false
+},
+{
+"player": "Jake Ferguson",
+"pos": "TE",
+"injury": "Knee, Ankle",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "jake-ferguson",
+"match": "game roster/team roster",
+"espn_id": 4242355,
+"inactive": true
+},
+{
+"player": "Broderick Jones",
+"pos": "T",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "broderick-jones",
+"match": "game roster/team roster",
+"espn_id": 4428990,
+"inactive": false
+},
+{
+"player": "Jonathan Mingo",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "jonathan-mingo",
+"match": "game roster/team roster",
+"espn_id": 4426485,
+"inactive": false
+},
+{
+"player": "KaVontae Turpin",
+"pos": "WR",
+"injury": "Toe",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "kavontae-turpin",
+"match": "game roster/team roster",
+"espn_id": 3676833,
+"inactive": false
+},
+{
+"player": "Quinnen Williams",
+"pos": "DT",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "quinnen-williams",
+"match": "game roster/team roster",
+"espn_id": 4040982,
+"inactive": false
+}
+],
+"LAR": [
+{
+"player": "Aaron Donald",
+"pos": "DT",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "aaron-donald",
+"match": "game roster/team roster",
+"espn_id": 16716,
+"inactive": false
+},
+{
+"player": "Myles Garrett",
+"pos": "LB",
+"injury": "Knee",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "myles-garrett",
+"match": "game roster/team roster",
+"espn_id": 3122132,
+"inactive": false
+},
+{
+"player": "Tyler Higbee",
+"pos": "TE",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "tyler-higbee",
+"match": "game roster/team roster",
+"espn_id": 2573401,
+"inactive": false
+},
+{
+"player": "Trent McDuffie",
+"pos": "CB",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "trent-mcduffie",
+"match": "game roster/team roster",
+"espn_id": 4426405,
+"inactive": false
+},
+{
+"player": "Konata Mumpfield",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "konata-mumpfield",
+"match": "game roster/team roster",
+"espn_id": 4710855,
+"inactive": false
+},
+{
+"player": "Omar Speights",
+"pos": "LB",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "omar-speights",
+"match": "game roster/team roster",
+"espn_id": 4428550,
+"inactive": true
+},
+{
+"player": "Matthew Stafford",
+"pos": "QB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "matthew-stafford",
+"match": "game roster/team roster",
+"espn_id": 12483,
+"inactive": false
+},
+{
+"player": "Josh Wallace",
+"pos": "CB",
+"injury": "Hamstring",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "josh-wallace",
+"match": "game roster/team roster",
+"espn_id": 4572371,
+"inactive": true
+},
+{
+"player": "Kyren Williams",
+"pos": "RB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "kyren-williams",
+"match": "game roster/team roster",
+"espn_id": 4430737,
+"inactive": false
+},
+{
+"player": "Byron Young",
+"pos": "LB",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "byron-young-2",
+"match": "game roster/team roster",
+"espn_id": 4875196,
+"inactive": false
+}
+],
+"DEN": [
+{
+"player": "Nate Adkins",
+"pos": "TE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "nate-adkins",
+"match": "game roster/team roster",
+"espn_id": 4383440,
+"inactive": false
+},
+{
+"player": "Zach Allen",
+"pos": "DE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "zach-allen",
+"match": "game roster/team roster",
+"espn_id": 3915282,
+"inactive": false
+},
+{
+"player": "Garett Bolles",
+"pos": "T",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "garett-bolles",
+"match": "game roster/team roster",
+"espn_id": 4035662,
+"inactive": false
+},
+{
+"player": "Jonathon Cooper",
+"pos": "LB",
+"injury": "Ankle",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "jonathon-cooper",
+"match": "game roster/team roster",
+"espn_id": 4040608,
+"inactive": true
+},
+{
+"player": "Talanoa Hufanga",
+"pos": "S",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "talanoa-hufanga",
+"match": "game roster/team roster",
+"espn_id": 4360853,
+"inactive": false
+},
+{
+"player": "Devon Key",
+"pos": "S",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "devon-key",
+"match": "game roster/team roster",
+"espn_id": 4037559,
+"inactive": false
+},
+{
+"player": "Justin Strnad",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "justin-strnad",
+"match": "game roster/team roster",
+"espn_id": 3919548,
+"inactive": false
+},
+{
+"player": "Jaylen Waddle",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "jaylen-waddle",
+"match": "game roster/team roster",
+"espn_id": 4372016,
+"inactive": false
+},
+{
+"player": "Luke Wattenberg",
+"pos": "C",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "luke-wattenberg",
+"match": "game roster/team roster",
+"espn_id": 4039018,
+"inactive": false
+}
+],
+"LV": [
+{
+"player": "Jack Bech",
+"pos": "WR",
+"injury": "Concussion, Neck",
+"practice": "Did Not Participate In Practice",
+"game_status": "Questionable",
+"nfl_slug": "jack-bech",
+"match": "game roster/team roster",
+"espn_id": 4603186,
+"inactive": true
+},
+{
+"player": "Brock Bowers",
+"pos": "TE",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "brock-bowers",
+"match": "game roster/team roster",
+"espn_id": 4432665,
+"inactive": false
+},
+{
+"player": "Spencer Burford",
+"pos": "G",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "spencer-burford",
+"match": "game roster/team roster",
+"espn_id": 4362999,
+"inactive": false
+},
+{
+"player": "Nakobe Dean",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "nakobe-dean",
+"match": "game roster/team roster",
+"espn_id": 4426340,
+"inactive": false
+},
+{
+"player": "Connor Heyward",
+"pos": "FB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "connor-heyward",
+"match": "game roster/team roster",
+"espn_id": 4241961,
+"inactive": false
+},
+{
+"player": "Darrell Luter Jr.",
+"pos": "CB",
+"injury": "Hamstring",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "darrell-luter-jr",
+"match": "game roster/team roster",
+"espn_id": 4685978,
+"inactive": true
+},
+{
+"player": "Jalen Nailor",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "jalen-nailor",
+"match": "game roster/team roster",
+"espn_id": 4382466,
+"inactive": false
+},
+{
+"player": "JJ Pegues",
+"pos": "DT",
+"injury": "Elbow",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "jj-pegues",
+"match": "game roster/team roster",
+"espn_id": 4430896,
+"inactive": true
+},
+{
+"player": "Carter Runyon",
+"pos": "TE",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "carter-runyon-2",
+"match": "game roster/team roster",
+"espn_id": 5155825,
+"inactive": true
+},
+{
+"player": "Quay Walker",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "quay-walker",
+"match": "game roster/team roster",
+"espn_id": 4379416,
+"inactive": false
+},
+{
+"player": "Trey Zuhn III",
+"pos": "C",
+"injury": "Illness",
+"practice": "Did Not Participate In Practice",
+"game_status": "Questionable",
+"nfl_slug": "trey-zuhn-iii",
+"match": "game roster/team roster",
+"espn_id": 4431623,
+"inactive": false
+}
+],
+"DET": [
+{
+"player": "DeAndre Carter",
+"pos": "WR",
+"injury": "Abdomen",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "deandre-carter",
+"match": "game roster/team roster",
+"espn_id": 2580216,
+"inactive": true
+},
+{
+"player": "Devin Cochran",
+"pos": "T",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "devin-cochran",
+"match": "game roster/team roster",
+"espn_id": 4035270,
+"inactive": true
+},
+{
+"player": "Jahmyr Gibbs",
+"pos": "RB",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "jahmyr-gibbs",
+"match": "game roster/team roster",
+"espn_id": 4429795,
+"inactive": false
+},
+{
+"player": "Thomas Harper",
+"pos": "S",
+"injury": "Ankle",
+"practice": "Full Participation in Practice",
+"game_status": "Out",
+"nfl_slug": "thomas-harper",
+"match": "game roster/team roster",
+"espn_id": 4569323,
+"inactive": false
+},
+{
+"player": "Tyler Lacy",
+"pos": "DE",
+"injury": "Shoulder",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "tyler-lacy",
+"match": "game roster/team roster",
+"espn_id": 4361861,
+"inactive": true
+},
+{
+"player": "Giovanni Manu",
+"pos": "T",
+"injury": "Achilles",
+"practice": "Full Participation in Practice",
+"game_status": "Out",
+"nfl_slug": "giovanni-manu",
+"match": "game roster/team roster",
+"espn_id": 5209589,
+"inactive": false
+},
+{
+"player": "Seth McLaughlin",
+"pos": "C",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "seth-mclaughlin",
+"match": "ESPN search (Seth McLaughlin)",
+"espn_id": 4429187,
+"inactive": false
+},
+{
+"player": "Blake Miller",
+"pos": "T",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "blake-miller-3",
+"match": "game roster/team roster",
+"espn_id": 5081450,
+"inactive": true
+},
+{
+"player": "Isiah Pacheco",
+"pos": "RB",
+"injury": "Ankle",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "isiah-pacheco",
+"match": "game roster/team roster",
+"espn_id": 4361529,
+"inactive": true
+},
+{
+"player": "Ennis Rakestraw Jr.",
+"pos": "CB",
+"injury": "Shoulder",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "ennis-rakestraw-jr",
+"match": "game roster/team roster",
+"espn_id": 4566092,
+"inactive": true
+},
+{
+"player": "Sione Vaki",
+"pos": "RB",
+"injury": "Concussion",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "sione-vaki",
+"match": "game roster/team roster",
+"espn_id": 4912274,
+"inactive": true
+}
+],
+"MIN": [
+{
+"player": "Christian Darrisaw",
+"pos": "T",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "christian-darrisaw",
+"match": "game roster/team roster",
+"espn_id": 4361985,
+"inactive": false
+},
+{
+"player": "T.J. Hockenson",
+"pos": "TE",
+"injury": "Chest, Illness",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "t-j-hockenson",
+"match": "game roster/team roster",
+"espn_id": 4036133,
+"inactive": false
+},
+{
+"player": "Justin Jefferson",
+"pos": "WR",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "justin-jefferson",
+"match": "game roster/team roster",
+"espn_id": 4262921,
+"inactive": false
+},
+{
+"player": "Brian O'Neill",
+"pos": "T",
+"injury": "",
+"practice": "Did Not Participate In Practice",
+"game_status": "",
+"nfl_slug": "brian-o-neill",
+"match": "game roster/team roster",
+"espn_id": 3123954,
+"inactive": false
+},
+{
+"player": "Myles Price",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "myles-price",
+"match": "game roster/team roster",
+"espn_id": 4430656,
+"inactive": false
+},
+{
+"player": "Isaiah Rodgers",
+"pos": "CB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "isaiah-rodgers",
+"match": "game roster/team roster",
+"espn_id": 4044540,
+"inactive": false
+},
+{
+"player": "Harrison Smith",
+"pos": "S",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "harrison-smith",
+"match": "game roster/team roster",
+"espn_id": 14945,
+"inactive": false
+},
+{
+"player": "Kyle Van Noy",
+"pos": "LB",
+"injury": "",
+"practice": "Limited Participation in Practice",
+"game_status": "",
+"nfl_slug": "kyle-van-noy",
+"match": "game roster/team roster",
+"espn_id": 16772,
+"inactive": false
+}
+],
+"NE": [
+{
+"player": "Will Campbell",
+"pos": "T",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "will-campbell",
+"match": "game roster/team roster",
+"espn_id": 4685298,
+"inactive": false
+},
+{
+"player": "Tommy DeVito",
+"pos": "QB",
+"injury": "Chest",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "tommy-devito",
+"match": "game roster/team roster",
+"espn_id": 4240391,
+"inactive": false
+},
+{
+"player": "DeMario Douglas",
+"pos": "WR",
+"injury": "Ankle, Hip",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "demario-douglas",
+"match": "game roster/team roster",
+"espn_id": 4427095,
+"inactive": false
+},
+{
+"player": "Cory Durden",
+"pos": "DT",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "cory-durden",
+"match": "game roster/team roster",
+"espn_id": 4240042,
+"inactive": false
+},
+{
+"player": "Reggie Gilliam",
+"pos": "FB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "reggie-gilliam",
+"match": "game roster/team roster",
+"espn_id": 4039505,
+"inactive": false
+},
+{
+"player": "TreVeyon Henderson",
+"pos": "RB",
+"injury": "Illness",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "treveyon-henderson",
+"match": "game roster/team roster",
+"espn_id": 4432710,
+"inactive": false
+},
+{
+"player": "Caleb Lomu",
+"pos": "T",
+"injury": "Knee",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "caleb-lomu",
+"match": "game roster/team roster",
+"espn_id": 4921438,
+"inactive": false
+},
+{
+"player": "Drake Maye",
+"pos": "QB",
+"injury": "Fibula",
+"practice": "Did Not Participate In Practice",
+"game_status": "Out",
+"nfl_slug": "drake-maye",
+"match": "game roster/team roster",
+"espn_id": 4431452,
+"inactive": true
+},
+{
+"player": "Morgan Moses",
+"pos": "T",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "morgan-moses",
+"match": "game roster/team roster",
+"espn_id": 16771,
+"inactive": false
+},
+{
+"player": "Darius Muasau",
+"pos": "LB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "darius-muasau",
+"match": "game roster/team roster",
+"espn_id": 4428072,
+"inactive": false
+},
+{
+"player": "Matt Pryor",
+"pos": "G",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "matt-pryor",
+"match": "game roster/team roster",
+"espn_id": 3055886,
+"inactive": false
+},
+{
+"player": "Rhamondre Stevenson",
+"pos": "RB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "rhamondre-stevenson",
+"match": "game roster/team roster",
+"espn_id": 4569173,
+"inactive": false
+},
+{
+"player": "Charles Woods",
+"pos": "CB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "charles-woods",
+"match": "game roster/team roster",
+"espn_id": 4368113,
+"inactive": false
+}
+],
+"KC": [
+{
+"player": "Jeffrey Bassa",
+"pos": "LB",
+"injury": "Ankle, Shoulder",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "jeffrey-bassa",
+"match": "game roster/team roster",
+"espn_id": 4602389,
+"inactive": false
+},
+{
+"player": "Josh Downs",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "josh-downs",
+"match": "game roster/team roster",
+"espn_id": 4688813,
+"inactive": false
+},
+{
+"player": "Bryson Eason",
+"pos": "DT",
+"injury": "Illness",
+"practice": "Did Not Participate In Practice",
+"game_status": "Questionable",
+"nfl_slug": "bryson-eason",
+"match": "game roster/team roster",
+"espn_id": 4431561,
+"inactive": true
+},
+{
+"player": "Joshua Ezeudu",
+"pos": "G",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "joshua-ezeudu",
+"match": "game roster/team roster",
+"espn_id": 4373280,
+"inactive": false
+},
+{
+"player": "Creed Humphrey",
+"pos": "C",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "creed-humphrey",
+"match": "game roster/team roster",
+"espn_id": 4241385,
+"inactive": false
+},
+{
+"player": "Patrick Mahomes",
+"pos": "QB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "patrick-mahomes",
+"match": "game roster/team roster",
+"espn_id": 3139477,
+"inactive": false
+},
+{
+"player": "Jaylon Moore",
+"pos": "T",
+"injury": "Ankle",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "jaylon-moore-2",
+"match": "game roster/team roster",
+"espn_id": 4043041,
+"inactive": true
+},
+{
+"player": "Omarr Norman-Lott",
+"pos": "DT",
+"injury": "Knee",
+"practice": "Limited Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "omarr-norman-lott",
+"match": "game roster/team roster",
+"espn_id": 4591008,
+"inactive": true
+},
+{
+"player": "Jaydn Ott",
+"pos": "RB",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "jaydn-ott",
+"match": "game roster/team roster",
+"espn_id": 4685489,
+"inactive": false
+},
+{
+"player": "Rashee Rice",
+"pos": "WR",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "rashee-rice",
+"match": "game roster/team roster",
+"espn_id": 4428331,
+"inactive": false
+},
+{
+"player": "Trey Smith",
+"pos": "G",
+"injury": "",
+"practice": "Full Participation in Practice",
+"game_status": "",
+"nfl_slug": "trey-smith",
+"match": "game roster/team roster",
+"espn_id": 4242459,
+"inactive": false
+},
+{
+"player": "L'Jarius Sneed",
+"pos": "CB",
+"injury": "Knee",
+"practice": "Full Participation in Practice",
+"game_status": "Questionable",
+"nfl_slug": "l-jarius-sneed",
+"match": "game roster/team roster",
+"espn_id": 4040432,
+"inactive": false
+}
+]
+},
+"inactives": {
+"LAC": {
+"game_id": "401873124",
+"roster_size": 62,
+"did_not_play": [
+{
+"espn_id": 3886812,
+"name": "Jake Browning",
+"pos": "QB"
+},
+{
+"espn_id": 4241597,
+"name": "Daiyan Henley",
+"pos": "LB"
+},
+{
+"espn_id": 4427695,
+"name": "Kyu Blu Kelly",
+"pos": "CB"
+},
+{
+"espn_id": 4429020,
+"name": "DJ Uiagalelei",
+"pos": "QB"
+},
+{
+"espn_id": 4430968,
+"name": "Kimani Vidal",
+"pos": "RB"
+},
+{
+"espn_id": 4574105,
+"name": "Isas Waxter",
+"pos": "CB"
+},
+{
+"espn_id": 4686612,
+"name": "Tre' Harris",
+"pos": "WR"
+},
+{
+"espn_id": 4691889,
+"name": "Greg Desrosiers Jr.",
+"pos": "RB"
+},
+{
+"espn_id": 5082312,
+"name": "Jacob Spomer",
+"pos": "C"
+},
+{
+"espn_id": 5082660,
+"name": "Alex Harkey",
+"pos": "G"
+}
+]
+},
+"SF": {
+"game_id": "401873124",
+"roster_size": 57,
+"did_not_play": [
+{
+"espn_id": 16731,
+"name": "Brandin Cooks",
+"pos": "WR"
+},
+{
+"espn_id": 4039029,
+"name": "Khalid Kareem",
+"pos": "DE"
+},
+{
+"espn_id": 4242488,
+"name": "Deommodore Lenoir",
+"pos": "CB"
+},
+{
+"espn_id": 4430431,
+"name": "Kurtis Rourke",
+"pos": "QB"
+},
+{
+"espn_id": 4575665,
+"name": "Jacob Cowing",
+"pos": "WR"
+},
+{
+"espn_id": 4691556,
+"name": "Enrique Cruz Jr.",
+"pos": "OT"
+}
+]
+},
+"PHI": {
+"game_id": "401873125",
+"roster_size": 56,
+"did_not_play": [
+{
+"espn_id": 15797,
+"name": "Lane Johnson",
+"pos": "OT"
+},
+{
+"espn_id": 3121023,
+"name": "Dallas Goedert",
+"pos": "TE"
+},
+{
+"espn_id": 4245185,
+"name": "Riq Woolen",
+"pos": "CB"
+},
+{
+"espn_id": 4428992,
+"name": "Kelee Ringo",
+"pos": "CB"
+},
+{
+"espn_id": 4696203,
+"name": "Ajani Cornelius",
+"pos": "OT"
+},
+{
+"espn_id": 4715355,
+"name": "Darius Cooper",
+"pos": "WR"
+},
+{
+"espn_id": 4879250,
+"name": "Cole Payton",
+"pos": "QB"
+}
+]
+},
+"SEA": {
+"game_id": "401873125",
+"roster_size": 56,
+"did_not_play": [
+{
+"espn_id": 16802,
+"name": "DeMarcus Lawrence",
+"pos": "LB"
+},
+{
+"espn_id": 2576789,
+"name": "Bobby Hart",
+"pos": "OT"
+},
+{
+"espn_id": 3059989,
+"name": "Nick Mullens",
+"pos": "QB"
+},
+{
+"espn_id": 4247808,
+"name": "Ty Okada",
+"pos": "S"
+},
+{
+"espn_id": 4427843,
+"name": "Chase Lundt",
+"pos": "OT"
+},
+{
+"espn_id": 4432734,
+"name": "Jalen Milroe",
+"pos": "QB"
+},
+{
+"espn_id": 4567222,
+"name": "Nehemiah Pritchett",
+"pos": "CB"
+},
+{
+"espn_id": 4609203,
+"name": "Deven Eastern",
+"pos": "DT"
+}
+]
+},
+"BUF": {
+"game_id": "401873126",
+"roster_size": 55,
+"did_not_play": [
+{
+"espn_id": 3115293,
+"name": "Kyle Allen",
+"pos": "QB"
+},
+{
+"espn_id": 4362506,
+"name": "Greg Rousseau",
+"pos": "LB"
+},
+{
+"espn_id": 4683153,
+"name": "Skyler Bell",
+"pos": "WR"
+},
+{
+"espn_id": 4684527,
+"name": "T.J. Sanders",
+"pos": "DT"
+},
+{
+"espn_id": 4688552,
+"name": "Keleki Latu",
+"pos": "TE"
+},
+{
+"espn_id": 4869533,
+"name": "Jude Bowry",
+"pos": "OT"
+},
+{
+"espn_id": 5076951,
+"name": "Jalon Kilgore",
+"pos": "S"
+}
+]
+},
+"CHI": {
+"game_id": "401873126",
+"roster_size": 58,
+"did_not_play": [
+{
+"espn_id": 15168,
+"name": "Case Keenum",
+"pos": "QB"
+},
+{
+"espn_id": 3916577,
+"name": "Cam Lewis",
+"pos": "CB"
+},
+{
+"espn_id": 4243315,
+"name": "Salvon Ahmed",
+"pos": "RB"
+},
+{
+"espn_id": 4361093,
+"name": "Kyler Gordon",
+"pos": "CB"
+},
+{
+"espn_id": 4429067,
+"name": "Clark Phillips III",
+"pos": "CB"
+},
+{
+"espn_id": 4434153,
+"name": "Tyson Bagent",
+"pos": "QB"
+},
+{
+"espn_id": 4683553,
+"name": "Austin Booker",
+"pos": "DE"
+},
+{
+"espn_id": 4723086,
+"name": "Colston Loveland",
+"pos": "TE"
+},
+{
+"espn_id": 4875381,
+"name": "Jordan van den Berg",
+"pos": "DT"
+}
+]
+},
+"GB": {
+"game_id": "401873133",
+"roster_size": 54,
+"did_not_play": [
+{
+"espn_id": 4242390,
+"name": "Aaron Banks",
+"pos": "G"
+},
+{
+"espn_id": 4360887,
+"name": "Donovan Jennings",
+"pos": "G"
+},
+{
+"espn_id": 4429023,
+"name": "MarShawn Lloyd",
+"pos": "RB"
+},
+{
+"espn_id": 4569661,
+"name": "Jager Burton",
+"pos": "C"
+},
+{
+"espn_id": 4683308,
+"name": "Tanner Arkin",
+"pos": "TE"
+},
+{
+"espn_id": 5076652,
+"name": "Brandon Cisse",
+"pos": "CB"
+}
+]
+},
+"MIA": {
+"game_id": "401873133",
+"roster_size": 53,
+"did_not_play": [
+{
+"espn_id": 4362135,
+"name": "Christian Haynes",
+"pos": "G"
+},
+{
+"espn_id": 4429435,
+"name": "Brady Cook",
+"pos": "QB"
+},
+{
+"espn_id": 4431664,
+"name": "Dante Trader Jr.",
+"pos": "S"
+},
+{
+"espn_id": 4711533,
+"name": "Ollie Gordon II",
+"pos": "RB"
+},
+{
+"espn_id": 4875079,
+"name": "Marcellas Dial Jr.",
+"pos": "CB"
+}
+]
+},
+"TEN": {
+"game_id": "401873131",
+"roster_size": 57,
+"did_not_play": [
+{
+"espn_id": 3039707,
+"name": "Mitchell Trubisky",
+"pos": "QB"
+},
+{
+"espn_id": 4367828,
+"name": "Truman Jones",
+"pos": "DE"
+},
+{
+"espn_id": 4369835,
+"name": "Alontae Taylor",
+"pos": "CB"
+},
+{
+"espn_id": 4426698,
+"name": "Tatum Bethune",
+"pos": "LB"
+},
+{
+"espn_id": 4429007,
+"name": "DeMonte Capehart",
+"pos": "DT"
+},
+{
+"espn_id": 4431426,
+"name": "Corey Thornton",
+"pos": "CB"
+},
+{
+"espn_id": 4710661,
+"name": "Chandler Zavala",
+"pos": "G"
+}
+]
+},
+"IND": {
+"game_id": "401873131",
+"roster_size": 56,
+"did_not_play": [
+{
+"espn_id": 3843843,
+"name": "Arden Key",
+"pos": "DE"
+},
+{
+"espn_id": 4039034,
+"name": "Shane Buechele",
+"pos": "QB"
+},
+{
+"espn_id": 4570577,
+"name": "Wanya Morris",
+"pos": "OT"
+},
+{
+"espn_id": 4683423,
+"name": "Riley Leonard",
+"pos": "QB"
+},
+{
+"espn_id": 4685970,
+"name": "Kenneth Harris",
+"pos": "CB"
+},
+{
+"espn_id": 4692033,
+"name": "Tim Smith",
+"pos": "DT"
+},
+{
+"espn_id": 4696488,
+"name": "Easton Kilty",
+"pos": "G"
+},
+{
+"espn_id": 4722908,
+"name": "Drew Ogletree",
+"pos": "TE"
+},
+{
+"espn_id": 4874509,
+"name": "DJ Giddens",
+"pos": "RB"
+}
+]
+},
+"NYG": {
+"game_id": "401873130",
+"roster_size": 59,
+"did_not_play": [
+{
+"espn_id": 13976,
+"name": "Von Miller",
+"pos": "LB"
+},
+{
+"espn_id": 4040655,
+"name": "Darnell Mooney",
+"pos": "WR"
+},
+{
+"espn_id": 4334405,
+"name": "Tavierre Thomas",
+"pos": "S"
+},
+{
+"espn_id": 4870914,
+"name": "Francis Mauigoa",
+"pos": "OT"
+},
+{
+"espn_id": 5082353,
+"name": "J.C. Davis",
+"pos": "OT"
+},
+{
+"espn_id": 5082424,
+"name": "Dominic Zvada",
+"pos": "PK"
+}
+]
+},
+"CLE": {
+"game_id": "401873130",
+"roster_size": 57,
+"did_not_play": [
+{
+"espn_id": 4427238,
+"name": "Dillon Gabriel",
+"pos": "QB"
+},
+{
+"espn_id": 4431325,
+"name": "Taylen Green",
+"pos": "QB"
+},
+{
+"espn_id": 4600415,
+"name": "Mike Hall Jr.",
+"pos": "DT"
+},
+{
+"espn_id": 4685702,
+"name": "Quinshon Judkins",
+"pos": "RB"
+},
+{
+"espn_id": 4698598,
+"name": "Toriano Pride Jr.",
+"pos": "CB"
+},
+{
+"espn_id": 4808839,
+"name": "Isaiah Bond",
+"pos": "WR"
+},
+{
+"espn_id": 4816090,
+"name": "Parker Brailsford",
+"pos": "C"
+},
+{
+"espn_id": 5150249,
+"name": "Justin Jefferson",
+"pos": "LB"
+}
+]
+},
+"PIT": {
+"game_id": "401873128",
+"roster_size": 56,
+"did_not_play": [
+{
+"espn_id": 17372,
+"name": "Chris Boswell",
+"pos": "PK"
+},
+{
+"espn_id": 3932886,
+"name": "Sean Murphy-Bunting",
+"pos": "CB"
+},
+{
+"espn_id": 4240759,
+"name": "Esezi Otomewo",
+"pos": "DT"
+},
+{
+"espn_id": 4429955,
+"name": "Will Howard",
+"pos": "QB"
+},
+{
+"espn_id": 4431590,
+"name": "Jack Sawyer",
+"pos": "LB"
+},
+{
+"espn_id": 4714771,
+"name": "Drew Allar",
+"pos": "QB"
+},
+{
+"espn_id": 5081338,
+"name": "Kaden Wetjen",
+"pos": "WR"
+},
+{
+"espn_id": 5081508,
+"name": "Eli Heidenreich",
+"pos": "RB"
+}
+]
+},
+"BAL": {
+"game_id": "401873128",
+"roster_size": 59,
+"did_not_play": [
+{
+"espn_id": 15846,
+"name": "John Jenkins",
+"pos": "DT"
+},
+{
+"espn_id": 2969961,
+"name": "Rayshawn Jenkins",
+"pos": "S"
+},
+{
+"espn_id": 3701582,
+"name": "Chuma Edoga",
+"pos": "OT"
+},
+{
+"espn_id": 4429582,
+"name": "Joe Fagnano",
+"pos": "QB"
+},
+{
+"espn_id": 4565311,
+"name": "Aeneas Peebles",
+"pos": "DT"
+},
+{
+"espn_id": 4601278,
+"name": "Nate Wiggins",
+"pos": "CB"
+},
+{
+"espn_id": 4685526,
+"name": "Adam Randall",
+"pos": "RB"
+},
+{
+"espn_id": 4685736,
+"name": "Emery Jones Jr.",
+"pos": "OT"
+},
+{
+"espn_id": 4694334,
+"name": "Keyon Martin",
+"pos": "CB"
+}
+]
+},
+"TB": {
+"game_id": "401873134",
+"roster_size": 54,
+"did_not_play": [
+{
+"espn_id": 3120590,
+"name": "Easton Stick",
+"pos": "QB"
+},
+{
+"espn_id": 3915777,
+"name": "Justin Skule",
+"pos": "OT"
+},
+{
+"espn_id": 4034790,
+"name": "Antoine Winfield Jr.",
+"pos": "S"
+},
+{
+"espn_id": 4566165,
+"name": "JJ Roberts",
+"pos": "S"
+},
+{
+"espn_id": 4596448,
+"name": "Bucky Irving",
+"pos": "RB"
+},
+{
+"espn_id": 4596472,
+"name": "Jalon Daniels",
+"pos": "QB"
+},
+{
+"espn_id": 4690795,
+"name": "Elijah Roberts",
+"pos": "DE"
+}
+]
+},
+"NO": {
+"game_id": "401873134",
+"roster_size": 57,
+"did_not_play": [
+{
+"espn_id": 4076951,
+"name": "Nathan Shepherd",
+"pos": "DT"
+},
+{
+"espn_id": 4241993,
+"name": "Pete Werner",
+"pos": "LB"
+},
+{
+"espn_id": 4360689,
+"name": "Tyler Shough",
+"pos": "QB"
+},
+{
+"espn_id": 4361259,
+"name": "Zach Wilson",
+"pos": "QB"
+},
+{
+"espn_id": 4429568,
+"name": "Martin Emerson Jr.",
+"pos": "CB"
+},
+{
+"espn_id": 4430379,
+"name": "Asim Richards",
+"pos": "OT"
+},
+{
+"espn_id": 4698597,
+"name": "Barion Brown",
+"pos": "WR"
+},
+{
+"espn_id": 4879276,
+"name": "Bryce Lance",
+"pos": "WR"
+}
+]
+},
+"WSH": {
+"game_id": "401873127",
+"roster_size": 57,
+"did_not_play": [
+{
+"espn_id": 2971586,
+"name": "Fabian Moreau",
+"pos": "CB"
+},
+{
+"espn_id": 3929865,
+"name": "Charles Omenihu",
+"pos": "DE"
+},
+{
+"espn_id": 4432722,
+"name": "Athan Kaliakmanis",
+"pos": "QB"
+},
+{
+"espn_id": 4605488,
+"name": "Tanoa Togiai",
+"pos": "G"
+},
+{
+"espn_id": 4683463,
+"name": "Matt Gulbin",
+"pos": "C"
+},
+{
+"espn_id": 5151317,
+"name": "Robert Henry Jr.",
+"pos": "RB"
+},
+{
+"espn_id": 5153070,
+"name": "Esa Pole",
+"pos": "OT"
+}
+]
+},
+"ATL": {
+"game_id": "401873127",
+"roster_size": 58,
+"did_not_play": [
+{
+"espn_id": 3917792,
+"name": "Daniel Jones",
+"pos": "QB"
+},
+{
+"espn_id": 3917914,
+"name": "Olamide Zaccheaus",
+"pos": "WR"
+},
+{
+"espn_id": 4431194,
+"name": "Billy Bowman Jr.",
+"pos": "CB"
+},
+{
+"espn_id": 4575860,
+"name": "Robert Longerbeam",
+"pos": "CB"
+},
+{
+"espn_id": 4685477,
+"name": "Jam Miller",
+"pos": "RB"
+},
+{
+"espn_id": 4685590,
+"name": "Cameron Williams",
+"pos": "OT"
+},
+{
+"espn_id": 5344782,
+"name": "Jack Strand",
+"pos": "QB"
+}
+]
+},
+"CAR": {
+"game_id": "401873129",
+"roster_size": 57,
+"did_not_play": [
+{
+"espn_id": 2576925,
+"name": "Darren Waller",
+"pos": "TE"
+},
+{
+"espn_id": 4036063,
+"name": "Patrick Jones II",
+"pos": "LB"
+},
+{
+"espn_id": 4243256,
+"name": "Devin Lloyd",
+"pos": "LB"
+},
+{
+"espn_id": 4428993,
+"name": "Haynes King",
+"pos": "QB"
+},
+{
+"espn_id": 4431077,
+"name": "TeRah Edwards",
+"pos": "DT"
+},
+{
+"espn_id": 4874515,
+"name": "Sam Hecht",
+"pos": "C"
+}
+]
+},
+"CIN": {
+"game_id": "401873129",
+"roster_size": 55,
+"did_not_play": [
+{
+"espn_id": 3125356,
+"name": "Jalen Davis",
+"pos": "CB"
+},
+{
+"espn_id": 4689117,
+"name": "Brian Parker II",
+"pos": "OT"
+},
+{
+"espn_id": 4690070,
+"name": "Mitchell Tinsley",
+"pos": "WR"
+},
+{
+"espn_id": 4879478,
+"name": "Jacob Bayer",
+"pos": "C"
+},
+{
+"espn_id": 5081542,
+"name": "Landon Robinson",
+"pos": "DT"
+}
+]
+},
+"HOU": {
+"game_id": "401873132",
+"roster_size": 58,
+"did_not_play": [
+{
+"espn_id": 3045474,
+"name": "Wyatt Teller",
+"pos": "G"
+},
+{
+"espn_id": 4033812,
+"name": "Jake Hansen",
+"pos": "LB"
+},
+{
+"espn_id": 4242227,
+"name": "Ed Ingram",
+"pos": "G"
+},
+{
+"espn_id": 4242546,
+"name": "Davis Mills",
+"pos": "QB"
+},
+{
+"espn_id": 4360189,
+"name": "Logan Hall",
+"pos": "DE"
+},
+{
+"espn_id": 4429022,
+"name": "Kayshon Boutte",
+"pos": "WR"
+},
+{
+"espn_id": 4695705,
+"name": "Marlin Klein",
+"pos": "TE"
+}
+]
+},
+"JAX": {
+"game_id": "401873132",
+"roster_size": 59,
+"did_not_play": [
+{
+"espn_id": 4360310,
+"name": "Trevor Lawrence",
+"pos": "QB"
+},
+{
+"espn_id": 4360502,
+"name": "Kaevon Merriweather",
+"pos": "S"
+},
+{
+"espn_id": 4362260,
+"name": "Carter Bradley",
+"pos": "QB"
+},
+{
+"espn_id": 4576129,
+"name": "Jalen McLeod",
+"pos": "LB"
+},
+{
+"espn_id": 4612298,
+"name": "Albert Regis",
+"pos": "DT"
+},
+{
+"espn_id": 4836472,
+"name": "Bryan Thomas Jr.",
+"pos": "DE"
+},
+{
+"espn_id": 4912185,
+"name": "Jalen Huskey",
+"pos": "S"
+},
+{
+"espn_id": 5085024,
+"name": "CJ Williams",
+"pos": "WR"
+}
+]
+},
+"ARI": {
+"game_id": "401873135",
+"roster_size": 57,
+"did_not_play": [
+{
+"espn_id": 11394,
+"name": "Josh Johnson",
+"pos": "QB"
+},
+{
+"espn_id": 4374045,
+"name": "Teagan Quitoriano",
+"pos": "TE"
+},
+{
+"espn_id": 4427401,
+"name": "Jared Harrison-Hunte",
+"pos": "DE"
+},
+{
+"espn_id": 4431214,
+"name": "Hayden Conner",
+"pos": "G"
+},
+{
+"espn_id": 4613029,
+"name": "Riley Wilson",
+"pos": "LB"
+},
+{
+"espn_id": 5099542,
+"name": "Wydett Williams Jr.",
+"pos": "S"
+},
+{
+"espn_id": 5151948,
+"name": "Joey Aguilar",
+"pos": "QB"
+}
+]
+},
+"NYJ": {
+"game_id": "401873135",
+"roster_size": 57,
+"did_not_play": [
+{
+"espn_id": 3134353,
+"name": "Tim Patrick",
+"pos": "WR"
+},
+{
+"espn_id": 4039485,
+"name": "Jack Heflin",
+"pos": "DT"
+},
+{
+"espn_id": 4241410,
+"name": "Jelani Woods",
+"pos": "TE"
+},
+{
+"espn_id": 4683815,
+"name": "Trevin Wallace",
+"pos": "LB"
+},
+{
+"espn_id": 4700756,
+"name": "Jaden Keller",
+"pos": "LB"
+}
+]
+},
+"LV": {
+"game_id": "401873137",
+"roster_size": 58,
+"did_not_play": [
+{
+"espn_id": 4430896,
+"name": "JJ Pegues",
+"pos": "DT"
+},
+{
+"espn_id": 4432775,
+"name": "Dont'e Thornton Jr.",
+"pos": "WR"
+},
+{
+"espn_id": 4603186,
+"name": "Jack Bech",
+"pos": "WR"
+},
+{
+"espn_id": 4682488,
+"name": "Dalton Johnson",
+"pos": "S"
+},
+{
+"espn_id": 4685978,
+"name": "Darrell Luter Jr.",
+"pos": "CB"
+},
+{
+"espn_id": 5155825,
+"name": "Carter Runyon",
+"pos": "TE"
+}
+]
+},
+"DEN": {
+"game_id": "401873137",
+"roster_size": 58,
+"did_not_play": [
+{
+"espn_id": 4039007,
+"name": "Taylor Rapp",
+"pos": "S"
+},
+{
+"espn_id": 4039057,
+"name": "Lil'Jordan Humphrey",
+"pos": "WR"
+},
+{
+"espn_id": 4040608,
+"name": "Jonathon Cooper",
+"pos": "LB"
+},
+{
+"espn_id": 4241820,
+"name": "Sam Ehlinger",
+"pos": "QB"
+},
+{
+"espn_id": 4868598,
+"name": "Kage Casey",
+"pos": "OT"
+},
+{
+"espn_id": 5159802,
+"name": "Dallen Bentley",
+"pos": "TE"
+}
+]
+},
+"LAR": {
+"game_id": "401873136",
+"roster_size": 55,
+"did_not_play": [
+{
+"espn_id": 4240123,
+"name": "Larrell Murchison",
+"pos": "DE"
+},
+{
+"espn_id": 4259553,
+"name": "Stetson Bennett IV",
+"pos": "QB"
+},
+{
+"espn_id": 4362294,
+"name": "Desjuan Johnson",
+"pos": "DE"
+},
+{
+"espn_id": 4428550,
+"name": "Omar Speights",
+"pos": "LB"
+},
+{
+"espn_id": 4431342,
+"name": "Brennan Presley",
+"pos": "WR"
+},
+{
+"espn_id": 4572371,
+"name": "Josh Wallace",
+"pos": "CB"
+},
+{
+"espn_id": 4575003,
+"name": "Keagen Trost",
+"pos": "OT"
+},
+{
+"espn_id": 4685522,
+"name": "Ty Simpson",
+"pos": "QB"
+},
+{
+"espn_id": 5082391,
+"name": "Maximus Pulley",
+"pos": "S"
+}
+]
+},
+"DAL": {
+"game_id": "401873136",
+"roster_size": 56,
+"did_not_play": [
+{
+"espn_id": 3920591,
+"name": "Nick Leverett",
+"pos": "G"
+},
+{
+"espn_id": 4242355,
+"name": "Jake Ferguson",
+"pos": "TE"
+},
+{
+"espn_id": 4362066,
+"name": "Elijah Klein",
+"pos": "G"
+},
+{
+"espn_id": 4426875,
+"name": "Sam Howell",
+"pos": "QB"
+},
+{
+"espn_id": 4429249,
+"name": "Justin Barron",
+"pos": "LB"
+},
+{
+"espn_id": 4595352,
+"name": "Alijah Clark",
+"pos": "S"
+},
+{
+"espn_id": 4685110,
+"name": "Anthony Smith",
+"pos": "WR"
+},
+{
+"espn_id": 4808759,
+"name": "Camden Brown",
+"pos": "WR"
+}
+]
+},
+"MIN": {
+"game_id": "401873138",
+"roster_size": 57,
+"did_not_play": [
+{
+"espn_id": 2573079,
+"name": "Carson Wentz",
+"pos": "QB"
+},
+{
+"espn_id": 3917315,
+"name": "Kyler Murray",
+"pos": "QB"
+},
+{
+"espn_id": 4258198,
+"name": "Josh Ross",
+"pos": "LB"
+},
+{
+"espn_id": 4360637,
+"name": "Jeshaun Jones",
+"pos": "WR"
+},
+{
+"espn_id": 4361508,
+"name": "Keshawn Banks",
+"pos": "DE"
+},
+{
+"espn_id": 4573398,
+"name": "Max Brosmer",
+"pos": "QB"
+},
+{
+"espn_id": 4710865,
+"name": "Jakobe Thomas",
+"pos": "S"
+}
+]
+},
+"DET": {
+"game_id": "401873138",
+"roster_size": 57,
+"did_not_play": [
+{
+"espn_id": 2580216,
+"name": "DeAndre Carter",
+"pos": "WR"
+},
+{
+"espn_id": 3044720,
+"name": "Joshua Dobbs",
+"pos": "QB"
+},
+{
+"espn_id": 4035270,
+"name": "Devin Cochran",
+"pos": "OT"
+},
+{
+"espn_id": 4046165,
+"name": "Jimmy Morrissey",
+"pos": "C"
+},
+{
+"espn_id": 4361529,
+"name": "Isiah Pacheco",
+"pos": "RB"
+},
+{
+"espn_id": 4361861,
+"name": "Tyler Lacy",
+"pos": "DT"
+},
+{
+"espn_id": 4566092,
+"name": "Ennis Rakestraw Jr.",
+"pos": "CB"
+},
+{
+"espn_id": 4912274,
+"name": "Sione Vaki",
+"pos": "RB"
+},
+{
+"espn_id": 5081450,
+"name": "Blake Miller",
+"pos": "OT"
+}
+]
+},
+"KC": {
+"game_id": "401873139",
+"roster_size": 56,
+"did_not_play": [
+{
+"espn_id": 3055899,
+"name": "Harrison Butker",
+"pos": "PK"
+},
+{
+"espn_id": 3915106,
+"name": "Fred Johnson",
+"pos": "OT"
+},
+{
+"espn_id": 4043041,
+"name": "Jaylon Moore",
+"pos": "OT"
+},
+{
+"espn_id": 4362887,
+"name": "Justin Fields",
+"pos": "QB"
+},
+{
+"espn_id": 4431561,
+"name": "Bryson Eason",
+"pos": "DT"
+},
+{
+"espn_id": 4567747,
+"name": "Garrett Nussmeier",
+"pos": "QB"
+},
+{
+"espn_id": 4591008,
+"name": "Omarr Norman-Lott",
+"pos": "DT"
+},
+{
+"espn_id": 4602984,
+"name": "Diego Pounds",
+"pos": "OT"
+}
+]
+},
+"NE": {
+"game_id": "401873139",
+"roster_size": 55,
+"did_not_play": [
+{
+"espn_id": 4431452,
+"name": "Drake Maye",
+"pos": "QB"
+},
+{
+"espn_id": 4431465,
+"name": "Behren Morton",
+"pos": "QB"
+},
+{
+"espn_id": 4431526,
+"name": "Dametrious Crownover",
+"pos": "OT"
+},
+{
+"espn_id": 4606666,
+"name": "Karon Prunty",
+"pos": "CB"
+},
+{
+"espn_id": 4688779,
+"name": "Channing Canada",
+"pos": "CB"
+}
+]
+}
+},
+"unmatched": [
+"SEA Irvin Charles (no status)"
+],
+"checks": {
+"teams_reporting": 32,
+"teams_playing": 32,
+"out_players": 65,
+"failures": [],
+"warnings": [
+"CHI Ozzy Trapilo: official report Out; ESPN game roster doesn't flag did-not-play (official report kept)",
+"DET Thomas Harper: official report Out; ESPN game roster doesn't flag did-not-play (official report kept)",
+"NE Caleb Lomu: official report Out; ESPN game roster doesn't flag did-not-play (official report kept)"
+]
+},
+"createdAt": "2026-12-22T10:16Z",
+"sha256": "d5a9f44214020232a48a7031912c952b9f39b5a4c0d6ebaf00c50b9b2313ba1d"
+}

@@ -2454,6 +2454,17 @@
 "winner": "DET",
 "loser": "MIN",
 "tie": false
+},
+"401873139": {
+"week": 15,
+"date": "2026-12-22T01:15Z",
+"home": "KC",
+"away": "NE",
+"homeScore": 20,
+"awayScore": 23,
+"winner": "NE",
+"loser": "KC",
+"tie": false
 }
 }
 }
