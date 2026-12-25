@@ -2465,6 +2465,17 @@
 "winner": "NE",
 "loser": "KC",
 "tie": false
+},
+"401873140": {
+"week": 16,
+"date": "2026-12-25T01:15Z",
+"home": "PHI",
+"away": "HOU",
+"homeScore": 13,
+"awayScore": 17,
+"winner": "HOU",
+"loser": "PHI",
+"tie": false
 }
 }
 }
