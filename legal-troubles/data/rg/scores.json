@@ -2476,6 +2476,17 @@
 "winner": "HOU",
 "loser": "PHI",
 "tie": false
+},
+"401873141": {
+"week": 16,
+"date": "2026-12-25T18:00Z",
+"home": "CHI",
+"away": "GB",
+"homeScore": 21,
+"awayScore": 19,
+"winner": "CHI",
+"loser": "GB",
+"tie": false
 }
 }
 }
