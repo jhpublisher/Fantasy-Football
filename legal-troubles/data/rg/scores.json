@@ -2498,6 +2498,17 @@
 "winner": "BUF",
 "loser": "DEN",
 "tie": false
+},
+"401873143": {
+"week": 16,
+"date": "2026-12-26T01:15Z",
+"home": "SEA",
+"away": "LAR",
+"homeScore": 20,
+"awayScore": 13,
+"winner": "SEA",
+"loser": "LAR",
+"tie": false
 }
 }
 }
