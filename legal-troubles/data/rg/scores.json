@@ -2520,6 +2520,17 @@
 "winner": "CIN",
 "loser": "IND",
 "tie": false
+},
+"401873147": {
+"week": 16,
+"date": "2026-12-27T01:00Z",
+"home": "MIN",
+"away": "WSH",
+"homeScore": 10,
+"awayScore": 17,
+"winner": "WSH",
+"loser": "MIN",
+"tie": false
 }
 }
 }
