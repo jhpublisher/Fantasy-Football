@@ -2509,6 +2509,17 @@
 "winner": "SEA",
 "loser": "LAR",
 "tie": false
+},
+"401873145": {
+"week": 16,
+"date": "2026-12-26T21:30Z",
+"home": "IND",
+"away": "CIN",
+"homeScore": 23,
+"awayScore": 41,
+"winner": "CIN",
+"loser": "IND",
+"tie": false
 }
 }
 }
