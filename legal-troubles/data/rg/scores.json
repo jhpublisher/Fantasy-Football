@@ -2597,6 +2597,28 @@
 "winner": "NYJ",
 "loser": "NE",
 "tie": false
+},
+"401873152": {
+"week": 16,
+"date": "2026-12-27T21:05Z",
+"home": "LV",
+"away": "TEN",
+"homeScore": 16,
+"awayScore": 10,
+"winner": "LV",
+"loser": "TEN",
+"tie": false
+},
+"401873153": {
+"week": 16,
+"date": "2026-12-27T21:25Z",
+"home": "KC",
+"away": "SF",
+"homeScore": 20,
+"awayScore": 9,
+"winner": "KC",
+"loser": "SF",
+"tie": false
 }
 }
 }
