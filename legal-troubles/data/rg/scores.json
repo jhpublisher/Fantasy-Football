@@ -2619,6 +2619,17 @@
 "winner": "KC",
 "loser": "SF",
 "tie": false
+},
+"401873154": {
+"week": 16,
+"date": "2026-12-28T01:20Z",
+"home": "DAL",
+"away": "JAX",
+"homeScore": 24,
+"awayScore": 30,
+"winner": "JAX",
+"loser": "DAL",
+"tie": false
 }
 }
 }
