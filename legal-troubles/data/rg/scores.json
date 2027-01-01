@@ -2641,6 +2641,17 @@
 "winner": "DET",
 "loser": "NYG",
 "tie": false
+},
+"401873156": {
+"week": 17,
+"date": "2027-01-01T01:15Z",
+"home": "CIN",
+"away": "BAL",
+"homeScore": 37,
+"awayScore": 30,
+"winner": "CIN",
+"loser": "BAL",
+"tie": false
 }
 }
 }
