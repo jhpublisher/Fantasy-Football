@@ -2,35 +2,35 @@
  "espn_depth": {
   "ok": true,
   "asOf": "2027-01-01T11:35+00:00",
-  "ageHours": 15.4,
-  "skipped": "not due (15h old)"
+  "ageHours": 18.7,
+  "skipped": "not due (19h old)"
  },
  "rosters": {
   "ok": true,
   "asOf": "2027-01-01T11:35+00:00",
-  "ageHours": 15.4,
-  "skipped": "not due (15h old)"
+  "ageHours": 18.7,
+  "skipped": "not due (19h old)"
  },
  "team_sites": {
   "ok": true,
   "asOf": "2027-01-01T17:26+00:00",
-  "ageHours": 9.5,
-  "skipped": "not due (10h old)"
+  "ageHours": 12.9,
+  "skipped": "not due (13h old)"
  },
  "schedule": {
   "ok": true,
   "asOf": "2026-12-29T17:16+00:00",
-  "ageHours": 81.7,
-  "skipped": "not due (82h old)"
+  "ageHours": 85.1,
+  "skipped": "not due (85h old)"
  },
  "ownership": {
   "ok": true,
-  "asOf": "2027-01-02T02:56+00:00",
+  "asOf": "2027-01-02T06:19+00:00",
   "ageHours": 0.0
  },
  "injury_report": {
   "ok": true,
-  "asOf": "2027-01-02T02:56+00:00",
+  "asOf": "2027-01-02T06:19+00:00",
   "ageHours": 0.0
  }
 }
